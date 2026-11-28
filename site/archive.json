@@ -34336,5 +34336,215 @@
     "title": "Mistral releases Large 4 open-weight model | TLDR",
     "url": "https://tldr.tech/story/1c7ef7ca-5368-4c24-a96a-5190f3a792b6",
     "snippet": "Mistral releases Large 4 open-weight model | TLDR\n\n# Mistral releases Large 4 open-weight model\n\nThe author argues that Europe's pursuit of AI sovereignty should not rely on open-weight models alone, noting that downloadable weights fail to guarantee transparency regarding training data or control over downstream security risks. While open-weight releases like Mistral Large 4 offer valuable decent"
+  },
+  {
+    "kind": "digest",
+    "date": "2026-11-28",
+    "headline": "Anthropic put out Claude Ship. It's a set of agents that review your code changes, fix them, and approve the ones your rules allow.",
+    "url": "archive/2026-11-28.html",
+    "posts": {
+      "linkedin": [
+        "The most important AI setting right now is who has to look before it goes.\n\nAnthropic just put out Claude Ship. Agents that review code, fix it, and approve what your team's rules allow.\n\nYou can set the number of required humans to zero.\n\nThat might be totally fine for a typo on a help page. It's a very different deal for the thing that charges your customers.\n\nAnd this isn't only a developer problem. Same question shows up when AI drafts your client emails, builds your quotes, or runs your ads.\n\nSo before you turn one on, make two lists.\n\nStuff it can do on its own.\n\nStuff that waits for you.\n\nMoney, anything a customer sees, and anything you can't undo go on the second list. Start there and loosen it as you watch it work.\n\nClaude Ship even has a watch-only mode, where it tells you what it would've done. I love that. Let the new hire shadow before you hand over the keys.\n\nWhat's on your \"waits for me\" list?",
+        "\"Hey, did y'all come out yet?\"\n\nThat phone call might be a product.\n\nChris Koerner used it as the example from his own tree service. Customer calls. Somebody stops what they're doing, goes and checks, calls back. About 20 minutes gone on a job that's already finished.\n\nHis idea is a simple customer app for local service companies. Every visit shows up with a photo and a checklist. Customers can book and pay. $300 a month.\n\nTen of those is $3,000 a month. That's math, not a promise. You still gotta go get the ten.\n\nWhat I like is where it starts. Nobody's asking the pool guy to care about AI. He cares that the phone keeps ringing about work he already did.\n\nThat's not just a service, that's a weight removal product.\n\nAnd you can find these without a single tool. Ask a business owner what question they answer over and over. Then be quiet and let them go.\n\nWhat's the call you're tired of getting?",
+        "AI can write ten Instagram posts before you've decided what any of them are for.\n\nThat's the trap.\n\nSanjeev Jasani, who co-founded a marketing AI platform called TurboAgents, made this point in an interview. People ask AI to make something before deciding what it needs to achieve.\n\nAnd you get ten polished posts that do very little.\n\nThe fix takes about five minutes and zero new subscriptions.\n\nWho are you trying to reach?\n\nWhat do you want them to do?\n\nWhy should they believe you?\n\nSay a bakery wants more holiday orders. \"Write me a post\" gets you something about the magic of the season. \"Write to office managers who need dessert for 30 people by Friday\" gets you something a person can act on.\n\nSame tool. Same two bucks of effort. Way different post.\n\nThe thinking is still your job, and honestly it's the fun part. You know your customers. The model doesn't until you tell it.\n\nWho's the one person your next post is for?"
+      ],
+      "threads": [
+        "ChatGPT can take your meeting notes now without a bot joining the call. Super handy. Also kinda sneaky if you don't say anything, because nobody can see it. OpenAI says it straight up, getting everyone's okay is on you. So just say it at the top. \"Hey, I've got AI taking notes, y'all good with that?\" Takes four seconds and nobody finds out weird later.",
+        "A pool cleaner doesn't need an AI strategy. He needs people to stop texting him asking if he came by. Photo, checklist, pay button. Done. I keep coming back to that, because the stuff people will pay for is usually sitting inside a complaint they've said a hundred times. Would someone pay for this? I think someone would pay for this. What's the complaint you keep hearing at work?",
+        "AI made the making part fast. Now everything's piling up at the checking part. One study of dev teams found way more code getting merged and review time up almost as much. I bet your world has a version of that. Ten drafts in a minute, and then they sit there waiting on you to read them. Maybe ask for two good ones."
+      ]
+    }
+  },
+  {
+    "kind": "youtube",
+    "date": "2026-11-28",
+    "source": "The Koerner Office",
+    "title": "The Easiest Way to Make $3K/Month with AI",
+    "url": "https://www.youtube.com/watch?v=DaoVh7p9Q0Q",
+    "video_id": "DaoVh7p9Q0Q"
+  },
+  {
+    "kind": "youtube",
+    "date": "2026-11-28",
+    "source": "AI Daily Brief",
+    "title": "AI is Too Big to Fail",
+    "url": "https://www.youtube.com/watch?v=jEVuZeU9yoA",
+    "video_id": "jEVuZeU9yoA"
+  },
+  {
+    "kind": "news",
+    "date": "2026-11-28",
+    "topic": "model_releases",
+    "title": "IndiaAI Mission-backed Chariot-1 foundation models launched to boost indigenous AI",
+    "url": "https://india.entrepreneur.com/business-news/indiaai-mission-backed-chariot-1-foundation-models-launched-to-boost-indigenous-ai",
+    "snippet": "IndiaAI Mission-backed Chariot-1 foundation models launched to advance indigenous AI, multilingual processing and speech generation across 11 Indian languages.\n\n By Entrepreneur Stafff | Nov 28, 2026\n\n...\n\nIndia has taken another step towards developing indigenous artificial intelligence (AI) capabilities with the launch of Chariot-1 Foundation Models, developed by Chariot Artificial Intelligence "
+  },
+  {
+    "kind": "news",
+    "date": "2026-11-28",
+    "topic": "model_releases",
+    "title": "GigaChat 4: Sber opens a 708B MoE with 1M context | Neural Daily",
+    "url": "https://www.neuraldaily.news/en/a/gigachat-4-sber-open-708b-moe-model",
+    "snippet": "Russia's Sber has released the 708-billion-parameter flagship of GigaChat 4 under the MIT license. It handles a one-million-token context, ships instant and reasoning modes in one set of weights, and by Sber's own numbers competes with GLM 5.3 and DeepSeek V4 Flash.\n\n27 November 2026 at 20:35 \u00b7 4 min read\n\nImage: Sber \u00b7 Press kit \u00b7 Source\n\n## What happened\n\nOn November 26, Sber released two new op"
+  },
+  {
+    "kind": "news",
+    "date": "2026-11-28",
+    "topic": "model_releases",
+    "title": "Yandex Open-Sources Alice AI 80B Model With 3B Active Parameters per Token | Tilt",
+    "url": "https://tilt.now/news/story/2026-11-27-yandex-open-sources-alice-ai-80b-model-with-3b-active-603q3ta3fhc1h3dklume803ny",
+    "snippet": "# Yandex Open-Sources Alice AI 80B Model With 3B Active Parameters per Token\n\nYandex released the weights for its Alice AI Foundation 80B-A3B base model under an Apache 2.0 license. The model contains 80B parameters but uses only about 3B active parameters per token and supports a 256K context window.\n\nYandex said the base model outperformed larger models, including DeepSeek V4 Flash and Nemotron "
+  },
+  {
+    "kind": "news",
+    "date": "2026-11-28",
+    "topic": "model_releases",
+    "title": "SwaFlow: 150M Twin Outscores the 3B Flow Model on Average | alfw.ai",
+    "url": "https://alfw.ai/article/swaflow-150m-twin-beats-3b-flow/",
+    "snippet": "# Tokyo Tech's Own Cards Say Its 150M Twin Outscores Its 3B Flow Model on Multiple-Choice Tasks, on Average\n\nAIST and the Institute of Science Tokyo have released a family of language models built a different way from the usual next-token prediction, together with conventional twins trained on identical data, and published the comparison itself.\n\nalfw.ai editorial November 28, 2026 4 min read\n\nTL;"
+  },
+  {
+    "kind": "news",
+    "date": "2026-11-28",
+    "topic": "product_releases",
+    "title": "Anthropic Introduces Claude Ship to Review, Fix, and Approve Pull Requests by Policy - InfoQ",
+    "url": "https://www.infoq.com/news/2026/11/anthropic-claude-ship/",
+    "snippet": "# Anthropic Introduces Claude Ship to Review, Fix, and Approve Pull Requests by Policy \n\nNov 28, 2026 2 min read \n\nby\n\n- Daniel Dominguez \n\nAnthropic has introduced Claude Ship, a set of agents that can review GitHub pull requests, push fixes, and approve the changes a team's policy allows, on Claude Team and Enterprise plans. Code Review is generally available; PR Steward and Claude Approvals are"
+  },
+  {
+    "kind": "news",
+    "date": "2026-11-28",
+    "topic": "product_releases",
+    "title": "Ex-Sequoia investor Sudhanshu Mishra launches Demi AI assistant for Mac, TechGig",
+    "url": "https://techgig.com/news/ai/ex-sequoia-investor-sudhanshu-mishra-launches-demi-ai-assistant-for-mac/136235981",
+    "snippet": "# Ex-Sequoia investor Sudhanshu Mishra launches Demi AI assistant for Mac\n\nFormer Sequoia Capital India investor Sudhanshu Mishra has launched Demi, a US-based agentic AI assistant for Mac. Demi tracks user work and completes tasks proactively before being asked, announced via an invite-only beta.\n\n- Published On Nov 28, 2026 at 06:05 AM IST\n\n## Highlights\n\n- Sudhanshu Mishra launched Demi, an age"
+  },
+  {
+    "kind": "news",
+    "date": "2026-11-28",
+    "topic": "product_releases",
+    "title": "Microsoft Launches AI-Powered Bing and Edge, Challenging Google",
+    "url": "https://insideai.news/news/ai-tools/ai-powered-bing-and-edge/16189/",
+    "snippet": "# Microsoft Launches AI-Powered Bing and Edge, Challenging Google\n\nMicrosoft's new AI-powered Bing and Edge aim to transform search with chat and content generation, but monetization and privacy questions linger.\n\n Last Updated: November 28, 2026 Editorial Process \n\n \n\nMahesh Lakhani\n\nPublished on: November 28, 2026\n\nNovember 28, 2026, (Inside AI) \u2014 Microsoft has launched a new version of its Bing"
+  },
+  {
+    "kind": "news",
+    "date": "2026-11-28",
+    "topic": "product_releases",
+    "title": "Safeguard Sets Out Zero Data Retention for Enterprise AI",
+    "url": "https://safeguard.sh/resources/press/2026-11-28-safeguard-zero-data-retention-for-enterprises",
+    "snippet": "Safeguard Sets Out Zero Data Retention for Enterprise AI\n\n# Safeguard Sets Out Zero Data Retention for Enterprise AI, With Private Chat, a No-Model Option, Customer-Hosted Inference and Local Scanning\n\nSheridan, Wyoming\u00b7 November 28, 2026\n\nSafeguard Security Team\n\nSHERIDAN, Wyo., 28 November 2026. Safeguard.sh Inc. today set out how enterprises and other organizations can reach zero data retention"
+  },
+  {
+    "kind": "news",
+    "date": "2026-11-28",
+    "topic": "ai_agents",
+    "title": "Pine Labs launches AI agents for Indian SMBs | The Paypers",
+    "url": "https://thepaypers.com/payments/news/pine-labs-launches-guide-and-marketer-agent-ai-agents-for-smbs",
+    "snippet": "# Pine Labs launches Guide and Marketer Agent AI agents for SMBs\n\nClaudia Pincovski\n\n27 Nov 2026 / 5 Min Read\n\nPine Labs has launched Guide and Marketer Agent, AI agents in its Pine Labs One merchant app that help Indian SMBs analyse data and run ad campaigns.\n\nThe agents are the initial releases from Agentic Org, Pine Labs' AI infrastructure for agents that interpret intent, access the tools and "
+  },
+  {
+    "kind": "news",
+    "date": "2026-11-28",
+    "topic": "ai_agents",
+    "title": "Azilen Launches Agentic SDLC 'Azilen Brain' for Faster Delivery",
+    "url": "https://www.azilen.com/news-and-media/azilen-technologies-launches-agentic-sdlc-as-azilen-brain-to-speed-up-delivery-not-just-coding/",
+    "snippet": "by Team Azilen November 27, 2026 \n\n# Azilen Technologies Launches Agentic SDLC as Azilen Brain to Speed Up Delivery, Not Just Coding \n\n \n\nAzilen Technologies has launched its agentic SDLC for global ISVs who have seen AI speed up coding but not delivery. Available as Azilen Brain, it puts AI agents to work on the stages that still hold delivery back, from planning to monitoring.\n\nAI is now part of"
+  },
+  {
+    "kind": "news",
+    "date": "2026-11-28",
+    "topic": "ai_agents",
+    "title": "Fulcra launches agent skill to build apps people and agents can use together",
+    "url": "https://www.artificialintelligence-news.com/news/fulcra-launches-agent-skill-build-apps-people-and-agents-use-together/",
+    "snippet": "November 27, 2026\n\n \n\nFulcra Dynamics, a company building the tools to help agents connect and collaborate, today released build-and-deploy-a-web-app, an agent skill for creating shared applications that people and their agents can use together. Builders describe what they want to their AI agent, then build and deploy an app with authentication, hosting, and Fulcra\u2019s user-owned context backend.\n\nA"
+  },
+  {
+    "kind": "news",
+    "date": "2026-11-28",
+    "topic": "ai_agents",
+    "title": "Netcore Zeno AI Super Agent Launched for Marketers",
+    "url": "https://cio.eletsonline.com/artificial-intelligence/netcore-zeno-ai-agent/77199/",
+    "snippet": "Bengaluru-headquartered marketing technology company Netcore has launched Zeno, an AI marketing super agent, along with an Autonomous Decisioning Engine and a Content Agent, the company announced on 27 November 2026. Netcore also extended its outcome-based pricing model, under which part of its fee is tied to customers\u2019 business results.\n\nThe launch, unveiled before more than 500 marketing leaders"
+  },
+  {
+    "kind": "news",
+    "date": "2026-11-28",
+    "topic": "ai_small_business",
+    "title": "8 best AI tools for business to automate work",
+    "url": "https://www.hostinger.com/my/tutorials/best-ai-tools-for-business/",
+    "snippet": "The best AI tools for business to automate work are Hostinger Agent, ChatGPT, Claude, Gemini, Microsoft 365 Copilot, Zapier, Notion AI, and Canva. They take over routine tasks like writing customer emails, summarizing client calls, turning spreadsheets into charts, and moving new leads between apps.\n\nHostinger Agent is best for businesses that want multiple functions, such as marketing, content, a"
+  },
+  {
+    "kind": "news",
+    "date": "2026-11-28",
+    "topic": "ai_small_business",
+    "title": "ECI Software Launches ECI Ally AI for SMBs | Supply & Demand Chain Executive",
+    "url": "https://www.sdcexec.com/software-technology/ai-ar/news/22978909/eci-software-solutions-eci-software-launches-eci-ally-ai-for-smbs",
+    "snippet": "## Key takeaways:\n\n\u00b7 Ally can carry out multi-step work, from preparing a quote to flagging an inventory problem.\n\n\u00b7 Customers don't have to change systems to benefit from AI. Ally connects to and extends the ECI products they already run, working from the jobs, orders, invoices, and service records there. It's available today in 15 products spanning supported industry verticals, with capabilities"
+  },
+  {
+    "kind": "news",
+    "date": "2026-11-28",
+    "topic": "ai_small_business",
+    "title": "We wanted smaller businesses to access the marketing expertise usually reserved for brands hiring agencies: Sanjeev Jasani, TurboAgents",
+    "url": "https://www.medianews4u.com/we-wanted-smaller-businesses-to-access-the-marketing-expertise-usually-reserved-for-brands-hiring-agencies-sanjeev-jasani-turboagents/",
+    "snippet": "As artificial intelligence reshapes the marketing landscape, small businesses continue to face a fundamental challenge: translating access to AI tools into effective, consistent marketing output. Addressing this gap, advertising industry veteran and former agency Group COO Sanjeev Jasani and co-founder Shubham Saurabh, a Tech Evangelist specializing in engineering human experiences and interaction"
+  },
+  {
+    "kind": "news",
+    "date": "2026-11-28",
+    "topic": "ai_small_business",
+    "title": "Marblism Brings AI Agents to Mexico\u2019s SME Market",
+    "url": "https://mexicobusiness.news/cloudanddata/news/marblism-brings-ai-agents-mexicos-sme-market",
+    "snippet": "British technology company Marblism has entered Mexico as part of its expansion into Latin America, offering AI agents that handle business functions such as email management, social media, sales prospecting and telephone support. The company aims to bring 20,000 businesses in the region onto its platform by 2027, targeting small and medium-sized enterprises (SMEs) seeking to automate recurring op"
+  },
+  {
+    "kind": "news",
+    "date": "2026-11-28",
+    "topic": "ai_small_business",
+    "title": "Worker buys DeltaGen to launch AI OS for small firms",
+    "url": "https://e-commerce.news/story/worker-buys-deltagen-to-launch-ai-os-for-small-firms",
+    "snippet": "Worker has acquired DeltaGen and launched an operating system for small businesses, backed by Veeam founder Ratmir Timashev.\n\nThe Raleigh-based company was founded by former private equity operator John Roberts and DeltaGen founder Rene Bystron. The acquisition brings DeltaGen's real-time voice technology into a platform designed to help small business owners manage plans, responsibilities, financ"
+  },
+  {
+    "kind": "news",
+    "date": "2026-11-28",
+    "topic": "ai_labs",
+    "title": "The Meetings plugin in ChatGPT | OpenAI Help Center",
+    "url": "https://help.openai.com/en/articles/20001546-the-meetings-plugin-in-chatgpt?silentLogin=done",
+    "snippet": "The Meetings plugin in ChatGPT | OpenAI Help Center\n\n# The Meetings plugin in ChatGPT\n\nLearn how to set up the Meetings plugin, have notes taken for you, and turn those notes into action.\n\nUpdated: yesterday\n\n# Overview\n\nThe Meetings plugin takes notes for you and saves personalized summaries with action items in ChatGPT Space. You can then use and act on those notes in ChatGPT.\n\nMeetings is avail"
+  },
+  {
+    "kind": "news",
+    "date": "2026-11-28",
+    "topic": "ai_labs",
+    "title": "Gemini 4 Hydrogen Safety & Security Report | TLDR",
+    "url": "https://tldr.tech/story/a3cb8275-f5ba-4785-a8b5-a3fb3c4cde3c",
+    "snippet": "Gemini 4 Hydrogen Safety & Security Report | TLDR\n\n# Gemini 4 Hydrogen Safety & Security Report\n\nGoogle DeepMind released the Gemini 4 Hydrogen Safety and Security Report detailing safety, security, and alignment testing for the Gemini 4 Hydrogen model. Evaluations indicate that the model does not reach the Critical Capability Levels for CBRN or cybersecurity risks, though it reaches the alert thr"
+  },
+  {
+    "kind": "news",
+    "date": "2026-11-28",
+    "topic": "ai_labs",
+    "title": "Google releases Gemini API CLI beta v0.5.0 | TLDR",
+    "url": "https://tldr.tech/story/3f4678fd-2543-4a69-ae71-a53ff9587c7b",
+    "snippet": "Call Gemini from any shell with the new Gemini API CLI | TLDR\n\n# Call Gemini from any shell with the new Gemini API CLI\n\nGoogle has released the Gemini API CLI, a stateless Go binary designed to let coding agents and shell scripts interact directly with Gemini models, media generators, and managed agents. The open-source tool streamlines tasks like structured JSON generation, image editing, text-t"
+  },
+  {
+    "kind": "news",
+    "date": "2026-11-28",
+    "topic": "ai_labs",
+    "title": "Creating and editing documents, spreadsheets, and presentations with ChatGPT Work | OpenAI Help Center",
+    "url": "https://help.openai.com/en/articles/20001278-creating-and-editing-documents-spreadsheets-and-presentations-with-chatgpt-work",
+    "snippet": "Creating and editing documents, spreadsheets, and presentations with ChatGPT Work | OpenAI Help Center\n\n# Creating and editing documents, spreadsheets, and presentations with ChatGPT Work\n\nCreate editable files from instructions, source material, or an existing template.\n\nUpdated: yesterday\n\nChatGPT Work can create or edit documents, spreadsheets, presentations, reports, and analyses. Start with i"
+  },
+  {
+    "kind": "news",
+    "date": "2026-11-28",
+    "topic": "ai_labs",
+    "title": "Privacy Center in ChatGPT | OpenAI Help Center",
+    "url": "https://help.openai.com/en/articles/20001488-privacy-center-in-chatgpt",
+    "snippet": "Privacy Center in ChatGPT | OpenAI Help Center\n\n# Privacy Center in ChatGPT\n\nLearn how to use the privacy center to understand your privacy options and find related ChatGPT settings.\n\n# Overview\n\nThe privacy center is a place in ChatGPT to learn about your privacy options and find the settings that manage them.\n\nYou can still manage your privacy settings from the Settings menu in ChatGPT. The priv"
   }
 ]
