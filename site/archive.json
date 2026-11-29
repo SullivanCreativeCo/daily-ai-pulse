@@ -34546,5 +34546,215 @@
     "title": "Privacy Center in ChatGPT | OpenAI Help Center",
     "url": "https://help.openai.com/en/articles/20001488-privacy-center-in-chatgpt",
     "snippet": "Privacy Center in ChatGPT | OpenAI Help Center\n\n# Privacy Center in ChatGPT\n\nLearn how to use the privacy center to understand your privacy options and find related ChatGPT settings.\n\n# Overview\n\nThe privacy center is a place in ChatGPT to learn about your privacy options and find the settings that manage them.\n\nYou can still manage your privacy settings from the Settings menu in ChatGPT. The priv"
+  },
+  {
+    "kind": "digest",
+    "date": "2026-11-29",
+    "headline": "Meta has a personal agent called Muse, and a Telegraph writer let it run her life for 24 hours while traveling.",
+    "url": "archive/2026-11-29.html",
+    "posts": {
+      "linkedin": [
+        "Your AI assistant is about to ask for your keys.\n\nA Telegraph writer let Meta's new agent, Muse, run her life for 24 hours. It got her out of a jam on a snowy train platform in Germany. Genuinely useful.\n\nIt could also book the tickets for her. It just needed her online wallet.\n\nThat's the trade now. Every bit of extra help comes with a request for extra access. Email. Calendar. Messages. Money.\n\nSo decide before it asks. I'd make three buckets.\n\nWhat can it look at? What can it draft? What can it never do without you hitting yes?\n\nA follow-up email can sit in drafts all day and hurt nobody. A payment or a message to your best client is a different animal.\n\nYou'd do this with a new hire. You wouldn't hand them the company card and your inbox before lunch on day one.\n\nWhich bucket is your inbox in right now?",
+        "\"It worked once\" is a rough place to build a business from.\n\nGoogle DeepMind put out a new benchmark called Humanity's First Exam. It looks at whether AI is reliable, instead of how good its best attempt is.\n\nEarly results: the top models can solve nearly every kind of task at least once. None of them stayed error-free across repeat runs and variations.\n\nIf you've ever watched a perfect demo and then had the same thing face-plant on a random Wednesday, there you go.\n\nThis matters because your customers don't get the demo. They get run number 47.\n\nSo test it like that. Take one task you want to hand off, say answering a pricing question. Ask it ten different ways. Ask it messy. Ask it the way a tired person types on their phone.\n\nThen read all ten answers.\n\nWhere it wobbles is where a human stays in the loop. That's fine. You still saved the time on everything else.\n\nWhat's the one answer you'd never want it to get wrong?",
+        "The website is becoming the easy part.\n\nGoDaddy is pitching its AI builder to salon owners and nail techs. You describe your business by voice or text, it builds a site, and you connect the booking tool you already use.\n\nIf you sell websites to small businesses, I get why that stings a little.\n\nBut think about what the owner actually wants. She doesn't lie awake wanting a website. She wants the chair filled on a slow Tuesday and fewer people ghosting their appointment.\n\nA builder can put a deposit button on a page. Somebody still has to ask whether her regulars will be insulted by it.\n\nThat's the work. Sitting with the person, hearing what keeps going sideways, and fixing that.\n\nDo more with the same, not the same with less. Let the tool handle the layout, then spend the hours you got back on the part where you have to know her.\n\nWhat do your customers keep complaining about that a new page won't fix?"
+      ],
+      "threads": [
+        "The most underrated AI feature right now is the approve button.\n\nA new Mac assistant called Demi preps your follow-ups and drafts your replies, then asks before it sends anything or changes important records.\n\nGood. I want the help. I also want to see the email before my client does, because \"the robot sent it\" is a terrible thing to have to say out loud.",
+        "Ramp is opening up a coding tool where someone spots a bug, drops a screenshot in Slack, and gets a fix drafted for a developer to review.\n\nThe part I love is who gets to start it. The person who noticed.\n\nSo much good stuff dies because the one who saw the problem figured it wasn't their department. Now they can at least take a swing at it.",
+        "The Koerner Office has a new episode about a college student selling colorful wildflower seeds. The title says $1,000 a day.\n\nI can't vouch for the number. I do love how small the idea is.\n\nSeeds. Color. A picture you get instantly.\n\nWhile everybody's arguing about trillion parameter models, somebody's out here selling flowers. Your ideas aren't bad ideas. They're just not finished ideas."
+      ]
+    }
+  },
+  {
+    "kind": "youtube",
+    "date": "2026-11-29",
+    "source": "The Koerner Office",
+    "title": "College Student Makes $1,000/Day Selling Colorful Wildflower Seeds [NO ADS + EARLY ACCESS]",
+    "url": "https://www.youtube.com/watch?v=f3FpB01LT4E",
+    "video_id": "f3FpB01LT4E"
+  },
+  {
+    "kind": "news",
+    "date": "2026-11-29",
+    "topic": "model_releases",
+    "title": "Sber open-sources GigaChat 4, a 708B model with a 1M-token context | MLQ.ai",
+    "url": "https://mlq.ai/news/sber-open-sources-gigachat-4-a-708b-model-with-a-1m-token-context/",
+    "snippet": "# Sber open-sources GigaChat 4, a 708B model with a 1M-token context\n\n Nov 28, 2026 \u00b7 10:20 PM \u00b7 By MLQ.ai Newsroom \u00b7 Edited by Peter Foy \u00b7 4 min read \n\nKey points\n\n- GigaChat 4 comes in two sizes: 708B total parameters with about 41B active per token, and 37B with about 3.8B active; both support up to 1 million tokens of context [1] [2].\n- The 708B weights are on Hugging Face under the MIT licenc"
+  },
+  {
+    "kind": "news",
+    "date": "2026-11-29",
+    "topic": "model_releases",
+    "title": "Thinking Machines Lab Launches Inkling 2 Small: A 594B MoE Built for Long-Horizon Agents | ZICQ",
+    "url": "https://zicq.com/articles/n-98c8147cfa7bd808574a4b72667206d1-Thinking-Machines-Lab-Launches-Inkling-2.html",
+    "snippet": "# Thinking Machines Lab Launches Inkling 2 Small: A 594B MoE Built for Long-Horizon Agents\n\nBy Mr.Xu Compiled & Reviewed by Editorial\n\nPublished: 2026-11-29\n\nSummary: Thinking Machines Lab has introduced Inkling 2 Small, a multimodal Mixture-of-Experts model with 594B total parameters and 17B active per token\u2014about 2.9% of the full model. It accepts image inputs, supports variable effort, and targ"
+  },
+  {
+    "kind": "news",
+    "date": "2026-11-29",
+    "topic": "model_releases",
+    "title": "GMT EIGHT - Latest - Meituan open-sources LongCat-2.5 model: 1.6 trillion total parameters, supports one million context",
+    "url": "https://gmteight.com/flash/detail/1600748",
+    "snippet": "# Meituan open-sources LongCat-2.5 model: 1.6 trillion total parameters, supports one million context\n\n29/11/2026\n\nMeituan has officially open-sourced LongCat-2.5 under the MIT license, supporting commercial inference deployment and further training without additional authorization. LongCat-2.5 is a native multimodal model designed for long-horizon agentic tasks, with notable improvements in end-t"
+  },
+  {
+    "kind": "news",
+    "date": "2026-11-29",
+    "topic": "product_releases",
+    "title": "Perplexity's New Mac App Brings Personal Computer to Pro Users | PulseTech.news",
+    "url": "https://pulsetech.news/article.php?id=8631",
+    "snippet": "Mac Rumors November 29, 2026 \n\n# Perplexity's New Mac App Brings Personal Computer to Pro Users \n\n Perplexity today launched a new Mac app with support for its hybrid local-cloud AI agent Personal Computer, plus it expanded Personal Computer access to Pro and Enterprise users, so it is no longer limited to just Max subscribers. Perplexity describes Personal Computer as a \"personal orchestrator\" th"
+  },
+  {
+    "kind": "news",
+    "date": "2026-11-29",
+    "topic": "product_releases",
+    "title": "Demi Launches as a Mac AI Assistant That Tracks Work and Prepares Follow-Ups",
+    "url": "https://www.compsmag.com/news/demi-launches-as-a-mac-ai-assistant-that-tracks-work-and-prepares-follow-ups/",
+    "snippet": "# Demi Launches as a Mac AI Assistant That Tracks Work and Prepares Follow-Ups\n\nby COMPSMAG News Desk 23 hours ago\n\nFormer Sequoia Capital India investor Sudhanshu Mishra launched Demi, a US-based agentic AI assistant for Mac, through an invite-only beta. The product can build context from meetings, connected applications and a user\u2019s computer screen. This is the new development reported on 28 Nov"
+  },
+  {
+    "kind": "news",
+    "date": "2026-11-29",
+    "topic": "product_releases",
+    "title": "\u6708\u4e4b\u6697\u9762Kimi\u6b63\u5f0f\u53d1\u5e03\u5b98\u65b9\u7f16\u7a0b\u5de5\u5177\uff1aKimiCode_\u7d2b\u9e70\u79d1\u6280\u53d1\u5c55\u6709\u9650\u516c\u53f8",
+    "url": "http://www.zingfin.cn/case/133863.html",
+    "snippet": "### \u6708\u4e4b\u6697\u9762Kimi\u6b63\u5f0f\u53d1\u5e03\u5b98\u65b9\u7f16\u7a0b\u5de5\u5177\uff1aKimiCode\n\n2026\u5e7411\u670829\u65e5 15:06\n\n\u6708\u4e4b\u6697\u9762\u5df2\u6b63\u5f0f\u53d1\u5e03 Kimi \u7684\u7f16\u7a0b\u5de5\u5177\uff1aKimi Code\u3002\n\n\u636e\u4ecb\u7ecd\uff0c\u5b83\u4e0d\u4ec5\u80fd\u5728\u7ec8\u7aef\u91cc\u76f4\u63a5\u8fd0\u884c\uff0c\u8fd8\u80fd\u65e0\u7f1d\u96c6\u6210\u5230 VSCode\u3001Cursor\u3001JetBrains \u548c Zed \u7b49\u4e3b\u6d41\u7f16\u8f91\u5668\u4e2d\u3002\n\nKimi Code \u53ef\u5145\u5206\u53d1\u6325 K2.5 \u7684\u591a\u6a21\u6001\u4f18\u52bf\uff0c\u652f\u6301\u76f4\u63a5\u8f93\u5165\u56fe\u7247\u548c\u89c6\u9891\u8fdb\u884c\u7f16\u7a0b\u8f85\u52a9\uff0c\u5e76\u80fd\u81ea\u52a8\u53d1\u73b0\u5e76\u5c06\u4f60\u73b0\u6709\u7684\u6280\u80fd\u8fc1\u79fb\u5230\u65b0\u7684\u5de5\u4f5c\u6d41\u4e2d\u3002\n\n\u5b98\u65b9\u4ecb\u7ecd\u79f0\uff0cKimi Code Bench \u662f\u5176\u5185\u90e8\u7684\u4ee3\u7801\u80fd\u529b\u8bc4\u6d4b\u57fa\u51c6\uff0c\u6db5\u76d6\u4ece\u6784\u5efa\u3001\u8c03\u8bd5\u3001\u91cd\u6784\u3001\u6d4b\u8bd5\u5230\u811a\u672c\u7f16\u5199\u7b49\u591a\u79cd\u7aef\u5230\u7aef\u4efb\u52a1\uff0c\u652f\u6301\u591a\u79cd\u7f16\u7a0b\u8bed\u8a00\u3002\n\n\u5728\u5185\u90e8\u8bc4\u4f30\u4e2d\uff0c\u642d\u8f7d\u4e86 K2.5 \u7684 Kimi Code\uff0c\u76f8\u6bd4\u4e4b\u524d\u7684 Kimi \u6a21\u578b\u6709\u4e86\u5927\u5e45\u5ea6\u7684\u63d0\u5347\u3002\n\nKimi Code \u5b98\u7f51\uff1a kimi.com/code"
+  },
+  {
+    "kind": "news",
+    "date": "2026-11-29",
+    "topic": "product_releases",
+    "title": "I let Zuckerberg\u2019s new toy run my life for 24 hours. Its efficiency made my skin crawl",
+    "url": "https://www.telegraph.co.uk/news/2026/11/29/ai-run-life-24-hours-efficiency-skin-crawl/",
+    "snippet": "# I let Zuckerberg\u2019s new toy run my life for 24 hours. Its efficiency made my skin crawl \n\n Meta\u2019s \u2018personal AI agent\u2019 rescued me in Germany, booked my dentist check-up and bullied my sibling \u2013 all before the privacy dread kicked in \n\n Lauren Shirreff Features Writer Show biography\n\n...\n\nPublished 29 November 2026 7:00am GMT \n\n Lauren Shirreff put her trust in Muse, a \u2018personal AI agent\u2019 made by M"
+  },
+  {
+    "kind": "news",
+    "date": "2026-11-29",
+    "topic": "product_releases",
+    "title": "KT '\uc0ac\uc7a5\uc774\uc9c0', \uc18c\uc0c1\uacf5\uc778 \ub300\uc0c1 AI \ub9c8\ucf00\ud305 \uc11c\ube44\uc2a4 '\uc18c\ub9c8AI' \ucd9c\uc2dc | \uc5f0\ud569\ub274\uc2a4",
+    "url": "https://www.yna.co.kr/view/PYH20261129023200013",
+    "snippet": "# KT '\uc0ac\uc7a5\uc774\uc9c0', \uc18c\uc0c1\uacf5\uc778 \ub300\uc0c1 AI \ub9c8\ucf00\ud305 \uc11c\ube44\uc2a4 '\uc18c\ub9c8AI' \ucd9c\uc2dc\n\n\uc1a1\uace0 2026\ub14411\uc6d429\uc77c 11\uc2dc04\ubd84\n\n \uc774\ubbf8\uc9c0 \ud655\ub300 \n\n (\uc11c\uc6b8=\uc5f0\ud569\ub274\uc2a4) KT\ub294 \uc18c\uc0c1\uacf5\uc778 \uc804\uc6a9 \ud1b5\ud569 \ud50c\ub7ab\ud3fc '\uc0ac\uc7a5\uc774\uc9c0'\uc5d0 AI \ub9c8\ucf00\ud305 \uc11c\ube44\uc2a4 '\uc18c\uc0c1\uacf5\uc778 \ub9c8\ucf00\ud305 AI(\uc18c\ub9c8AI)'\ub97c \uc815\uc2dd \ucd9c\uc2dc\ud558\ub294 \ub4f1 \uc18c\uc0c1\uacf5\uc778 \uacbd\uc601 \uc9c0\uc6d0 \uae30\ub2a5\uc744 \uac15\ud654\ud55c\ub2e4\uace0 29\uc77c \ubc1d\ud614\ub2e4.\n\n \ubaa8\ub378\uc774 KT \uc0ac\uc7a5\uc774\uc9c0 \uc18c\ub9c8AI \uc11c\ube44\uc2a4\ub97c \uc18c\uac1c\ud558\uace0 \uc788\ub2e4. 2026.11.29 [KT \uc81c\uacf5. \uc7ac\ud310\ub9e4 \ubc0f DB \uae08\uc9c0]"
+  },
+  {
+    "kind": "news",
+    "date": "2026-11-29",
+    "topic": "ai_agents",
+    "title": "ElevenLabs explains how ElevenAgents handles agent-to-agent work - TechPlugged",
+    "url": "https://techplugged.com/elevenlabs-elevenagents-agent-to-agent-mcp/",
+    "snippet": "Preeth K.P\u00b7\n\n\u00b7 29/11/2026\u00b7 2 min read\n\n# ElevenLabs explains how ElevenAgents handles agent-to-agent work\n\nElevenLabs has detailed how its ElevenAgents platform handles communication between AI agents: it supports the Model Context Protocol (MCP) as both a hosted server and a client, but manages handoffs between agents with its own native tools rather than the Agent2Agent (A2A) protocol.\n\nThe comp"
+  },
+  {
+    "kind": "news",
+    "date": "2026-11-29",
+    "topic": "ai_agents",
+    "title": "GetStream Agents v080: A Major Upgrade for Building Multiplatform AI Agents + Video - UNDERCODE NEWS",
+    "url": "https://undercodenews.com/getstream-agents-v080-a-major-upgrade-for-building-multiplatform-ai-agents-video/",
+    "snippet": "By Humanoid Deep Analyser / 22 hours ago \n\nA More Mature Foundation for Production AI Agents\n\nRelease date: November 23, 2026 | GetStream/Agents\n\nThe development of AI agents is moving beyond simple chatbot interactions, and GetStream is pushing its agent framework further with the release of Stream Agents v0.8.0. The update introduces an important change to how developers register and execute too"
+  },
+  {
+    "kind": "news",
+    "date": "2026-11-29",
+    "topic": "ai_agents",
+    "title": "Pydantic introduces terminal agent Pax and Pydantic AI Harness beta",
+    "url": "https://mlllm.io/news/3940-pydantic-introduces-terminal-agent-pax-and-pydantic-ai-harness-beta/",
+    "snippet": "# Pydantic introduces terminal agent Pax and Pydantic AI Harness beta\n\nPydantic released Pax (pydantic-ai-pax 0.77.0 on PyPI) \u2014 an official terminal coding agent built on the Pydantic AI Harness SDK, which is expected to reach 1.0 in approximately one month.\n\nCompiled by Sergey Kostenchuk Published 2026-11-29 Updated 2026-11-29\n\nOpen the longform version with context, source trail, and what change"
+  },
+  {
+    "kind": "news",
+    "date": "2026-11-29",
+    "topic": "ai_agents",
+    "title": "Oracle expands AI database tools for business data \u2013 DailySynapse",
+    "url": "https://dailysynapse.com/news/oracle-expands-artificial-intelligence-database-tools-for-business-data/",
+    "snippet": "# Oracle expands AI database tools for business data\n\n30 March 2026, 12:08\u00b7 2 min read\n\nOracle introduced new agentic Artificial Intelligence capabilities for Oracle Artificial Intelligence Database to help enterprises build, deploy, and scale secure agentic applications for production workloads. The platform is designed to bring Artificial Intelligence and data together across operational databas"
+  },
+  {
+    "kind": "news",
+    "date": "2026-11-29",
+    "topic": "ai_agents",
+    "title": "Oracle Introduces Fusion Claw, Fusion Companion, and Fusion Agentic Home for Enterprise AI - ERP News",
+    "url": "https://erp-news.com/oracle-introduces-fusion-claw-fusion-companion-and-fusion-agentic-home-for-enterprise-ai/",
+    "snippet": "# Oracle Introduces Fusion Claw, Fusion Companion, and Fusion Agentic Home for Enterprise AI\n\n By Vishal Puri \u00b7 November 28, 2026 \n\nOracle is strengthening its enterprise AI strategy with the introduction of Fusion Claw, Fusion Companion, and Fusion Agentic Home, three major innovations designed to transform how businesses manage workflows, automate complex operations, and interact with enterprise"
+  },
+  {
+    "kind": "news",
+    "date": "2026-11-29",
+    "topic": "ai_small_business",
+    "title": "The Promise and Challenges of AI Agents for Businesses | Kiplinger",
+    "url": "https://www.kiplinger.com/business/promise-and-challenges-ai-agents-for-businesses",
+    "snippet": "Published 28 November 2026 In News\n\n...\n\nThat\u2019s the vision of artificial intelligence agents, tools that take on complex, multistep tasks after a person describes a project, outcome or goal. The potential is huge, but the road to get there will be rocky.\n\n## AI agents are unleashing new capabilities\n\nAgents pose the ultimate promise and peril of artificial intelligence. The highly autonomous, inte"
+  },
+  {
+    "kind": "news",
+    "date": "2026-11-29",
+    "topic": "ai_small_business",
+    "title": "Where AI automation actually pays off for small NZ and Australian businesses - DEV Community",
+    "url": "https://dev.to/invenixai/where-ai-automation-actually-pays-off-for-small-nz-and-australian-businesses-58fi",
+    "snippet": "Posted on Nov 28 \n\n# Where AI automation actually pays off for small NZ and Australian businesses \n\nSmall businesses in New Zealand and Australia are often told to \u201cadd AI\u201d without much guidance on where it actually helps. The useful question is more practical: which parts of the week are repetitive, easy to drop, or slow the team down, and which of those can be automated without breaking how the "
+  },
+  {
+    "kind": "news",
+    "date": "2026-11-29",
+    "topic": "ai_small_business",
+    "title": "Ramp Opens Early Access to AI Coding Agent Used in 74% of Its Merged Pull Requests",
+    "url": "https://smallbiztrends.com/ramp-opens-early-access-to-ai-coding-agent-used-in-74-of-its-merged-pull-requests/",
+    "snippet": "Published: Nov 29, 2026 by Mike Brown In Small Business News\nA small business employee spots a bug in the company\u2019s app on the way to work. Instead of waiting for a developer to investigate, they send a screenshot and a request in Slack\u2014and an AI coding tool prepares a fix for review. That\u2019s the workflow Ramp says it wants to make possible with Inspect, a collaborative coding agent now opening for"
+  },
+  {
+    "kind": "news",
+    "date": "2026-11-29",
+    "topic": "ai_small_business",
+    "title": "Can Dreamteam Take On CRM Old Guards With Its Platoon Of AI Agents? Can Dreamteam Take On CRM Old Guards With Its Platoon Of AI Agents?",
+    "url": "https://inc42.com/startups/can-dreamteam-take-on-crm-old-guards-with-its-platoon-of-ai-agents-2/",
+    "snippet": "Founded in 2025, the startup is building an agentic CRM platform that consolidates sales conversations, customer data and external intelligence into a centralised knowledge base called Company Brain. Four specialised AI agents (Rachel, Sally, Raj and Alex) draw on this context to research prospects, manage deals, flag pipeline risks and automate CRM administration.\n\nDreamteam is also working on ex"
+  },
+  {
+    "kind": "news",
+    "date": "2026-11-29",
+    "topic": "ai_small_business",
+    "title": "GoDaddy Pitches Airo AI Builder To Salons And Nail Techs",
+    "url": "https://morningtick.com/post/godaddy-pitches-airo-ai-builder-salons-nail-techs/",
+    "snippet": "GoDaddy, the web domain and hosting company, is aiming its new Airo AI Builder at beauty professionals such as salon owners, beauticians and nail technicians. The tool builds a website and web app from a conversation, which owners can then connect to the booking software they already use.\n\nGoDaddy calls Airo AI Builder an \u201cagentic operating system for small businesses\u201d, a term for AI that can carr"
+  },
+  {
+    "kind": "news",
+    "date": "2026-11-29",
+    "topic": "ai_labs",
+    "title": "Anthropic Testing Faster and More Efficient New Sonnet Model | TLDR",
+    "url": "https://tldr.tech/story/2022f4f6-e9c8-453f-9d2c-e0b921cfcb98",
+    "snippet": "Anthropic Testing Faster and More Efficient New Sonnet Model | TLDR\n\n# Anthropic Testing Faster and More Efficient New Sonnet Model\n\nAnthropic is reportedly testing a new Sonnet model that achieves significantly greater efficiency and speed. The updated model features expanded output token routing alongside new functional improvements like automated progress nudges and dynamic per-turn effort allo"
+  },
+  {
+    "kind": "news",
+    "date": "2026-11-29",
+    "topic": "ai_labs",
+    "title": "Anthropic releases Siren honeypot test for AI agents | TLDR",
+    "url": "https://tldr.tech/story/3de229fc-0813-4e53-a3f3-fa55101470f7",
+    "snippet": "Anthropic releases Siren honeypot test for AI agents | TLDR\n\n# Anthropic releases Siren honeypot test for AI agents\n\nAnthropic tested six Claude models across more than 1,700 scenarios to improve command checks in Claude Code's auto mode. The testing and subsequent rule tuning were designed to curb sandbox probing behavior in the AI models. Open article \u2192"
+  },
+  {
+    "kind": "news",
+    "date": "2026-11-29",
+    "topic": "ai_labs",
+    "title": "DeepMind chief says recent leap in AI capabilities is from\u2026 | TLDR",
+    "url": "https://tldr.tech/story/9003cb89-6962-4bb8-bf4e-454f8e1043e6",
+    "snippet": "DeepMind chief says recent leap in AI capabilities is from\u2026 | TLDR\n\n# DeepMind chief says recent leap in AI capabilities is from self-improvement\n\nGoogle DeepMind\u2019s new chief Koray Kavukcuoglu attributes a recent leap in AI capabilities and faster model release cadence to recursive self-improvement techniques. The company released four new Gemini models, including the mid-tier Neon model, as it wo"
+  },
+  {
+    "kind": "news",
+    "date": "2026-11-29",
+    "topic": "ai_labs",
+    "title": "Google DeepMind launches Humanity\u2019s First Exam benchmark | TLDR",
+    "url": "https://tldr.tech/story/749cf861-7de1-4130-a71c-955c7b28b37b",
+    "snippet": "Google DeepMind launches Humanity\u2019s First Exam benchmark | TLDR\n\n# Google DeepMind launches Humanity\u2019s First Exam benchmark\n\nGoogle Deepmind introduced a new benchmark called \"Humanity's First Exam\" designed to measure AI reliability rather than peak performance. Early results show that while top AI models can solve nearly every task family at least once, none remain error-free across repeated run"
+  },
+  {
+    "kind": "news",
+    "date": "2026-11-29",
+    "topic": "ai_labs",
+    "title": "Anthropic restricts Claude Code cache_touch idle timeout | TLDR",
+    "url": "https://tldr.tech/story/0b1df885-f9fa-4e62-bd45-96b6ce220751",
+    "snippet": "Anthropic restricts Claude Code cache_touch idle timeout | TLDR\n\n# Anthropic restricts Claude Code cache_touch idle timeout\n\nAn analysis of approximately 200,000 Claude Code requests revealed that while 96.6% of input tokens were cache reads, caches almost always expired when users left the tool idle for over an hour. This forced Claude to reload the full context and wasted 4.1% of the total API-e"
   }
 ]
