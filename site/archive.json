@@ -34756,5 +34756,191 @@
     "title": "Anthropic restricts Claude Code cache_touch idle timeout | TLDR",
     "url": "https://tldr.tech/story/0b1df885-f9fa-4e62-bd45-96b6ce220751",
     "snippet": "Anthropic restricts Claude Code cache_touch idle timeout | TLDR\n\n# Anthropic restricts Claude Code cache_touch idle timeout\n\nAn analysis of approximately 200,000 Claude Code requests revealed that while 96.6% of input tokens were cache reads, caches almost always expired when users left the tool idle for over an hour. This forced Claude to reload the full context and wasted 4.1% of the total API-e"
+  },
+  {
+    "kind": "digest",
+    "date": "2026-11-30",
+    "headline": "Small businesses are getting surprised by their AI bills.",
+    "url": "archive/2026-11-30.html",
+    "posts": {
+      "linkedin": [
+        "Your AI bill might be bigger than you think.\n\nPax8 says nearly half of small businesses that paid for AI in the past year got a higher charge than they expected. It's their own survey, but I buy the shape of it.\n\nThink about how this stuff sneaks in.\n\nOne person grabs a subscription to write emails. Somebody else turns on an add-on. A free trial quietly stops being free. Then there's usage pricing, where the meter runs while you're at lunch.\n\nNone of those feel like a big decision. That's why nobody's tracking them.\n\nSo before you add one more tool, make a list with three columns.\n\nWhat is it. What does it cost. Who said yes.\n\nIf you can't fill in the third column, you found your problem. Cancel what nobody's using. Put a name next to what stays.\n\nIt's boring. It's also the difference between AI saving you money and AI being one more leak.\n\nCould you fill in all three columns today without opening your card statement?",
+        "Before you give an AI agent the keys, find out if it asks first.\n\nMistral just opened up a new way to build agents that can work for hours or days. Pretty wild. But by default, they run their connected tools without checking with anybody. You have to write the rules that make them stop and ask.\n\nAWS announced something that watches your work and preps follow-ups for you, and they say it sends nothing without your approval.\n\nSame week, very different starting points.\n\nAnd this matters even if you never write a line of code. Picture a brand new hire on day one with access to your email, your invoices, and your customer list. Would you say \"go for it\" and head to lunch?\n\nProbably not. You'd say show me before you send it.\n\nDo that with your agents too. Let them draft, sort, research, and prep all day long. Keep a human on anything that sends, charges, or deletes.\n\nTrust gets earned. Software doesn't get to skip that part.\n\nWhich of your tools can act without asking you right now?",
+        "You might not need new software.\n\nYou might need the stuff you already pay for to talk to each other.\n\nJosh Martinez, who runs an automation agency called Operlo, said pretty much that this week, and I think he nailed it.\n\nLook at where the hours go in a small business. A lead comes in and somebody types it into the CRM. Then types it again into the calendar. Then again into the invoice. The owner finds out a week later that nobody called back.\n\nThat isn't a \"we need a bigger platform\" problem. It's a hallway with no doors between the rooms.\n\nSo start with the annoying part. Not the tool. Write down the one thing you or your team retype every single week. Then ask what it would take for that info to move on its own.\n\nSometimes AI is the answer. Sometimes it's a simple connection that's been sitting there the whole time.\n\nDo more with the same, not the same with less.\n\nWhat did you copy and paste today that you shouldn't have had to?"
+      ],
+      "threads": [
+        "ChatGPT ads are getting a brain of their own. OpenAI says a separate model reads what you're asking and the context around it before advertisers' bids even come into play. Ads stay apart from the answers, they say. But if you run a small business, pay attention, because how well known your brand is counts in that auction too. Being the name people already trust in your town just keeps getting more valuable.",
+        "Zoho added a thing where you describe the little app you wish you had and it builds it inside your CRM. Commission calculator. Onboarding tracker. That kind of stuff. I love this direction because the person who knows the problem best is usually the one stuck doing it by hand, not a developer. It's on their bigger plans for now. Still, start keeping a list of tools you wish existed. That list is about to get useful.",
+        "A shop in Portugal is selling AI setups to small businesses with the price and delivery time right on the page. I kinda love it. So many owners aren't stuck on whether AI matters. They're stuck on where to start, what it costs, and how long it takes. Answer those three before they ever have to ask. That works for way more than AI. What would your thing look like on a menu?"
+      ]
+    }
+  },
+  {
+    "kind": "news",
+    "date": "2026-11-30",
+    "topic": "model_releases",
+    "title": "Chinese giants use only local tech on best open-weight model to date",
+    "url": "https://www.theregister.com/ai-and-ml/2026/11/30/chinese-giants-use-only-local-tech-on-best-open-weight-model-to-date/5313239",
+    "snippet": "# Chinese giants use only local tech on best open-weight model to date\n\n...\n\nSimon Sharwood Simon Sharwood Asia-Pacific Editor \n\n Published mon 30 Nov 2026 // 00:09 UTC \n\nChina Mobile has revealed the most capable open weight model created entirely with Chinese tech.\n\nThe giant carrier\u2019s Xingchen AGI unit, which creates open-source models, last week debuted Xing4.1 Preview \u2013 which it recommends fo"
+  },
+  {
+    "kind": "news",
+    "date": "2026-11-30",
+    "topic": "model_releases",
+    "title": "India\u2019s Push For Sovereign AI: The Launch Of Three Indigenous Foundation Models, 2026",
+    "url": "https://www.impriindia.com/insights/policy-update/indias-push-for-sovereign-ai-the-launch-of-three-indigenous-foundation-models-2026/",
+    "snippet": "# India\u2019s Push for Sovereign AI: The Launch of Three Indigenous Foundation Models, 2026\n\n- November 30, 2026\n- Policy Update, Insights, Science and Technology\n\nPolicy Update Tanisha Pathak\n\n### Introduction\n\nIndia has taken a decisive step toward artificial intelligence self-reliance with the launch of three indigenous foundation models under the IndiaAI Mission: \n\nEKA-1, Dh\u012br 2B, and Dh\u012br 5B. \n\nT"
+  },
+  {
+    "kind": "news",
+    "date": "2026-11-30",
+    "topic": "model_releases",
+    "title": "Z.ai unveils GLM-5.4, its first flagship model using the Loop Transformer architecture: About 750 billion parameters \u2013 Yapay Zek\u00e2 D\u00fcnyas\u0131",
+    "url": "https://www.yapayzekadunyasi.com.tr/en/llms-research/zai-glm-5-4-loop-transformer-unveiled/",
+    "snippet": "# Z.ai unveils GLM-5.4, its first flagship model using the Loop Transformer architecture: About 750 billion parameters\n\n\u2022 November 29, 2026\u2022 0 Comments\n\nImage: Luis Gomes / Pexels\n\nChinese AI company Z.ai has unveiled its new flagship model GLM-5.4. The model was announced as the company\u2019s first to use the Loop Transformer architecture and has about 750 billion parameters. Z.ai said the architectu"
+  },
+  {
+    "kind": "news",
+    "date": "2026-11-30",
+    "topic": "model_releases",
+    "title": "Sber unveils next generation of GigaChat 4, models capable of operating autonomously and solving complex tasks",
+    "url": "https://www.business-standard.com/content/press-releases-ani/sber-unveils-next-generation-of-gigachat-4-models-capable-of-operating-autonomously-and-solving-complex-tasks-126113000930_1.html",
+    "snippet": "# Sber unveils next generation of GigaChat 4, models capable of operating autonomously and solving complex tasks\n\n8 min read Last Updated : Nov 30 2026 | 6:05 PM IST\n\nNew Delhi [India], November 30: The key feature of GigaChat 4 is its ability to handle complex, multistep tasks in their entirety, rather than just addressing individual components. The model autonomously devises a plan, executes it,"
+  },
+  {
+    "kind": "news",
+    "date": "2026-11-30",
+    "topic": "product_releases",
+    "title": "AWS Quick: One AI workspace for work, starting on your PC",
+    "url": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work",
+    "snippet": "# AWS Quick\u2019s new AI-native productivity tools transform how work gets done\n\nNew productivity tools, industry-specific capabilities, hybrid AI on HP AI PCs, and more make AWS Quick the place where people and agents get work done together.\n\nWritten by Jigar Thakkar, Vice President, Agentic AI for Business, AWS Quick\n\nPublished: November 30, 2026\n\n## Key takeaways\n\n- Quick Docs, Quick Sheets, and Qu"
+  },
+  {
+    "kind": "news",
+    "date": "2026-11-30",
+    "topic": "product_releases",
+    "title": "Zoho CRM introduces Vibe, an AI tool that lets users build mini-apps without coding - India Today",
+    "url": "https://www.indiatoday.in/technology/news/story/zoho-crm-introduces-vibe-an-ai-tool-that-lets-users-build-mini-apps-without-coding-3050481-2026-11-30",
+    "snippet": "# Zoho CRM introduces Vibe, an AI tool that lets users build mini-apps without coding\n## Zoho has introduced Vibe, an AI-powered app builder that lets users create custom mini-apps inside Zoho CRM using simple text prompts. From sales dashboards to commission calculators, here's what the tool can do.\nZoho Vibe lets users build mini-apps inside CRM without coding.\nNew Delhi, Nov 30, 2026 18:12 IST\n"
+  },
+  {
+    "kind": "news",
+    "date": "2026-11-30",
+    "topic": "product_releases",
+    "title": "Tencent Launches Hy3D 3.6 to Advance Professional 3D Asset Generation - Tencent",
+    "url": "https://www.tencent.com/tencent-launches-hy3d-3-6-to-advance-professional-3d-asset-generation/",
+    "snippet": "# Tencent Launches Hy3D 3.6 to Advance Professional 3D Asset Generation\n\nNovember 30, 2026\n\nTencent today announced the release of Hy3D 3.6, its latest AI model for generating 3D assets. Designed for professional 3D workflows, the new model improves the generation of detailed, high-polygon (high-poly) models and physically based rendering (PBR) textures.\n\nWith cleaner surfaces, better-defined stru"
+  },
+  {
+    "kind": "news",
+    "date": "2026-11-30",
+    "topic": "product_releases",
+    "title": "AWS Quick now catches what changes in your work and follows up the way you would (Preview) - AWS",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-proactive-capabilities/",
+    "snippet": "# AWS Quick now catches what changes in your work and follows up the way you would (Preview)\n\n Posted on: Nov 30, 2026 \n\nToday, AWS announces that AWS Quick now proactively assists with the changes that affect your work, catching what matters and doing the follow-up the way you would without needing a prompt. Quick already answers your questions and collects your updates in Feed, and now it also k"
+  },
+  {
+    "kind": "news",
+    "date": "2026-11-30",
+    "topic": "product_releases",
+    "title": "Tencent launches Chatterfly voice assistant for writing and editing \u00b7 TechNode",
+    "url": "https://technode.com/2026/11/30/tencent-launches-chatterfly-voice-assistant-for-writing-and-editing/",
+    "snippet": "# Tencent launches Chatterfly voice assistant for writing and editing \n\n by TechNode Feed Nov 30, 2026 \n\nDonald Wu / Unsplash\n\nTencent launched Chatterfly on Monday, bringing its AI voice assistant to Windows, macOS, Android and iOS. The product lets users dictate loosely structured thoughts, add details or correct themselves mid-sentence, then receive organized text based on the full recording.\n\n"
+  },
+  {
+    "kind": "news",
+    "date": "2026-11-30",
+    "topic": "ai_agents",
+    "title": "Mistral Opens Managed Agents and Agents SDK to Public Preview | AI Weekly",
+    "url": "https://aiweekly.co/alerts/mistral-opens-managed-agents-and-agents-sdk-to-public-preview",
+    "snippet": "By Alexis Dufresne \u00b7 Published November 30, 2026 at 11:04 UTC \u00b7 Updated November 30, 2026 at 11:15 UTC \n\n## TL;DR\n\n- Mistral's Managed Agents and Agents SDK entered public preview, with private-cloud and on-premises deployments scheduled for the end of November.\n- If a machine crashes, a deployed turn resumes from its last finished model or tool call, and the calling application can exit between r"
+  },
+  {
+    "kind": "news",
+    "date": "2026-11-30",
+    "topic": "ai_agents",
+    "title": "Sber launches open framework Evolution for self-improving AI agents",
+    "url": "https://grom.press/en/read/sber-launches-open-framework-evolution-for-self-improving-ai-agents-a33c9131ea5d/",
+    "snippet": "Sber has introduced the open framework Evolution, which lets AI agents improve their skills based on accumulated experience. In tests, the share of successfully completed tasks rose by 7.2 to 16.4 percent compared with regular agents, according to Sber.\n\nG\u0420\u0435\u0434\u0430\u043a\u0446\u0438\u044f GROM 29 November 2026, 13:19 Save Share\n\nSber has presented the open framework Evolution at the AI Journey conference. The technology w"
+  },
+  {
+    "kind": "news",
+    "date": "2026-11-30",
+    "topic": "ai_agents",
+    "title": "Simplified external tool integration for AgentCore harness is now available in preview     - AWS",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/agentcore-connections-preview/",
+    "snippet": "Posted on: Nov 29, 2026 \n\nAmazon Bedrock AgentCore now provides a simplified console experience for connecting AgentCore harness agents to external tools in preview. Previously, developers needed to manage complex gateway constructions directly in their workflows. With this new console experience, an administrator sets up a tool once and approves the actions agents can take. Developers then attach"
+  },
+  {
+    "kind": "news",
+    "date": "2026-11-30",
+    "topic": "ai_small_business",
+    "title": "Orvis AI Crosses 50,000 Subscriptions Within a Month of Launch, Signalling a New Era for the One-Person Business",
+    "url": "https://www.business-standard.com/content/press-releases-ani/orvis-ai-crosses-50-000-subscriptions-within-a-month-of-launch-signalling-a-new-era-for-the-one-person-business-126113000950_1.html",
+    "snippet": "5 min read Last Updated : Nov 30 2026 | 5:45 PM IST\n\nGurgaon (Haryana) [India], November 30: Orvis, an AI-powered workspace built for small business owners, freelancers, solopreneurs and enterprises, crossed 50,000 subscriptions within its first month. The platform was founded by Ankit Sinha, a Forbes-listed entrepreneur and Entrepreneur India 35 Under 35 (2026) awardee, and went live in September"
+  },
+  {
+    "kind": "news",
+    "date": "2026-11-30",
+    "topic": "ai_small_business",
+    "title": "Grab, SUTD & IMDA launch practical AI training for SMEs | Grab SG",
+    "url": "https://www.grab.com/sg/press/others/grab-teams-up-with-sutd-in-partnership-with-imda-to-help-singapores-smes-improve-business-operations-with-practical-ai/",
+    "snippet": "Others November 30, 2026\n\n## Grab teams up with SUTD, in partnership with IMDA, to help Singapore\u2019s SMEs improve business operations with practical AI\n\n The two-day workshop pairs SUTD\u2019s design-thinking approach with practical AI frameworks from Grab, and hands-on experience with IMDA pre-approved AI solutions. \n\nSINGAPORE, 30 November 2026 \u2014 As part of Grab\u2019s AI Programme for SMEs, GrabAcademy an"
+  },
+  {
+    "kind": "news",
+    "date": "2026-11-30",
+    "topic": "ai_small_business",
+    "title": "IA Portugal Opens Online Shop Selling Ready-Made AI to SMEs at Fixed Prices | ai.pt",
+    "url": "https://ai.pt/en/news/ia-portugal-opens-online-shop-selling-ready-made-ai-to-smes-at-fixed-pri-082ac3/",
+    "snippet": "# IA Portugal Opens Online Shop Selling Ready-Made AI to SMEs at Fixed Prices\n\nIA Portugal, a brand of the Portuguese agency Drivenly, lists AI diagnostics, training, automations and chatbots with published prices and delivery times, aimed at the cost and timing doubts that hold back small businesses.\n\nai.pt 29 Nov 2026 \u00b7 Newsroom \u00b7 2 min read\n\nA shelf unit holding six rectangular crates of differ"
+  },
+  {
+    "kind": "news",
+    "date": "2026-11-30",
+    "topic": "ai_small_business",
+    "title": "The AI Bill Is Due, And Small Businesses Are Getting Surprised",
+    "url": "https://www.forbes.com/councils/forbestechcouncil/2026/11/30/the-ai-bill-is-due-and-small-businesses-are-getting-surprised/",
+    "snippet": "By Nick Heddy,\n\nForbes Councils Member.\n\nNov 30, 2026, 01:15am EST\n\nNick Heddy serves as President and Chief Commerce Officer (CCO) at Pax8.\n\n \n\ngetty\n\n\u200bAI bill shock is hitting companies as deployment widens. Just look at Uber reportedly burning through its 2026 AI budget in four months. \n\nThat sticker shock is not just an enterprise problem. My company, Pax8, recently conducted our Q3 SMB AI Pul"
+  },
+  {
+    "kind": "news",
+    "date": "2026-11-30",
+    "topic": "ai_small_business",
+    "title": "Operlo Deploys Custom AI Automation Systems to Help B2B and B2C Businesses Save Time and Scale Operations - IssueWire",
+    "url": "https://www.issuewire.com/operlo-deploys-custom-ai-automation-systems-to-help-b2b-and-b2c-businesses-save-time-and-scale-operations-1883062915048845",
+    "snippet": "## From local service technicians to commercial enterprises, Operlo connects existing software into production-ready AI workflows that eliminate manual tasks, capture leads, and cut operational costs \n\n- operlo\n\n Des Moines, Washington Nov 29, 2026 (Issuewire.com) - Operlo, a specialized AI automation agency, has announced the expansion of its custom AI systems designed to help both B2B and B2C bu"
+  },
+  {
+    "kind": "news",
+    "date": "2026-11-30",
+    "topic": "ai_labs",
+    "title": "OpenAI details ChatGPT ad stack orchestrator | TLDR",
+    "url": "https://tldr.tech/story/457f3293-5f5f-46ed-b88b-d2f040ac2f0d",
+    "snippet": "OpenAI details ChatGPT ad stack orchestrator | TLDR\n\n# OpenAI details ChatGPT ad stack orchestrator\n\nOpenAI detailed the technical architecture of its new advertising stack for ChatGPT, which uses a specialized LLM called the orchestrator to assess user intent, conversational context, and user value before considering advertiser bids. According to the company, ads will appear separately from answe"
+  },
+  {
+    "kind": "news",
+    "date": "2026-11-30",
+    "topic": "ai_labs",
+    "title": "Gemini-embedding-2 reaches SciFact plateau at 768d | TLDR",
+    "url": "https://tldr.tech/story/e7e59e68-be14-45da-a43b-f25becae4c52",
+    "snippet": "Gemini-embedding-2 reaches SciFact plateau at 768d | TLDR\n\n# Gemini-embedding-2 reaches SciFact plateau at 768d\n\nOn the BEIR SciFact retrieval benchmark, gemini-embedding-2 reaches its full 3,072-dimension retrieval ceiling at 768 dimensions with zero loss in nDCG@10. Quantizing vectors from 32-bit float to 16-bit float halfvec cuts vector and HNSW index storage in half while changing nDCG@10 by 0"
+  },
+  {
+    "kind": "news",
+    "date": "2026-11-30",
+    "topic": "ai_labs",
+    "title": "Anthropic rewrites Claude API from Python to Rust in five\u2026 | TLDR",
+    "url": "https://tldr.tech/story/831591a4-3d79-452b-8aa1-0d5a94c7762b",
+    "snippet": "Anthropic rewrites Claude API from Python to Rust in five\u2026 | TLDR\n\n# Anthropic rewrites Claude API from Python to Rust in five months\n\nListened to How Anthropic builds software in 2026 with Katelyn Lesse by Gergely Orosz Post details Katelyn Lesse explains how Anthropic rewrote Claude\u2019s API in Rust and how AI agents are changing engineering at the company. Open article \u2192"
+  },
+  {
+    "kind": "news",
+    "date": "2026-11-30",
+    "topic": "ai_labs",
+    "title": "GPT-6.2 Sol outperforms GPT-6.1 Sol on Go tasks, higher\u2026 | TLDR",
+    "url": "https://tldr.tech/story/6d5603d0-b876-48a6-8ecb-da7ee9435443",
+    "snippet": "GPT-6.2 Sol outperforms GPT-6.1 Sol on Go tasks, higher\u2026 | TLDR\n\n# GPT-6.2 Sol outperforms GPT-6.1 Sol on Go tasks, higher costs with skills\n\nAn evaluation of OpenAI's GPT-6.2 Sol on 24 Go repository tasks reveals that it achieves higher test pass rates and leaner small-fix diffs than GPT-6.1 Sol, while utilizing parallel batching, inline Python editing scripts, test-driven development, and review"
   }
 ]
