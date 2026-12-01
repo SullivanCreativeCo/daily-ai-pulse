@@ -34942,5 +34942,199 @@
     "title": "GPT-6.2 Sol outperforms GPT-6.1 Sol on Go tasks, higher\u2026 | TLDR",
     "url": "https://tldr.tech/story/6d5603d0-b876-48a6-8ecb-da7ee9435443",
     "snippet": "GPT-6.2 Sol outperforms GPT-6.1 Sol on Go tasks, higher\u2026 | TLDR\n\n# GPT-6.2 Sol outperforms GPT-6.1 Sol on Go tasks, higher costs with skills\n\nAn evaluation of OpenAI's GPT-6.2 Sol on 24 Go repository tasks reveals that it achieves higher test pass rates and leaner small-fix diffs than GPT-6.1 Sol, while utilizing parallel batching, inline Python editing scripts, test-driven development, and review"
+  },
+  {
+    "kind": "digest",
+    "date": "2026-12-01",
+    "headline": "OpenAI put out a post saying people have to stay in control of the future, including limits on how far past us AI gets to go.",
+    "url": "archive/2026-12-01.html",
+    "posts": {
+      "linkedin": [
+        "The most useful AI feature right now might be a yes button.\n\nCloudera just launched agents that lay out a plan and change nothing until you approve it. Meshy has one that designs 3D prints, then stops and asks before anything goes to the printer.\n\nI love that.\n\nBecause most business owners I picture aren't scared of AI being dumb. They're scared of it doing something in their name while they're not looking. An email to the wrong person. A price that's off. A refund nobody okayed.\n\nSo start there.\n\nLet it draft the follow-up. You hit send. Let it sort the inbox. You decide who matters. Let it build the quote. You check the number.\n\nYou still get the hours back. You just don't have to hand over the keys to get them.\n\nAnd after a few weeks you'll know which things you're fine letting it run, because you watched it work.\n\nWhat's the one task you'd hand off tomorrow if you knew nothing went out without your okay?",
+        "A college kid made wildflower seeds interesting.\n\nWildflower seeds. About as boring as a product gets.\n\nCaleb coats each one, colors it to match the flower it grows into, and sells them in a shaker. He told The Koerner Office he did around $100,000 in his first 4 months.\n\nHe didn't invent a flower.\n\nHe changed how it feels to plant one. Now you can see what you're getting. You can shake it over the dirt. A kid can do it. You could hand it to somebody as a gift and they'd get it immediately.\n\nI think a lot of us sit around waiting on a brand new idea. Meanwhile there's something ordinary right in front of us that's annoying to use, ugly to look at, or confusing to buy.\n\nFix that part.\n\nSame service, packaged so people understand it. Same product, easier to start. Same advice, written down where somebody can use it on a Tuesday night.\n\nWould someone pay for that? I think someone would.\n\nWhat's the boring thing you already know how to do that could be handed over a better way?",
+        "Go buy your own thing today.\n\nI was reading about Smart Biz iT, a small cybersecurity shop in Detroit. They were getting a product ready, and their AI assistant noticed the payment flow assumed every customer already had an account.\n\nSo a brand new customer couldn't get from signing up to paying.\n\nThe one person you most want to get through couldn't get through.\n\nThey caught it before launch. And it's an OpenAI customer story, so of course the AI looks good. But the problem is so normal.\n\nWe build the thing. We test it while logged in. We know where every button is. Then a stranger shows up and hits a wall we've never seen, and they don't email us about it. They just leave.\n\nSo open a private window. Use a different email. Fill out your own contact form. Book your own calendar. Try to give yourself money on your phone.\n\nAsk an AI to walk through it too if you want. Tell it to act like someone who's never heard of you.\n\nWhen's the last time you went through your own front door?"
+      ],
+      "threads": [
+        "Somebody asked an AI for a pelican riding a bike. One that pedals when you turn the wheel.\n\nMeshy's agent came back with 45 printable parts, found a spot that rubbed, and fixed it before anything printed.\n\nIt's a ridiculous request. That's why I like it.\n\nThe silly little idea you'd never learn CAD for is suddenly kinda possible. What would you make first?",
+        "Mistral put out a model that lets you search video and photos by typing what you're looking for.\n\nIt needs some serious hardware, so don't clear your weekend.\n\nBut as somebody who comes from photography, I keep thinking about all the good stuff buried in old folders. The shot you remember perfectly and can't find.\n\nThere are stories sitting on hard drives right now. Which one would you go looking for?",
+        "There are founders giving their code away for free and still making real money.\n\nThe free version is there if you wanna run it yourself. Most people don't. So they pay for the hosted one.\n\nThat clicked for me. People will pay to skip the setup, even when they can see exactly how it works.\n\nWhat are you already doing for yourself that someone else would find useful?"
+      ]
+    }
+  },
+  {
+    "kind": "youtube",
+    "date": "2026-12-01",
+    "source": "The Koerner Office",
+    "title": "He Added Color to a Boring Product. Now It Makes $1,000/Day",
+    "url": "https://www.youtube.com/watch?v=eugpHD7Wwdc",
+    "video_id": "eugpHD7Wwdc"
+  },
+  {
+    "kind": "youtube",
+    "date": "2026-12-01",
+    "source": "Startup Ideas Podcast",
+    "title": "Open Source + AI is Creating Millionaires",
+    "url": "https://www.youtube.com/watch?v=MVUWsJIktdA",
+    "video_id": "MVUWsJIktdA"
+  },
+  {
+    "kind": "youtube",
+    "date": "2026-12-01",
+    "source": "AI Daily Brief",
+    "title": "AI Acceleration Controversies",
+    "url": "https://www.youtube.com/watch?v=iRljOWmhrMg",
+    "video_id": "iRljOWmhrMg"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-01",
+    "topic": "model_releases",
+    "title": "NVIDIA Open Models Advance Frontier for Enterprises and Industries | NVIDIA Newsroom",
+    "url": "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries",
+    "snippet": "# NVIDIA Open Models Advance Frontier for Enterprises and Industries\n\nNVIDIA Nemotron 4 Family to Debut With Nemotron 4 Super for Enterprise Agents, Alongside Open Models for Financial Services, Self-Driving and Healthcare and a New Model Risk Bench Built With Technology Leaders\n\n December 1, 2026 \n\n \n\nNews Summary:\n\n- NVIDIA Nemotron 4 Super delivers the highest efficiency in its class to generat"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-01",
+    "topic": "model_releases",
+    "title": "Introducing Olmicro: Small, efficient hybrid models built in the open  | Ai2",
+    "url": "https://allenai.org/blog/olmicro",
+    "snippet": "# Introducing Olmicro: Small, efficient hybrid models built in the open\n\nNovember 30, 2026\n\nToday we\u2019re releasing Olmicro, a suite of five fully open base language models ranging from 275 million to 2.7 billion parameters. Built for research and experimentation, Olmicro gives researchers and developers a way to study and adapt modern language models with modest compute resources.\n\nModel suites, or"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-01",
+    "topic": "model_releases",
+    "title": "Yandex has introduced YandexGPT Lite of the third generation | AKM EN",
+    "url": "https://www.akm.ru/eng/press/yandex-has-introduced-yandexgpt-lite-of-the-third-generation/",
+    "snippet": "# Yandex has introduced YandexGPT Lite of the third generation\n\n Yandex 01 December 2026 14:18\n\n Yandex has launched YandexGPT 3 Lite is a lightweight version of its own generative neural network of the third generation. It will be available to customers of the Yandex Cloud cloud platform via the API. The new model is useful in scenarios where response speed is important: for example, it can be us"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-01",
+    "topic": "model_releases",
+    "title": "Meta publishes 2.5B-parameter MobileLLM-R2 models | AI.info",
+    "url": "https://ai.info/news/meta-mobilellm-r2-2-5b-models",
+    "snippet": "# Meta publishes 2.5B-parameter MobileLLM-R2 models\n\nMeta has made base and instruction-tuned versions of its 2.5-billion-parameter MobileLLM-R2 model available through Hugging Face. The instruction model also comes in files for llama.cpp, with access subject to conditions.\n\nAI.info Team \u00b7 \u00b7 fact-checked \u00b7 against 3 sources \u2193 \u00b7 Published 1 Dec 2026\n\nMeta has made a 2.5-billion-parameter MobileLLM-"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-01",
+    "topic": "product_releases",
+    "title": "Meshy Opens a Desktop AI Agent That Builds Printable Models",
+    "url": "https://3dprinting.com/news/meshy-opens-a-desktop-ai-agent-that-builds-printable-models/",
+    "snippet": "# Meshy Opens a Desktop AI Agent That Builds Printable Models\n\nDecember 1, 2026 \n\nAI 3D company Meshy opened a desktop AI agent that turns a short description into a printable 3D model and sets up the slicer.\n\nMeshy Agent Desktop App tests a pelican bike before printing. It found a rub at 120 degrees, moved the front wheel 5 mm and passed all 36 checks (Image: Meshy)\n\nFor most people with a 3D pri"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-01",
+    "topic": "product_releases",
+    "title": "ByteDance\u2019s CapCut lands in ChatGPT as Chinese AI firms press advantage in video | South China Morning Post",
+    "url": "https://www.scmp.com/tech/article/3376451/bytedances-capcut-lands-chatgpt-chinese-ai-firms-press-advantage-video?module=latest&pgtype=homepage",
+    "snippet": "# ByteDance\u2019s CapCut lands in ChatGPT as Chinese AI firms press advantage in video\n\nPlug-in allowing conversational video generation and editing joins video-creation plug-in from Kuaishou\u2019s Kling AI in OpenAI\u2019s ecosystem\n\nAnn Cao in Shanghai\n\nPublished: 7:30pm, 1 Dec 2026\n\nByteDance\u2019s artificial intelligence-powered tool for video editing, CapCut, has joined Kuaishou Technology\u2019s Kling AI as a Chi"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-01",
+    "topic": "product_releases",
+    "title": "Spectro Cloud Brings Governed AI Agents Inside the Perimeter with PaletteAI Agent Launchpad",
+    "url": "https://www.businesswire.com/news/home/20261201166202/en/Spectro-Cloud-Brings-Governed-AI-Agents-Inside-the-Perimeter-with-PaletteAI-Agent-Launchpad",
+    "snippet": "Spectro Cloud Brings Governed AI Agents Inside the Perimeter with PaletteAI Agent Launchpad\n\nNow in early preview, Agent Launchpad implements NVIDIA\u2019s OpenShell Reference Architecture to give enterprise agents an identity, a permission boundary, a token budget and an audit trail, with NVIDIA Sentry on NVIDIA BlueField to enforce the same policy in silicon.\n\nSpectro Cloud brings governed AI agents "
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-01",
+    "topic": "product_releases",
+    "title": "AWS gives itself kick in the PaaS by adding agents for easier deployments",
+    "url": "https://www.theregister.com/ai-and-ml/2026/12/01/aws-gives-itself-kick-in-the-paas-by-adding-agents-for-easier-deployments/5313574",
+    "snippet": "# AWS gives itself kick in the PaaS by adding agents for easier deployments \n\n Cloud giant admits you need help to get apps running so turns up the volume for the Amplify service \n\n Thomas Claburn Thomas Claburn AI AND SOFTWARE REPORTER \n\n Published tue 1 Dec 2026 // 05:51 UTC \n\nAWS is taking another shot at making Amplify, its platform for building web and mobile applications atop AWS services, a"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-01",
+    "topic": "ai_agents",
+    "title": "Vercel Makes Eve 1.0 Generally Available for Building Production-Ready Agents | Built In San Francisco",
+    "url": "https://www.builtinsf.com/articles/vercel-eve-agentic-infrastructure-release-20261130",
+    "snippet": "# Vercel Makes Eve 1.0 Generally Available for Building Production-Ready Agents\n\n The upgraded open-source framework features faster turn times, expanded integrations and improvements across observability and security controls. \n\n Written by Rose Velazquez Published on Nov. 30, 2026\n\nImage: Shutterstock\n\nREVIEWED BY\n\nSara B.T. Thiel\n\nAgentic infrastructure company Vercel recently announced the gen"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-01",
+    "topic": "ai_agents",
+    "title": "Cloudera Introduces Maui, Bringing Agentic AI to Enterprise Data Wherever It Runs",
+    "url": "https://www.cloudera.com/about/news-and-blogs/press-releases/2026-11-30-cloudera-introduces-maui-bringing-agentic-ai-to-enterprise-data-wherever-it-runs.html",
+    "snippet": "# Cloudera Introduces Maui, Bringing Agentic AI to Enterprise Data Wherever It Runs\n\nNew Maui multi-agent interface coordinates specialized private AI agents across Cloudera and partner services, enabling enterprises to interact with their data through natural language prompts in their own cloud, data center, sovereign or air-gapped environment, with users approving changes before they run.\n\nSan J"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-01",
+    "topic": "ai_agents",
+    "title": "SAP\u30b8\u30e3\u30d1\u30f3\u3001\u57fa\u5e79\u696d\u52d9\u5411\u3051AI\u30a8\u30fc\u30b8\u30a7\u30f3\u30c8\u3092\u63d0\u4f9b\u958b\u59cb - SAP Japan \u30d7\u30ec\u30b9\u30eb\u30fc\u30e0",
+    "url": "https://news.sap.com/japan/2026/12/1201_sap-japan-launches-ai-agents-for-core-business-operations/",
+    "snippet": "# SAP\u30b8\u30e3\u30d1\u30f3\u3001\u57fa\u5e79\u696d\u52d9\u5411\u3051AI\u30a8\u30fc\u30b8\u30a7\u30f3\u30c8\u3092\u63d0\u4f9b\u958b\u59cb\n\n by SAP News \n\n 12\u6708 1, 2026 \n\nAI\u30a8\u30fc\u30b8\u30a7\u30f3\u30c8\u306e\u5229\u7528\u3092\u652f\u3048\u308bUX\u300cJoule Work\u300d\u3068 \u958b\u767a\u57fa\u76e4\u300cJoule Studio\u300d\u306e\u4e00\u822c\u63d0\u4f9b\n\nSAP\u30b8\u30e3\u30d1\u30f3\u682a\u5f0f\u4f1a\u793e\uff08\u672c\u793e\uff1a\u6771\u4eac\u90fd\u5343\u4ee3\u7530\u533a\u3001\u4ee3\u8868\u53d6\u7de0\u5f79\u793e\u9577\uff1a\u5800\u5ddd \u5609\u6717\u3001\u4ee5\u4e0bSAP\u30b8\u30e3\u30d1\u30f3\uff09\u306f\u3001\u4f01\u696d\u306e\u57fa\u5e79\u696d\u52d9\u3092\u652f\u63f4\u3059\u308b\u6a19\u6e96AI\u30a8\u30fc\u30b8\u30a7\u30f3\u30c8\u306e\u4e00\u822c\u63d0\u4f9b\u3092\u9806\u6b21\u958b\u59cb\u3057\u305f\u3053\u3068\u3092\u767a\u8868\u3057\u307e\u3059\u3002\u3042\u308f\u305b\u3066\u3001AI\u30a8\u30fc\u30b8\u30a7\u30f3\u30c8\u3092\u5229\u7528\u3059\u308b\u305f\u3081\u306eUX\u300cJoule Work\uff08\u30b8\u30e5\u30fc\u30eb\u30ef\u30fc\u30af\uff09\u300d\u3068\u4f01\u696d\u72ec\u81ea\u306eAI\u30a8\u30fc\u30b8\u30a7\u30f3\u30c8\u3092\u958b\u767a\u30fb\u62e1\u5f35\u3059\u308b\u305f\u3081\u306e\u958b\u767a\u57fa\u76e4\u300cJoule Studio\uff08\u30b8\u30e5\u30fc\u30eb\u30b9\u30bf\u30b8\u30aa\uff09\u300d\u306e\u4e00\u822c\u63d0\u4f9b\u3082\u6bb5\u968e\u7684\u306b\u958b\u59cb\u3057\u307e\u3059\u3002\n\nSAP\u306f\u3001\u4f01\u696d\u5909\u9769\u30d3\u30b8\u30e7\u30f3Autonomous Enterprise\uff08\u81ea\u5f8b\u578b\u30a8\u30f3\u30bf\u30fc\u30d7\u30e9\u30a4\u30ba\uff09\u306e\u3082\u3068\u3001\u57fa\u5e79\u696d\u52d9\u5411\u3051\u306eAI\u30a2\u30b7\u30b9\u30bf\u30f3\u30c8/\u30a8\u30fc\u30b8\u30a7\u30f3\u30c8\u7fa4\u3067\u3042"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-01",
+    "topic": "ai_small_business",
+    "title": "Best AI Tools for Small Businesses in 2027: Top Picks, Pricing & Use Cases - DEV Community",
+    "url": "https://dev.to/ayushi0108/best-ai-tools-for-small-businesses-in-2027-top-picks-pricing-use-cases-4612",
+    "snippet": "A local bakery and a digital marketing agency have very different problems. So do an independent consultant and someone running an online clothing store. Recommending the same collection of software to all of them doesn't make much sense.\n\n...\n\n## 1. ChatGPT: Probably Where I'd Start\nWebsite copy, emails, proposals, social media captions, meeting notes. It's surprising how much of running a busine"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-01",
+    "topic": "ai_small_business",
+    "title": "Smart Biz iT builds a cyber coach for small businesses with dots | OpenAI",
+    "url": "https://openai.com/business/customer-stories/smart-biz-it-dots/",
+    "snippet": "Founder Shawn Thornton\u2019s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.\n\nShawn Thornton is building a cybersecurity product while running the services business behind it. At Detroit-based \u2060(opens in a new window) Smart Biz iT\u2060(opens in a new window), his team helps startups and small businesses protect their data and prepar"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-01",
+    "topic": "ai_small_business",
+    "title": "All Aces, Inc. Launches NextWorkflow to Help Purpose-Driven",
+    "url": "https://www.globenewswire.com/news-release/2026/11/30/3412085/0/en/all-aces-inc-launches-nextworkflow-to-help-purpose-driven-organizations-use-ai-effectively-responsibly.html",
+    "snippet": "November 30, 2026 10:00 ET | Source: All Aces, Inc. \n\nBoston, MA, Nov. 30, 2026 (GLOBE NEWSWIRE) -- As organizations rush to adopt AI, many small teams are left with tools they did not choose, workflows no one mapped and no clear accountability when an automation or AI system gets something wrong. NextWorkflow, an All Aces brand launched by Dr. Atyia Martin, Boston\u2019s first Chief Resilience Officer"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-01",
+    "topic": "ai_labs",
+    "title": "Mistral Multimodal Embed, aka Clipstral | Mistral",
+    "url": "https://mistral.ai/news/mistral-multimodal-embed/",
+    "snippet": "# Introducing Mistral Multimodal Embed\n\nNovember 30, 2026\n\nBy Mistral\n\nSummary\n\nMistral Multimodal Embed, aka Clipstral, is a powerful 1.2B-parameter open-weight multimodal model that unifies images, videos, and multilingual text into a shared embedding space, outperforming larger models in zero-shot image and video retrieval and classification. It handles native-resolution inputs and arbitrarily "
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-01",
+    "topic": "ai_labs",
+    "title": "How autonomous agents are reshaping software engineering",
+    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+    "snippet": "# How agents are reshaping software engineering\n\nNov 30, 2026\n\n Google Antigravity lead Varun Mohan shares how he uses Antigravity, how his team coordinates multiple frontier models inside a single task, where software development is headed next, and more. \n\nLindsay Schneider\n\nContributor\n\n \n\nVarun Mohan has spent years building tools for developers, and now leads Google Antigravity at Google Deep"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-01",
+    "topic": "ai_labs",
+    "title": "Intelligent UI in ChatGPT | OpenAI Help Center",
+    "url": "https://help.openai.com/en/articles/20001598-intelligent-ui-in-chatgpt?silentLogin=done",
+    "snippet": "# Intelligent UI in ChatGPT\n\nIntelligent UI lets ChatGPT combine text, visuals, and interactive elements in your conversations.\n\nUpdated: 15 hours ago\n\nIntelligent UI lets ChatGPT shape each answer with the right layout, visuals, and interactivity for what you want to understand or do, directly in the conversation.\n\n## How does Intelligent UI work?\n\nWe\u2019ve trained GPT-6 to compose responses using t"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-01",
+    "topic": "ai_labs",
+    "title": "Finding and fixing an 18-year-old vulnerability in server firmware \\ Anthropic",
+    "url": "https://www.anthropic.com/research/server-firmware-vulnerability",
+    "snippet": "# Finding and fixing an 18-year-old vulnerability in server firmware\n\nNov 30, 2026\n\nFrontier Red Team\n\nAlex Matrosov\n\nIn early September, we used an unreleased, internal research model to analyze the networking code in EDK II, an open-source project that underpins most server firmware, and identified a security flaw, CVE-2026-97631. Our team reproduced the vulnerability on reference firmware in a "
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-01",
+    "topic": "ai_labs",
+    "title": "People must remain in control of the future | OpenAI",
+    "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+    "snippet": "November 30, 2026\n# People must remain in control of the future\nBy Sam Altman, Greg Brockman, and OpenAI\nOur core belief is that AI should maximize human empowerment and ensure that people remain in control of the future. This is both the reason to keep building AI and the reason to place limits on how capable superintelligence becomes relative to people.\nAI is already accelerating scientific disc"
   }
 ]
