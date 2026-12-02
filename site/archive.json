@@ -35136,5 +35136,215 @@
     "title": "People must remain in control of the future | OpenAI",
     "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
     "snippet": "November 30, 2026\n# People must remain in control of the future\nBy Sam Altman, Greg Brockman, and OpenAI\nOur core belief is that AI should maximize human empowerment and ensure that people remain in control of the future. This is both the reason to keep building AI and the reason to place limits on how capable superintelligence becomes relative to people.\nAI is already accelerating scientific disc"
+  },
+  {
+    "kind": "digest",
+    "date": "2026-12-02",
+    "headline": "Zapier opened a public beta where your AI agent builds the Zap for you.",
+    "url": "archive/2026-12-02.html",
+    "posts": {
+      "linkedin": [
+        "Zapier just let your AI agent build the automation for you.\n\nNot a template. Not a drag-and-drop canvas. You're working in Claude or ChatGPT, you ask for the same thing a few times, and the agent offers to turn it into a Zap and deploy it.\n\nIt's in public beta today.\n\nHere's the part I keep chewing on. Building the thing is about to be the cheap part.\n\nThe part that stays hard is knowing which thing is worth automating in the first place. A lead rule that fits a plumber's week is not the one that fits a dentist's.\n\nZapier says it'll fix a Zap on its own when it breaks, and ask first on the risky stuff. Great. Until the Zap quietly does the wrong thing, perfectly.\n\nSo who's watching that?\n\nI think it's whoever sat in the room and learned how the business actually runs. Not the person who knows the tool.\n\nWould someone pay for that? I think someone would pay for that.",
+        "Salesforce is giving its AI agent to small businesses at no extra cost.\n\nIt's inside the Starter and Pro Suite plans. No setup, no added fee, and it shows every change it wants to make before it saves anything.\n\nSame week, GoDaddy put a plugin inside ChatGPT. Check a domain, add business email and hosting, all in the chat. No account needed to start.\n\nNot long ago a small business owner had to go find AI.\n\nNow it shows up inside tools they already pay for.\n\nThat changes what you can sell. \"We set up an AI agent\" stops being a service when the agent comes in the box.\n\nWhat doesn't come in the box is somebody who knows this owner hates phone calls, that her booking system is a spreadsheet, and that the follow-up text should sound like her and not a robot.\n\nThat gap is smaller than it used to be. It's not gone.\n\nWhat's the thing a built-in agent still can't do for the owner you know best?",
+        "There's a free GitHub repo with 38,000 stars that watches security cameras and texts the owner at 2am when somebody's in the lot.\n\nIt costs nothing.\n\nCorey Ganim's pitch is that a car lot owner will pay a setup fee somewhere around $1,000 to $2,000, plus up to $150 a month, to have it running.\n\nNobody's paying for the code. The code is free.\n\nThey're paying to not think about it.\n\nThat's not just a service, that's a weight removal product.\n\nSame with his other picks. An inventory tracker for people living in spreadsheets. A chatbot builder that books calls. A GPS tracker for crews. All free. All just sitting there.\n\nThe owner doesn't know they exist. And if they did, they still wouldn't set up a dedicated PC on a Saturday.\n\nI'm not saying copy the list. I'm saying look at what you already know how to set up that somebody else keeps putting off.\n\nWhat are you already doing for yourself that someone else would find useful?"
+      ],
+      "threads": [
+        "Anthropic and OpenAI both put out essays within hours of each other saying the same thing. Humans have to stay in control.\n\nOpenAI's line was that they'd rather never build superintelligence than build it in a way that surrenders control.\n\nI believe the sentence. The part I'm watching is the next year, when somebody has to write down what \"in control\" means and who gets to check.\n\nEverybody agrees on the sentence. Nobody's agreed on the checklist yet.",
+        "Ridge Wallet's CEO says 100+ people bought wallets straight from ChatGPT this Black Friday. Last year it was zero.\n\nThat's under 1% of his revenue. He's betting it goes 100x anyway.\n\nThe one I'd watch is Tin Can, the screenless phone for kids. They saw 4x sales from agent sourcing. Nobody typed a big brand name. Somebody described what they actually wanted and the agent found the weird little shop.\n\nSmall shops don't have to win the ad game. They have to be easy to describe.",
+        "Google finally gave small sites a number.\n\nSearch Console now shows clicks and click-through from AI Overviews and AI Mode, not just impressions. Google says nearly a third of those clicks go to a site the person hadn't visited from Search in the past year.\n\nSo the AI box isn't only taking. Some of it is introducing you to strangers.\n\nIf you run SEO for anybody, I'd look at it this week. I bet what their pages are getting asked about is weirder than their keyword list."
+      ]
+    }
+  },
+  {
+    "kind": "youtube",
+    "date": "2026-12-02",
+    "source": "The Koerner Office",
+    "title": "Yes, Big Companies Really Pay People to Secretly Check Their Stores [NO ADS + EARLY ACCESS]",
+    "url": "https://www.youtube.com/watch?v=VMlxcYAIGJ4",
+    "video_id": "VMlxcYAIGJ4"
+  },
+  {
+    "kind": "youtube",
+    "date": "2026-12-02",
+    "source": "Corey Ganim",
+    "title": "5 github repos that are SOMEHOW free??",
+    "url": "https://www.youtube.com/watch?v=2CTfibwmuxI",
+    "video_id": "2CTfibwmuxI"
+  },
+  {
+    "kind": "youtube",
+    "date": "2026-12-02",
+    "source": "AI Daily Brief",
+    "title": "People Must Remain in Control of the Future",
+    "url": "https://www.youtube.com/watch?v=ZwmxdMyfEkU",
+    "video_id": "ZwmxdMyfEkU"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-02",
+    "topic": "model_releases",
+    "title": "Introducing Amazon Ergo: A fast, cost-effective open-weights model",
+    "url": "https://www.aboutamazon.com/amazon-ergo",
+    "snippet": "# Introducing Amazon Ergo\n\nA fast, cost-effective frontier open-weights model for software engineering and agentic workflows.\n\nWritten by Amazon Frontier Model Research (FMR)\n\nPublished: December 01, 2026\n\nToday we are introducing Amazon Ergo, an agentic reasoning model built for real-world work. We\u2019ve designed Ergo to excel at enterprise agent and software development work while being one of the "
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-02",
+    "topic": "model_releases",
+    "title": "Prior Labs Releases TabPFN-4: A Tabular Foundation Model That Uses 10M Rows as Context in One Forward Pass",
+    "url": "https://www.marktechpost.com/2026/12/02/prior-labs-tabpfn-4-tabular-foundation-model-10-million-rows/",
+    "snippet": "By\n\nAsif Razzaq\n\nDecember 2, 2026\n\nPrior Labs has released TabPFN-4, the next version of its tabular foundation model. TabPFN-4 can use 10 million rows as context in a single forward pass. That is 10x the 1M-row ceiling of TabPFN-3.5. For developers, the pitch is large tables with no per-dataset training and no tuning loop. The model is live through the Prior Labs API.\n\n## TL;DR\n\n- Size: Context o"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-02",
+    "topic": "model_releases",
+    "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+    "snippet": "Dec 01, 2026\n\n Our new open model predicts how human cells respond to candidate treatments. In collaboration with our academic partners, it helped researchers identify drugs that sensitize previously resistant tumor cells to CAR T immunotherapy \u2014 a finding verified in the lab. \n\nShekoofeh Azizi\n\nSenior Staff Research Scientist and Research Lead, Google DeepMind\n\nJoelle Barral\n\nSenior Director of R"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-02",
+    "topic": "product_releases",
+    "title": "Phrasly Launches Neo, a ChatGPT Alternative With Built-In",
+    "url": "https://www.globenewswire.com/news-release/2026/12/02/3413936/0/en/phrasly-launches-neo-a-chatgpt-alternative-with-built-in-ai-detection-and-humanizing.html",
+    "snippet": "# Phrasly Launches Neo, a ChatGPT Alternative With Built-In AI Detection and Humanizing\n\n## Neo puts chat, research, file reading, and Phrasly's AI detector and humanizer in one conversation. It is available on every plan, including free.\n\n December 02, 2026 09:00 ET | Source: Phrasly AI \n\nDOVER, Del., Dec. 02, 2026 (GLOBE NEWSWIRE) -- Phrasly, an AI writing platform used by more than 5 million wr"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-02",
+    "topic": "product_releases",
+    "title": "Introducing Ultralytics VLM: Zero-Shot Object Detection",
+    "url": "https://www.ultralytics.com/blog/ultralytics-vlm1",
+    "snippet": "# Ultralytics VLM: Object detection at a speed VLMs have never reached. No training data required.\n\nMeet Ultralytics VLM: describe objects in plain words and get detections in seconds, faster than most frontier VLMs. Then train Ultralytics YOLO on them.\n\nGlenn Jocher 6 min read December 2, 2026\n\nToday we launch Ultralytics VLM, our first vision-language model (VLM) for zero-shot object detection. "
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-02",
+    "topic": "product_releases",
+    "title": "Mercari Launches mercari0, Bringing New AI Services to Life | Mercari, Inc.",
+    "url": "https://about.mercari.com/en/press/news/articles/20261202_mercari0/",
+    "snippet": "2026.12.2 Press release\n\n# Mercari Launches mercari0, Bringing New AI Services to Life\n\n## Initial offering includes the beta services Q by mercari0 and T by mercari0\n\nMercari, Inc. (\u201cMercari\u201d) announces that as of Wednesday, December 2, 2026, it has launched mercari0 ( https://zero.ai.mercari.com ), a place to bring new AI services to life and make them available to users as soon as possible. As "
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-02",
+    "topic": "product_releases",
+    "title": "Le Mong Launches 'Mamong,' an AI Agent App for Self-Employed Business Owners - The Asia Business Daily",
+    "url": "https://view.asiae.co.kr/en/article/stock-etc/2026120209113782024",
+    "snippet": "# Le Mong Launches 'Mamong,' an AI Agent App for Self-Employed Business Owners\nby *Hwang Seoyul*\nPublished 02 Dec.2026 09:11(KST)\nLe Mong, an artificial intelligence (AI) startup specializing in the food service industry, announced on Wednesday the launch of Mamong, an app designed exclusively for self-employed business owners.\nView original image\nWhen a store owner makes a request by chat or voic"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-02",
+    "topic": "product_releases",
+    "title": "YouCam for ChatGPT Plugin Seamlessly Extends Expert-Validated Skin, Beauty, and Fashion Analysis and Virtual Try-On Into Your Conversations",
+    "url": "https://www.businesswire.com/news/home/20261202014109/en/YouCam-for-ChatGPT-Plugin-Seamlessly-Extends-Expert-Validated-Skin-Beauty-and-Fashion-Analysis-and-Virtual-Try-On-Into-Your-Conversations",
+    "snippet": "NEW YORK--(BUSINESS WIRE)-- Perfect Corp., a global leader in agentic AI for beauty, fashion, and digital creativity, today announced YouCam for ChatGPT, a plugin powered by the AI Agent of YouCam Online Editor, Perfect Corp.\u2019s web-based AI photo editor. Within the same ChatGPT conversation where they plan an event, prepare for an interview, or create content, users can get skincare, makeup, and h"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-02",
+    "topic": "ai_agents",
+    "title": "Agent-Built Zaps Are Now in Public Beta: Your Agent Builds It, Zapier Keeps It Running",
+    "url": "https://zapier.com/blog/agent-built-zaps/",
+    "snippet": "## You can now build Zaps straight from your AI agent.\n\nBy Wade Foster \u00b7 December 1, 2026\n\nToday, we're opening the public beta of the next generation of Zaps. Connect Zapier to the AI agent you already use, keep doing your work there, and your agent can recommend what to automate and build it as a code-based Zap that runs on Zapier. Zapier handles everything underneath: connecting your apps, trig"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-02",
+    "topic": "ai_agents",
+    "title": "Korea Deep Learning launches the DEEP Hub AI agent platform",
+    "url": "https://koreadeep.com/en/newsroom/deep-hub-launch",
+    "snippet": "Korea Deep Learning Published December 1, 2026\n\nIn December 2026, Korea Deep Learning launched DEEP Hub, an AI agent platform that combines AI functions like building blocks to carry work through to the end.\n\nOn December 1, 2026, Korea Deep Learning launched DEEP Hub, an AI agent platform. It brings DEEP Agent, DEEP OCR and DEEP Parser, which the company had offered separately, into one platform, "
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-02",
+    "topic": "ai_agents",
+    "title": "Now open source: the Oracle Generative AI Multi-Agent Reasoning Orchestrator SDK, an agentic harness for OCI Generative AI and Oracle AI Database 26ai | ai-data-science",
+    "url": "https://blogs.oracle.com/ai-and-datascience/oracle-generative-ai-multi-agent-locus-sdk",
+    "snippet": "December 1, 2026 20 minute read \n\nFederico Kamelhar\n\n...\n\nWhy this matters\n\nAI agents have crossed the line from answering to acting: they open tickets, change records, move money and change infrastructure, in loops that run for minutes across many model calls. Many agent frameworks give a developer the loop and leave the rest, durable state, retrieval, guardrails, a way to stop a consequential ac"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-02",
+    "topic": "ai_agents",
+    "title": "Coforge Launches an Agent Development Lifecycle (ADLC) Platform Powered by Nuuron That Takes Enterprise AI Agents from Pilot to Production",
+    "url": "https://news.coforge.com/newsroom/press-release/coforge-launches-an-agent-development-lifecycle-adlc-platform-powered-by-nuuron-that-takes-enterprise-ai-agents-from-pilot-to-production",
+    "snippet": "Princeton, NJ, USA | Greater Noida, India | December 2, 2026 \u2013 Coforge Limited (NSE: COFORGE), a global AI-native engineering services leader, today launched its Agent Development Lifecycle (ADLC) platform, powered by Nuuron. Part of the Coforge Nuuron enterprise autonomy enablement suite, the ADLC platform provides enterprises with a governed, end-to-end path from business intent to AI agents tru"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-02",
+    "topic": "ai_agents",
+    "title": "Scale Labs Open-Sources AgentEnv to Accelerate AI Agent Development for Workforce Automation \u2014 The Wire",
+    "url": "https://www.workforceobserver.com/wire/company/2026/12/scale-labs-open-sources-agentenv-to-accelerate-ai-agent-development-for-workforce-automation",
+    "snippet": "The big picture: Scale Labs has released AgentEnv, an open-source framework designed to simplify the creation of realistic and scalable Reinforcement Learning (RL) environments for AI agents.\n\nWhy it matters: This development could significantly accelerate the training and deployment of AI agents capable of performing complex tasks, impacting how businesses automate workflows and manage digital wo"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-02",
+    "topic": "ai_small_business",
+    "title": "GoDaddy Inc. - GoDaddy Helps Entrepreneurs Turn Ideas into Action with ChatGPT Plugin",
+    "url": "https://aboutus.godaddy.net/newsroom/news-releases/press-release-details/2026/GoDaddy-Helps-Entrepreneurs-Turn-Ideas-into-Action-with-ChatGPT-Plugin/default.aspx",
+    "snippet": "December 01, 2026 \n\n### GoDaddy Helps Entrepreneurs Turn Ideas into Action with ChatGPT Plugin\n\nTEMPE, Ariz., Dec. 1, 2026 /PRNewswire/ -- GoDaddy (NYSE: GDDY), the world's largest domain registrar, offers plugin in ChatGPT to help entrepreneurs start, run and grow their business with AI. The updated GoDaddy plugin in ChatGPT expands the companies' existing collaboration to enable anyone exploring"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-02",
+    "topic": "ai_small_business",
+    "title": "Help your whole company use AI like your best people | Town",
+    "url": "https://www.town.com/press/introducing-town-for-business",
+    "snippet": "# Help your whole company use AI like your best people\n\nIntroducing Town for Business\n\nTown team\n\nPublished December 1, 2026\n\nEvery team has a few people who\u2019ve figured out AI. They hand it whole jobs, like prepping for a meeting or writing the weekly report, and it gets the work done. Everyone else uses it like a search engine.\n\nGetting more out of AI takes trial and error most people don\u2019t have "
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-02",
+    "topic": "ai_small_business",
+    "title": "Salesforce gives its AI agent away to small businesses",
+    "url": "https://thegtmstudio.beehiiv.com/p/salesforce-gives-its-ai-agent-away-to-small-businesses",
+    "snippet": "December 01, 2026\n\n...\n\n[2] Launches\n\nSalesforce is giving its Agentforce Coworker agent to small businesses at no extra cost. Coworker answers questions about pipeline, drafts emails and updates records. It's now in the Starter and Pro Suite plans for new and existing customers and trialists, and Salesforce's FAQ says there's no setup or added cost. It shows every change it plans to make and wait"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-02",
+    "topic": "ai_small_business",
+    "title": "Gorge Local - In Business: Gorge start-up delivers AI help to small businesses | News | columbiagorgenews.com",
+    "url": "https://www.columbiagorgenews.com/news/gorge-local---in-business-gorge-start-up-delivers-ai-help-to-small-businesses/article_499f0eb9-2cf0-41eb-8e1d-304f0fde35ee.html",
+    "snippet": "# Gorge Local - In Business: Gorge start-up delivers AI help to small businesses \n\n- By Dawn Rasmussen For Columbia Gorge News\n- Dec 1, 2026 \n- Dec 1, 2026 Updated 17 hrs ago\n\n \n\n \n\n Christian Quiver \n\n \n\n \n\n Eric Baxter \n\nWHITE SALMON \u2014 Businesses across the Columbia Gorge stand to benefit by harnessing artificial intelligence (AI) in their operations, thanks to new start-up Aventide, launched by"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-02",
+    "topic": "ai_labs",
+    "title": "Voxtral Transcribe 3: Under the hood. | Mistral",
+    "url": "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/",
+    "snippet": "# Voxtral Transcribe 3: Under the hood.\n\nDecember 1, 2026\n\nBy Mistral\n\nSummary\n\nIn this blog post, we cover the architecture and training methods behind Voxtral Transcribe 3 and Voxtral Transcribe Realtime 3, a family of speech recognition models that achieve state-of-the-art transcription and diarization scores. We present our evaluation methodology for multilingual transcription in over 50 langu"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-02",
+    "topic": "ai_labs",
+    "title": "OpenAI and AWS expand partnership at re:Invent | OpenAI",
+    "url": "https://openai.com/index/openai-aws-reinvent-2026/",
+    "snippet": "December 1, 2026\n\n# OpenAI and AWS expand partnership at re:Invent\n\nToday, we\u2019re expanding our work with AWS to help enterprises strengthen their cyber defenses and put AI into production with Cyber models on Amazon Bedrock, credits for eligible customers, and joint engineering support. In less than 6 months running on Bedrock, OpenAI models have grown faster than any other provider.\n\nLast month, "
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-02",
+    "topic": "ai_labs",
+    "title": "Google Antigravity: Agentic Scientific Literature Workflows \u2014 Google DeepMind",
+    "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+    "snippet": "December 1, 2026 Science\n\n# Accurate scientific data curation and citation verification with Google Antigravity\n\nAnoushka Mazumdar, Lindsay Willmore, Taylan Cemgil, and Johannes Welbl\n\nTo help researchers spend less time combing through documents and more time advancing scientific discovery, we are introducing new Scientific Literature customizations in Antigravity, our agentic science workbench.\n"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-02",
+    "topic": "ai_labs",
+    "title": "New Google Search updates for audience and AI insights",
+    "url": "https://blog.google/products-and-platforms/products/search/discovery-updates-insights/",
+    "snippet": "# Build your audience and measure performance with new Search updates\n\nDec 01, 2026\n\n We\u2019re launching new features and insights to help creators, brands, and publishers expand their reach and optimize for AI Search. \n\nMrinalini Loew\n\nGeneral Manager, Google Search Ecosystem\n\n \n\nToday, we\u2019re rolling out new audience loyalty features in Search and new data in Search Console, helping creators, publis"
   }
 ]
