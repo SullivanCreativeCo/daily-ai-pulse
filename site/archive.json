@@ -35346,5 +35346,223 @@
     "title": "New Google Search updates for audience and AI insights",
     "url": "https://blog.google/products-and-platforms/products/search/discovery-updates-insights/",
     "snippet": "# Build your audience and measure performance with new Search updates\n\nDec 01, 2026\n\n We\u2019re launching new features and insights to help creators, brands, and publishers expand their reach and optimize for AI Search. \n\nMrinalini Loew\n\nGeneral Manager, Google Search Ecosystem\n\n \n\nToday, we\u2019re rolling out new audience loyalty features in Search and new data in Search Console, helping creators, publis"
+  },
+  {
+    "kind": "digest",
+    "date": "2026-12-03",
+    "headline": "The AI helpers stopped waiting for you to open the chat.",
+    "url": "archive/2026-12-03.html",
+    "posts": {
+      "linkedin": [
+        "The AI stuff this week has one thing in common.\n\nIt keeps working after you leave.\n\nOpenAI put its proactive assistants on ChatGPT Plus. Zapier now lets your AI build an automation that runs with your laptop closed.\n\nThat's cool. It's also where people are gonna get overwhelmed.\n\nBecause \"it can do anything\" is a terrible place to start.\n\nStart with the chore you're sick of. The website lead you copy into a spreadsheet. The Monday numbers you pull by hand. The follow-up you keep meaning to send.\n\nOne job. Low risk.\n\nAnd put a human approval step in front of anything that touches money or messages a customer. You wouldn't hand a brand new hire the company card and wish them luck.\n\nThe goal isn't a business that runs without you. It's getting a few hours back for the part only you can do.\n\nWhat's the task you'd be thrilled to never touch again?",
+        "Before you hand a job to an AI agent, try explaining it to a person.\n\nOut loud. Start to finish.\n\nWhere does the info come from? What does done look like? When should they stop and ask you?\n\nIf that gets fuzzy, the bot isn't your problem yet.\n\nGrok shared a story this week about a business owner who set up a bot for each role he already understood. SEO. Head of marketing. His point was that he knew what those roles should be doing, so he could teach it properly.\n\nThat's the whole thing.\n\nThe skill here isn't some magic prompt. It's knowing your own business well enough to write it down.\n\nAnd most owners do know it. It's just living in their head, getting re-explained every time somebody new shows up.\n\nWrite one process down this week. Even if no robot ever reads it, you'll have something you can hand off.\n\nIf it's repeatable, it's a skill.\n\nWhich part of your week only works because you remember how to do it?",
+        "Somebody still has to walk into the store.\n\nI keep thinking about that after a Koerner Office episode on mystery shopping.\n\nCompanies pay real people to quietly check on their locations. Did the cashier ask for ID? How did the employee answer that question? What was it actually like in there?\n\nThe guest, Mercedes, says her business did over $1.5 million last year, mostly by recruiting and training shoppers.\n\nNot a new app. Not a model launch. People going places and paying attention.\n\nWe spend so much time asking what AI is about to replace that we skip the other question. What gets more valuable because it needs a human standing right there?\n\nShowing up. Noticing. Telling someone the truth about what their customer experiences.\n\nYou might already do a version of that for free. You walk into a business and instantly see the three things you'd fix.\n\nWould someone pay for that? I think someone would."
+      ],
+      "threads": [
+        "ChatGPT's dots can now check out for you if you're on Plus or Pro in the US.\n\nYou still approve every purchase.\n\nThat approval button is doing a lot of work. It's the difference between an assistant and a roommate with your card. Same rule for your business. Let it do the legwork. Keep the final yes for yourself. You can always loosen the leash later, once it's earned it.",
+        "Google says its new voice model starts talking in under half a second.\n\nSounds like a nerd stat. It's not.\n\nThink about calling a business and getting that long weird pause. You know right away. You start talking slower. Maybe you hang up. When the pause goes away, a small shop that misses calls all day has a very different set of options. I'm curious how fast people stop noticing.",
+        "Zapier will let your AI build the automation now, and the MCP tool calls are free until January 5.\n\nThat's a pretty friendly sandbox.\n\nDon't try to automate your whole life over the holidays. Pick one annoying thing. The one you grumble about every single week. Build it, watch it for a few days, fix what's weird. Baby bird has gotta jump outta the nest, but it can start with a low branch."
+      ]
+    }
+  },
+  {
+    "kind": "youtube",
+    "date": "2026-12-03",
+    "source": "The Koerner Office",
+    "title": "The Most Overlooked Side Hustle AI Can't Replace",
+    "url": "https://www.youtube.com/watch?v=fcuiBzAvMVw",
+    "video_id": "fcuiBzAvMVw"
+  },
+  {
+    "kind": "youtube",
+    "date": "2026-12-03",
+    "source": "AI Daily Brief",
+    "title": "Bezos is Back with America's Best Open AI Model",
+    "url": "https://www.youtube.com/watch?v=GtCCv2s5TD4",
+    "video_id": "GtCCv2s5TD4"
+  },
+  {
+    "kind": "youtube",
+    "date": "2026-12-03",
+    "source": "AI Daily Brief",
+    "title": "How People Are Using AI to Build Personal Software",
+    "url": "https://www.youtube.com/watch?v=Ibq4998Mujs",
+    "video_id": "Ibq4998Mujs"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-03",
+    "topic": "model_releases",
+    "title": "Nvidia debuts new AI models at GTC Washington, including Nemotron 4 Super and Jev-like decision model \u2014 \u2018own your own intelligence,\u2019 company says in the wake of heightened export controls | Tom's Hardware",
+    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-debuts-new-ai-models-at-gtc-washington-including-nemotron-4-super-and-jev-like-decision-model-own-your-own-intelligence-company-says-in-the-wake-of-heightened-export-controls",
+    "snippet": "# Nvidia debuts new AI models at GTC Washington, including Nemotron 4 Super and Jev-like decision model \u2014 \u2018own your own intelligence,\u2019 company says in the wake of heightened export controls\n\n MEMBER EXCLUSIVE \n\n News-analysis \n\n By Jon Martindale \n\n Published 3 December 2026 \n\nAs GPU leasing prices fall in Eastern countries, Nvidia wants everyone running the models locally instead.\n\n (Image credit"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-03",
+    "topic": "model_releases",
+    "title": "Subquadratic Releases SubQ Savant, Bringing 4-Million-Token Reasoning to Enterprise AI at Practical Cost",
+    "url": "https://www.businesswire.com/news/home/20261202242554/en/Subquadratic-Releases-SubQ-Savant-Bringing-4-Million-Token-Reasoning-to-Enterprise-AI-at-Practical-Cost",
+    "snippet": "Subquadratic Releases SubQ Savant, Bringing 4-Million-Token Reasoning to Enterprise AI at Practical Cost\n\nSubquadratic Releases SubQ Savant, Bringing 4-Million-Token Reasoning to Enterprise AI at Practical Cost\n\nSAN FRANCISCO--(BUSINESS WIRE)-- Subquadratic, a foundational model company focused on improving AI scaling laws, launches SubQ Savant, a 4-million-token context reasoning model built for "
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-03",
+    "topic": "model_releases",
+    "title": "zAI's GLM-5.4 Aims to Rival 3T Parameter Models With 750B Loop Transformer | HuggingNews",
+    "url": "https://huggingnews.com/ai/zais-glm-54-aims-to-rival-3t-parameter-models-with-750b-loop-transformer-9fbd8ba8",
+    "snippet": "## Wednesday, Dec 2, 2026\n\n1 zAI's GLM-5.4 Aims to Rival 3T Parameter Models With 750B Loop Transformer AI Dec 1, 11:24 PM EST 17/15 \n\ntopics \ud83e\udd16 AI tags AI AI Models AI Releases AI Products AI Media keywords Databricks Baseten OpenRouter Loop Transformer \u25c7\n\n Post Copy link \n\nzAI has expanded the availability of its GLM-5.4 model to Databricks, Baseten, and OpenRouter. The model features a 1 million"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-03",
+    "topic": "model_releases",
+    "title": "Gemini 4 Live & Gemini 4 Live Translate: Real-time AI",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+    "snippet": "# Introducing Gemini 4 Live and Gemini 4 Live Translate\n\nDec 02, 2026\n\n Gemini 4 Live and Gemini 4 Live Translate deliver faster, higher-quality, real-time audio experiences with proactive video and live translation across 70+ languages and over 2,000 expressive voices. \n\nBo Li\n\nPrincipal Research Scientist\n\nEvan Crew\n\nMember of Technical Staff, On behalf of the Gemini Audio Team\n\n \n\n- We're intro"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-03",
+    "topic": "product_releases",
+    "title": "Qoder Introduces QBot, a 24-7 AI Team to Keep Work Moving in the Cloud | Newswire",
+    "url": "https://www.newswire.com/newsroom/en/industrial-and-manufacturing/qoder-introduces-qbot-a-24-7-ai-team-to-keep-work-moving-in-the-cloud-1548720",
+    "snippet": "# Qoder Introduces QBot, a 24-7 AI Team to Keep Work Moving in the Cloud\n\n Press Release \u2022 Dec 3, 2026 06:30 EST \n\nSINGAPORE, SG, December 3, 2026 (Newswire.com) - Qoder, the agentic coding platform, today introduced QBot, a 24/7 AI team that helps individuals and teams delegate tasks, coordinate specialist roles, and review results. QBot addresses a growing challenge as AI agents take on more wor"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-03",
+    "topic": "product_releases",
+    "title": "Emergent and Google Bring AI-Run Ad Campaigns to the Businesses Built on Emergent",
+    "url": "https://www.businesswire.com/news/home/20261203546699/en/Emergent-and-Google-Bring-AI-Run-Ad-Campaigns-to-the-Businesses-Built-on-Emergent",
+    "snippet": "- Two in three U.S. ... Chamber of Commerce October\u201926 report.\n- The new Emergent Ads Agent creates, launches and manages Google Ads campaigns, enabling small businesses to attract customers and grow without advertising expertise.\n- Eligible new advertisers who spend $500 on their first campaign through Emergent receive $500 in Google Ads credit from Google.\n\nSAN FRANCISCO--(BUSINESS WIRE)-- Emerg"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-03",
+    "topic": "product_releases",
+    "title": "Salesforce & OpenAI Introduce ChatGPTforce, Bringing the Power of the #1 AI CRM to ChatGPT - Salesforce",
+    "url": "https://www.salesforce.com/ap/news/press-releases/2026/12/03/salesforce-openai-introduce-chatgptforce-bringing-the-power-of-the-1-ai-crm-to-chatgpt/",
+    "snippet": "December 3, 2026 6 min read \n\nThe expanded partnership pairs ChatGPT\u2019s hands-free voice and proactive AI agents with Salesforce\u2019s trusted customer context and business workflows. Sales, marketing, and revenue operations teams can update records by voice and delegate work across ChatGPT and Slack, with existing Salesforce permissions and approvals built in.\n\nSINGAPORE \u2013 December 3, 2026 \u2013 Salesforc"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-03",
+    "topic": "product_releases",
+    "title": "NIQ and Similarweb Launch Agentic Commerce Measurement, Connecting AI Product Recommendations with Online Sales Insights",
+    "url": "https://www.businesswire.com/news/home/20261203554038/en/NIQ-and-Similarweb-Launch-Agentic-Commerce-Measurement-Connecting-AI-Product-Recommendations-with-Online-Sales-Insights",
+    "snippet": "New agentic commerce product offering helps brands measure AI product discovery, recommendations, traffic, conversion and online sales\n\nCHICAGO--(BUSINESS WIRE)-- NIQ (NYSE: NIQ), a leading global consumer intelligence company, today announced the launch of Agentic Commerce Measurement, developed in collaboration with Similarweb (NYSE: SMWB), a leading digital data and web analytics company. This "
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-03",
+    "topic": "ai_agents",
+    "title": "Spring AI Agent for Java and Kotlin: The Next Step in the JetBrains\u2013Spring Partnership - The JetBrains Blog",
+    "url": "https://blog.jetbrains.com/kotlin/2026/12/spring-ai-agent-for-java-and-kotlin-the-next-step-in-the-jetbrains-spring-partnership/",
+    "snippet": "Today, the Spring team, in strategic collaboration with JetBrains, released Spring AI Agent, a new experimental project for building reliable AI agents inside Spring Boot applications. It shares core design principles with \u2013 and was inspired by \u2013 Koog, JetBrains\u2019 open-source agent framework for Java and Kotlin.\n\nThe Spring team develops and maintains the core project, while JetBrains is advancing "
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-03",
+    "topic": "ai_agents",
+    "title": "Introducing Baserow 3.0: Meet Agent Builder! \ud83c\udf89 - Announcements - Baserow",
+    "url": "https://community.baserow.io/t/introducing-baserow-3-0-meet-agent-builder/13330",
+    "snippet": "olgatrykush December 2, 2026, 12:19pm 1 \n\nToday we\u2019re launching Baserow 3.0 and introducing our newest builder: Agent Builder.\n\nWhen we started Baserow, our goal was to make it possible for anyone to build their own software. We started with databases, expanded into applications and automations, and now we\u2019re adding AI agents.\n\nYou can build agents that work directly with your data, connect to ext"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-03",
+    "topic": "ai_agents",
+    "title": "Celonis Unveils Enterprise AI Platform for Reinventing Business Operations",
+    "url": "https://www.celonis.com/news/press/celonis-unveils-enterprise-ai-platform-for-reinventing-business-operations",
+    "snippet": "MUNICH, December 2, 2026 - Celonis, the Enterprise AI company that specializes in reinventing business operations, announced today at its annual Celosphere conference the new Enterprise AI Platform. This Platform builds on Celonis\u2019 history of helping companies understand and transform their business operations with groundbreaking new AI-native capabilities. These include the Celonis Context Model "
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-03",
+    "topic": "ai_agents",
+    "title": "Introducing Agents in Superhuman Docs",
+    "url": "https://blog.superhuman.com/introducing-agents-in-superhuman-docs/",
+    "snippet": "Company News Dec 02, 2026 \n\n \n\n Contributor: Henrique Cruz \n\n## TL;DR\n\n- Agents in Docs are available in beta: Agents help your team get work done. They collaborate right in your doc and handle the tasks that hold you back, so you can focus on bigger priorities. \n- Build agents just by asking: Describe the agent you want in plain language, the tools it should connect with, and the triggers that dr"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-03",
+    "topic": "ai_agents",
+    "title": "How Agents Will Work with Salesforce, and What It Will Cost - Salesforce",
+    "url": "https://www.salesforce.com/news/stories/agents-pricing-packaging-update/",
+    "snippet": "In March at TDX, we announced our plan for MCP access to Salesforce and in July we launched our Headless 360 MCP server in beta, available to everyone. This delivered a new way for any AI agent to work directly with Salesforce. Since then we\u2019ve listened. We\u2019ve talked with customers, worked with developers and ISV partners, read thousands of pieces of feedback, and run it across our own internal te"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-03",
+    "topic": "ai_small_business",
+    "title": "Introducing Grok Bot connectors for small businesses | Grok",
+    "url": "https://grok.com/news/grok-bot-small-business-connectors",
+    "snippet": "Grok Bot News 2 Dec 2026 \u00b7 5 min\n\n# Introducing Grok Bot connectors for small businesses\n\nNew connectors let Grok Bot work directly in the tools small businesses use for accounting, sales, their store, and growth.\n\nSmall businesses draw on a range of powerful tools to keep their businesses running and help them grow. But making those tools work together takes time and attention from an already sma"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-03",
+    "topic": "ai_small_business",
+    "title": "Emergent: Emergent moves beyond vibe coding, builds AI agents to run small businesses - The Economic Times",
+    "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/emergent-moves-beyond-vibe-coding-builds-ai-agents-to-run-small-businesses/articleshow/136408541.cms",
+    "snippet": "# Emergent moves beyond vibe coding, builds AI agents to run small businesses\n### Synopsis\nEmergent is launching multiple AI agents to automate functions for small businesses, enhancing operations and efficiency. The agents will assist in marketing, customer support, and finance, thereby reducing the need for dedicated teams. A new Ads Agent, developed in partnership with Google, will help busines"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-03",
+    "topic": "ai_small_business",
+    "title": "OpenAI and Salesforce Expand Partnership to Bring AI Workflows to ChatGPT and Slack",
+    "url": "https://smallbiztrends.com/openai-and-salesforce-expand-partnership-to-bring-ai-workflows-to-chatgpt-and-slack/",
+    "snippet": "# OpenAI and Salesforce Expand Partnership to Bring AI Workflows to ChatGPT and Slack\n\n Published: Dec 3, 2026 by Leland McFarland In Small Business News \n\nFor small businesses already using Salesforce, the promise of AI often comes with a catch: staff must move between systems, gather customer details and turn analysis into follow-up work. OpenAI says an expanded partnership with Salesforce aims "
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-03",
+    "topic": "ai_small_business",
+    "title": "Calgary AI Startup Alpha Seed Expands Its Business Automation Services Nationwide - Calgary.Tech",
+    "url": "https://calgary.tech/2026/12/02/ai-startup-alpha-seed-expands-business-automation/",
+    "snippet": "# Calgary AI Startup Alpha Seed Expands Its Business Automation Services Nationwide\n\nDecember 2, 2026 by Knowlton Thomas Leave a Comment \n\nAlpha Seed was founded in 2024 to empower local business with specialized artificial intelligence tools.\n\nThis year, the Calgary-born startup is expanding its services nationwide.\n\nThe self-described \u201cAI automation agency\u201d now targets small-to-medium-sized ente"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-03",
+    "topic": "ai_small_business",
+    "title": "Zapier agent-built Zaps \u2014 what small businesses should do | FuzeForth Technologies",
+    "url": "https://fuzeforth.com/zapier-agent-built-zaps-what-small-businesses-should-do/",
+    "snippet": "# Zapier agent-built Zaps \u2014 what small businesses should do\n\n By FuzeForth Technologies December 2, 2026 4 min read \n\n> \u201cBuilding a workflow with AI is easy when a person is sitting in the chair.\u201d\n> \n> \u2014 Wade Foster, CEO and co-founder of Zapier, PR Newswire\n\n## What happened\n\nZapier agent-built Zaps entered public beta on December 1, 2026, letting AI assistants such as Claude, ChatGPT and Cursor "
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-03",
+    "topic": "ai_labs",
+    "title": "Bringing dots to more people in ChatGPT | OpenAI",
+    "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
+    "snippet": "December 2, 2026\n\n# Bringing dots to more people in ChatGPT\n\nNow with ChatGPT Plus, you get a remarkably capable, proactive assistant.\n\nWe\u2019re bringing dots to ChatGPT Plus worldwide and expanding availability across plans to the European Economic Area (EEA), the UK, and Switzerland. Dots are now available globally on Plus, Pro, Business Standard, and Business Premium plans and are enabled by defau"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-03",
+    "topic": "ai_labs",
+    "title": "GLM 5.4 is now available on Mistral Cloud | Mistral",
+    "url": "https://mistral.ai/news/glm-5-4/",
+    "snippet": "# GLM-5.4 is now available on Mistral Cloud, on day zero.\n\nDecember 2, 2026\n\nBy Mistral\n\nSummary\n\nMistral Cloud now offers GLM-5.4, Z.ai\u2019s latest flagship coding and agentic model, featuring advanced reasoning, image input support, and a 1M-token context window. Built on Z.ai\u2019s Loop Transformer architecture, it enables deeper reasoning without added parameters, making it ideal for coding agents, m"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-03",
+    "topic": "ai_labs",
+    "title": "The demand for frontier intelligence | OpenAI",
+    "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+    "snippet": "December 2, 2026\n# The demand for frontier intelligence\nBusiness users now send three times as many requests to large reasoning models as they did seven months ago.\nBy Elliott Mokski and Suproteem Sarkar\nReasoning models, which are typically used to work on harder problems over longer time horizons, have been at the core of AI capability improvements for the last two years. A central question in t"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-03",
+    "topic": "ai_labs",
+    "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots | OpenAI",
+    "url": "https://openai.com/index/expanding-our-salesforce-partnership/",
+    "snippet": "December 2, 2026\n\n# OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots\n\nTeams can work with Salesforce in ChatGPT and dots, while Salesforce builds more products with OpenAI models and expands its use of ChatGPT and Codex.\n\nWe\u2019re expanding our partnership with Salesforce to bring new sales, marketing and revenue operations workflows into ChatGPT and power mo"
   }
 ]
