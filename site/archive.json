@@ -35564,5 +35564,223 @@
     "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots | OpenAI",
     "url": "https://openai.com/index/expanding-our-salesforce-partnership/",
     "snippet": "December 2, 2026\n\n# OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots\n\nTeams can work with Salesforce in ChatGPT and dots, while Salesforce builds more products with OpenAI models and expands its use of ChatGPT and Codex.\n\nWe\u2019re expanding our partnership with Salesforce to bring new sales, marketing and revenue operations workflows into ChatGPT and power mo"
+  },
+  {
+    "kind": "digest",
+    "date": "2026-12-04",
+    "headline": "Voice AI might finally be good enough to answer a small business's phone.",
+    "url": "archive/2026-12-04.html",
+    "posts": {
+      "linkedin": [
+        "A missed call is somebody trying to give you money.\n\nThe Startup Ideas Podcast cited an Invoca report on more than 70 million business calls. Only 56% reached an actual person.\n\nAnd it makes sense. You're under a sink. You're with a patient. It's 7pm and you finally went home. You didn't do anything wrong.\n\nBut the person calling still has a leaky pipe. So they call the next name on the list.\n\nVoice AI is getting good at covering that gap. It can answer, check the calendar and book the time while the caller is still talking. I wouldn't hand it everything on day one. Start with after hours, where the other option is nobody.\n\nThat's not just a service, that's a weight removal product.\n\nWhat happens right now when someone calls you and you can't pick up?",
+        "The best voice AI tip I heard today works without any AI.\n\nWrite for the ear.\n\nWhen we read, we can handle a long sentence and a list of options. When we're listening, we can't. We lose the thread.\n\nSo the advice for building a phone agent is short sentences and one question at a time. Then repeat the important stuff back. \"That's 9 tomorrow at 14 Maple Street. Did I get that right?\"\n\nThat's just a good receptionist.\n\nNow go listen to your voicemail greeting. Read your phone script out loud. Look at the text you send when somebody asks for a quote.\n\nIf you have to take a breath halfway through a sentence, your customer checked out before you did.\n\nThe tech is new. Being easy to talk to is really old.\n\nWhich thing would you fix first?",
+        "The smartest AI agent still needs a way to say \"let me get a person.\"\n\nDecagon put out a test today for how well models follow a business's actual procedures. Their own model came out on top at 76%.\n\nIt's their test and their model, so hold it loosely. But look at the number anyway. The winner still missed about 1 in 4.\n\nThat matters because customers don't grade on a curve. If the agent skips the step where it asks permission before issuing a refund, \"mostly right\" doesn't help anybody.\n\nSo before you put one in front of people, write down the steps you'd give a new hire. Run it through the weird calls. The angry one. The one with the dog barking. Then decide exactly when it hands off.\n\nYou'd train a person before you gave them the phone.\n\nWhat's the one step in your business that can never get skipped?"
+      ],
+      "threads": [
+        "Call your own business tonight around 7. Seriously. Listen to exactly what a customer hears when you're off the clock. If it rings forever or the greeting sounds like 2014, that's your first fix. Voice AI can help with it now, but you gotta hear the problem before you go shopping for the tool. How would I fix this? Start by being the caller.",
+        "OpenAI's agent, Dot, is now open to the $20 plan. It can work in the background and touch your email and calendar if you let it. That's cool. It's also your whole life in there. Give it one small job first, see what it does, then hand it more. Same way you'd treat a new assistant on week one.",
+        "A UK builder says that eight times out of ten, he gets the booking because he can respond quickly. He uses AI to help write the replies. It's a Google training story, so factor that in. But I love how small it is. No robot crew. No giant system. Just a guy getting back to people while they still care. What's sitting in your inbox right now?"
+      ]
+    }
+  },
+  {
+    "kind": "youtube",
+    "date": "2026-12-04",
+    "source": "The Koerner Office",
+    "title": "He Makes $25K/Month From Google Reviews",
+    "url": "https://www.youtube.com/watch?v=xQo-WHxYxUU",
+    "video_id": "xQo-WHxYxUU"
+  },
+  {
+    "kind": "youtube",
+    "date": "2026-12-04",
+    "source": "Startup Ideas Podcast",
+    "title": "Voice AI is getting too good",
+    "url": "https://www.youtube.com/watch?v=fEq_UxAnMVg",
+    "video_id": "fEq_UxAnMVg"
+  },
+  {
+    "kind": "youtube",
+    "date": "2026-12-04",
+    "source": "AI Daily Brief",
+    "title": "Why OpenAI and Anthropic Must Release Their Secret Models",
+    "url": "https://www.youtube.com/watch?v=n9X9Lbudu9M",
+    "video_id": "n9X9Lbudu9M"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-04",
+    "topic": "model_releases",
+    "title": "MiniMax M4: The Intelligence Frontier Under Compute Constraints - MiniMax Research | MiniMax",
+    "url": "https://www.minimax.io/blog/m4",
+    "snippet": "# MiniMax M4: The Intelligence Frontier Under Compute Constraints\n\n...\n\nAllow us to introduce MiniMax M4. Natively multimodal with 2.74 trillion total parameters, 66 billion active parameters per token, and a 1-million-token context window, it is the most intelligent model we have ever trained. Across most tasks we observed\u2014including coding, domain knowledge, RSI, chip design, finance and business"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-04",
+    "topic": "model_releases",
+    "title": "Qwen4-35B-A3B on vLLM: Day-0 Support | vLLM Blog",
+    "url": "https://vllm.ai/blog/2026-12-04-qwen4-35b-a3b",
+    "snippet": "# Qwen4-35B-A3B on vLLM: Day-0 Support\n\nDecember 4, 2026 10 min read\n\nTable of Contents\n\nQwen released Qwen4-35B-A3B today, the first open model of the Qwen4 series, and vLLM supports it on day 0 on NVIDIA Blackwell and Hopper, AMD MI350X and MI355X, and Alibaba T-Head Zhenwu PPUs. It is a multimodal MoE with 35B total and 3B active parameters, plus 20B of N-gram embeddings and a 2B MTP module, wi"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-04",
+    "topic": "model_releases",
+    "title": "Alibaba Releases Qwen4-35B-A3B: Open-Weight MoE Model With 1M Context - MarkTechPost",
+    "url": "https://www.marktechpost.com/2026/12/04/alibaba-qwen4-35b-a3b-open-weight-moe-1m-context/",
+    "snippet": "By\n\nAsif Razzaq\n\nDecember 4, 2026\n\nAlibaba\u2019s Qwen team has released Qwen4-35B-A3B, the first open-weight model in the Qwen4 family. Weights are on Hugging Face and ModelScope under Apache 2.0. Qwen4-35B-A3B is an open-weight MoE model that activates about 3B parameters per token. It reads text, images and video, with a native context of 1,048,576 tokens. \n\n## TL;DR\n\n- Size: 35B main parameters, 3B"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-04",
+    "topic": "model_releases",
+    "title": "Introducing MedGemma 2: Our most capable open model for health AI developers",
+    "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
+    "snippet": "# Introducing MedGemma 2: Our most capable open model for health AI developers\n\nDecember 3, 2026\n\nFereshteh Mahvar and Maddie Traverse, Software Engineers, Google Research\n\nIntroducing MedGemma 2, our most capable open model for health AI developers. Built on Gemma 4, it adds native medical tool calling and grounding capabilities and comes in two sizes tailored for servers and edge devices.\n\n## Qu"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-04",
+    "topic": "product_releases",
+    "title": "OpenAI's agent Dot launches for ChatGPT\u00a0subscribers - what is it?",
+    "url": "https://tech.yahoo.com/ai/chatgpt/articles/openais-agent-dot-launches-chatgpt-113331227.html",
+    "snippet": "# OpenAI's agent Dot launches for ChatGPT subscribers - what is it?\ndpa international\nFri, December 4, 2026 at 11:33 AM UTC\nFri, December 4, 2026 at 11:33 AM UTC\nView larger image\nIn order to coordinate appointments in the calendar, Dot requires access permissions, which can be customised. OpenAI/dpa\nOpenAI is expanding its launch of its new personal AI assistant that is always online and can proa"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-04",
+    "topic": "product_releases",
+    "title": "Introducing QBot: An AI Team That Keeps Your Next Task Moving - Alibaba Cloud Community",
+    "url": "https://www.alibabacloud.com/blog/introducing-qbot-an-ai-team-that-keeps-your-next-task-moving_603850",
+    "snippet": "# Introducing QBot: An AI Team That Keeps Your Next Task Moving \n\n Alibaba Cloud Community December 4, 2026 188 0 \n\nQBot is an always-on AI team that coordinates work in the cloud and brings decisions back to you.\n\nToday we're introducing QBot, an AI team that's online around the clock. In Qoder, you can explain your goal and requirements just as you would to a colleague. QBot can keep working in "
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-04",
+    "topic": "product_releases",
+    "title": "Create 2D and 3D games with Google Labs' Pillowfort",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/",
+    "snippet": "# Try Pillowfort, an experimental game creation tool built with game creators\n\nDec 03, 2026\n\n Pillowfort is an experimental canvas from Google Labs for building, iterating on and exporting playable 2D and 3D games. \n\nElliott Breece\n\nProduct Manager, Google Labs\n\nToday we're introducing Pillowfort, a new experimental game creation canvas from Google Labs for crafting, tinkering with, remixing, and "
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-04",
+    "topic": "product_releases",
+    "title": "Gemini 4 Neon now available for AI Mode in Google Search",
+    "url": "https://9to5google.com/2026/12/04/gemini-4-neon-now-available-for-ai-mode-in-google-search/",
+    "snippet": "# Gemini 4 Neon now available for AI Mode in Google Search\n\n Ben Schoon | Dec 4 2026 - 3:00 am PT \n\nAs Gemini 4 Neon proves its power, Google Search users can now leverage the model in AI Mode.\n\nGemini 4 Neon launched last month and, in the time since, has quickly become one of the most popular AI models available thanks to its balance of cost and capability, and its overall performance. \n\n- Inbox"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-04",
+    "topic": "product_releases",
+    "title": "DomoAI's InkoAI Agent Now Turns a Song Into a Music Video in One Chat",
+    "url": "https://www.prnewswire.com/news-releases/domoais-inkoai-agent-now-turns-a-song-into-a-music-video-in-one-chat-302957875.html",
+    "snippet": "# DomoAI's InkoAI Agent Now Turns a Song Into a Music Video in One Chat\n\n DOMOAI PTE. LTD. \n\nDec 04, 2026, 04:30 ET\n\nSINGAPORE, Dec. 4, 2026 /PRNewswire/ -- DomoAI, the AI video platform used by more than 6 million creators, today announced the Music Video Skill in InkoAI Agent, its creative assistant. Creators upload their own track, and the agent takes it from concept to a finished music video i"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-04",
+    "topic": "ai_agents",
+    "title": "Spring Blog",
+    "url": "https://spring.io/blog/2026/12/03/spring-ai-agent-announcement/",
+    "snippet": "Engineering | S\u00e9bastien Deleuze | December 03, 2026 | 8 min read | ...\n\nOn behalf of the Spring AI team, I'm excited to introduce Spring AI Agent, a new project that brings type-safe agentic foundations to Java and Kotlin.\n\nAn agent is a model plus a harness, and Spring AI already lets you build one with `ChatClient`. The recently released Spring AI 2.1 added session memory with compaction, tool c"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-04",
+    "topic": "ai_agents",
+    "title": "HPE accelerates secure, self-driving networking with new\u2026",
+    "url": "https://dev48.org/en/articles/hpe-accelerates-secure-self-driving-networking-with-new-agentic-ai-and-security",
+    "snippet": "Source: Juniper Networks\u2022 December 3, 2026 at 11:10 AM\n\n# HPE accelerates secure, self-driving networking with new agentic AI and security innovations\n\n...\n\nBARCELONA \u2013 December 3, 2026 \u2013 HPE Discover Barcelona 2026 \u2013 HPE (NYSE: HPE) today announced significant advancements across its networking portfolio, extending the capabilities of its self-driving networking architecture to help enterprises m"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-04",
+    "topic": "ai_agents",
+    "title": "Introducing Arcus, a new frontier model for customer conversations, and adherence-bench | Decagon",
+    "url": "https://decagon.ai/blog/arcus-and-adherence-bench",
+    "snippet": "Today, we're introducing Arcus, a new orchestration model from Decagon Labs that executes business procedures as reliably as GPT-6.2 Sol and Claude Opus 5.5 at high effort, and responds 2-3x faster. On adherence-bench, the open benchmark we're releasing alongside it, Arcus passes 76% of tasks, ahead of Sol (74%) and Opus (69%), with a median response time of 1.5 seconds.\n\nThe full results are publ"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-04",
+    "topic": "ai_small_business",
+    "title": "How AI is helping sole traders and small businesses save time",
+    "url": "https://www.thetimes.com/static/technology-ai-traders-microbusiness-productivity-google/",
+    "snippet": "### Daniel\u2019s time saver\n\nA little Google training brought immediate results for builder and property maintenance specialist Daniel Smoker.\n\nAlthough he now uses AI for many aspects of his business, the biggest time saver is in customer communications, where Gemini has helped speed up replies.\n\n### \u2018Using Gemini, eight times out of ten I\u2019ll get the booking because I can respond quickly\u2019\n\nExcessive "
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-04",
+    "topic": "ai_small_business",
+    "title": "3 new AI agents that can help boost SMB productivity",
+    "url": "https://www.asbn.com/articles/3-new-ai-agents/",
+    "snippet": "While artificial intelligence (AI) is already embedded in the workforce of many small businesses, it\u2019s now moving from answering questions to completing everyday tasks. According to recent Intuit QuickBooks research, 77% of U.S. small and midsize businesses (SMBs) use AI regularly. But even if your business already uses AI, you\u2019ll want to check out these new tools from Slack and Salesforce that co"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-04",
+    "topic": "ai_small_business",
+    "title": "Small Business Spotlight: TBM360 Helps Small Businesses Put AI to Work - Polsky Center for Entrepreneurship and Innovation",
+    "url": "https://polsky.uchicago.edu/2026/12/03/small-business-spotlight-tbm360-helps-small-businesses-put-ai-to-work/",
+    "snippet": "For many small business owners, using artificial intelligence to improve their business sounds like a great idea, but finding the time to understand and implement it can feel overwhelming.\n\nWith limited time, staff, and technical experience, owners struggle to sort through the tools, determine which ones fit their needs, and figure out where to begin. \n\n\u201cWe know the pain points because we\u2019re small"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-04",
+    "topic": "ai_small_business",
+    "title": "Emergent moves beyond vibe coding, builds AI agents to run small businesses",
+    "url": "https://m.economictimes.com/tech/artificial-intelligence/emergent-moves-beyond-vibe-coding-builds-ai-agents-to-run-small-businesses/amp_articleshow/136408541.cms",
+    "snippet": "## Emergent is launching multiple AI agents to automate functions for small businesses, enhancing operations and efficiency. The agents will assist in marketing, customer support, and finance, thereby reducing the need for dedicated teams. A new Ads Agent, developed in partnership with Google, will help businesses create digital ad campaigns. This platform will allow entrepreneurs to manage their "
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-04",
+    "topic": "ai_small_business",
+    "title": "Forbes' 2027 Under 30 AI Class Is Building The Small Business Back Office",
+    "url": "https://www.forbes.com/sites/rahuldogra/2026/12/03/forbes-2027-under-30-ai-class-is-building-the-small-business-back-office/",
+    "snippet": "Small business owners deciding where to put their first serious AI budget can now follow the money. The 2027 Forbes 30 Under 30 AI list, released Nov. 30, includes 10 honoree companies building tools for the jobs that eat an owner\u2019s week: answering phones, chasing sales, running ads, hearing from customers, processing paperwork, hiring, reviewing contracts, moving freight and producing creative wo"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-04",
+    "topic": "ai_labs",
+    "title": "Containing AI agents with honeytokens \\ Anthropic",
+    "url": "https://www.anthropic.com/research/honeytokens",
+    "snippet": "Dec 3, 2026\n\nFrontier Red Team\n\nAs AI models become increasingly intelligent and integrated into essential operations, keeping them within the bounds of their assigned tasks becomes both more difficult and more important. As in software security more broadly, the strongest defense against misbehaving AI is to combine layers of protections and fallbacks. One simple and effective technique to add to"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-04",
+    "topic": "ai_labs",
+    "title": "Mid-conversation system instructions in the Gemini API",
+    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+    "snippet": "Dec 03, 2026\n\n Developers can now update system instructions or tools in the middle of a conversation while keeping the prompt cache intact. \n\nTrey Nguyen\n\nProduct Manager, Gemini API\n\nDaniel Kyme\n\nProduct Manager, Google Cloud\n\n \n\nToday, mid-conversation system instruction and tool changes are available in preview in the Gemini API through the Interactions API. This lets agents adapt to new rules"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-04",
+    "topic": "ai_labs",
+    "title": "How we measure alignment | OpenAI",
+    "url": "https://openai.com/index/how-we-measure-alignment",
+    "snippet": "December 3, 2026\n# How we measure alignment\nWe cannot claim progress in alignment without being able to measure it. This means understanding how much we can trust a model to behave as intended across every situation it might encounter. It is not possible to test this exhaustively\u2014to put the model in every possible environment\u2014so we rely on proxies: evaluations and observations in more constrained "
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-04",
+    "topic": "ai_labs",
+    "title": "Introducing MedGemma 2: our most advanced open model for healthcare",
+    "url": "https://blog.google/innovation-and-ai/technology/health/medgemma-2/",
+    "snippet": "Dec 03, 2026\n\n Developers can now use MedGemma 2 to build adaptable clinical tools that clinicians can use to query patient histories and cite hospital guidelines, all while running entirely offline. \n\nGaurav Mohta\n\nProduct Manager, Google Research\n\nDaniel Golden\n\nEngineering Manager, Google Research\n\n \n\nToday, we\u2019re releasing MedGemma 2, our most advanced open model for health AI developers. Buil"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-04",
+    "topic": "ai_labs",
+    "title": "Google AI announcements from November 2026",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+    "snippet": "# The latest AI news we announced in November 2026\n\nDec 03, 2026\n\n Here\u2019s a recap of some of our biggest updates from November, including the launch of Gemini 4 Neon, Carbon, and Hydrogen.\n\n...\n\nThis month\u2019s headline belongs to our expanding Gemini 4 series, as we introduced Gemini 4 Neon, Carbon, and Hydrogen. Engineered to balance rapid execution with deep reasoning, these models tackle everythi"
   }
 ]
