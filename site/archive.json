@@ -35782,5 +35782,223 @@
     "title": "Google AI announcements from November 2026",
     "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
     "snippet": "# The latest AI news we announced in November 2026\n\nDec 03, 2026\n\n Here\u2019s a recap of some of our biggest updates from November, including the launch of Gemini 4 Neon, Carbon, and Hydrogen.\n\n...\n\nThis month\u2019s headline belongs to our expanding Gemini 4 series, as we introduced Gemini 4 Neon, Carbon, and Hydrogen. Engineered to balance rapid execution with deep reasoning, these models tackle everythi"
+  },
+  {
+    "kind": "digest",
+    "date": "2026-12-05",
+    "headline": "OpenAI rolled out Dots. It's an always-on personal agent for ChatGPT Plus subscribers, and each one gets its own cloud computer.",
+    "url": "archive/2026-12-05.html",
+    "posts": {
+      "linkedin": [
+        "198 cold leads got one paying AI client.\n\nCorey Ganim ran that experiment in public over 10 working days. 15 real conversations. One $800 deal.\n\nThe part that got me is where it came from. Cold calls were the plan, but door knocking is what led to the sale.\n\nThat makes sense. A business owner can hang up on a stranger in two seconds. It's a lot harder to brush off a person standing in the shop, asking what's eating up their week.\n\nAnd he didn't close with the offer he started with. He kept showing up the same way and let the offer change based on what people would actually pay for.\n\nSo if your idea isn't landing, it might not be a bad idea. It might just not be finished yet. The finishing happens out there, in conversations, with someone who can say no to your face.\n\nWhose door could you walk through this week?",
+        "A guy in the 1930s made a business out of cleaning beer lines.\n\nChris Koerner pulled that one from an old book called 1,000 Ways to Make $1,000. Prohibition ends, bars come back, and the lines running from keg to tap get nasty.\n\nBar owners hated cleaning them. So Jimmy Coyle did it for a dollar a bar and signed up 112 of them.\n\nHe didn't need to own a bar. He owned the one chore the owner didn't want.\n\nThat's why I keep looking at AI for small business this way. Nobody running a plumbing company wakes up wanting an agent. They want to stop chasing quotes at 9pm.\n\nStart with the chore. Then figure out if AI, a checklist or a high school kid is the right fix. Sometimes it ain't the fancy one.\n\nThat's not just a service, that's a weight removal product.\n\nWhat's the task in your week you'd happily pay someone to take?",
+        "The most useful button on an AI agent is the one that says approve.\n\nOpenAI just rolled out Dots, an always-on agent with its own cloud computer. In the UK, ANNA launched one that can answer calls, draft quotes and prep tax filings for small businesses.\n\nANNA's version lets the owner decide what runs on its own and what waits. Money and tax can sit there until a person says yes.\n\nI like that a lot. Trust gets built the same way it does with a new hire. You don't hand them the checkbook on day one. You let them draft the follow up email, you read it, you fix a line.\n\nAfter a few weeks you notice you stopped fixing anything. That's when you loosen up.\n\nSo before you pick a tool, make two lists. Stuff it can just do. Stuff it has to ask about.\n\nWhich list would your invoices go on?"
+      ],
+      "threads": [
+        "Warren Buffett was 17 when he and a buddy put a $25 pinball machine in a barbershop.\n\nFour bucks in nickels the first night. Then they bought another one.\n\nNo pitch deck. No logo. Just bored guys waiting on a haircut and somebody who noticed.\n\nI love that so much. Your first version can be one machine in one shop.\n\nWhere are people already sitting around, waiting for something you could hand them?",
+        "There's an open AI model out now that can run on a 24 GB MacBook.\n\nIt's called Qwen4-35B-A3B, and it's wordy and shaky on facts. So it ain't your encyclopedia.\n\nBut think about the business owner who doesn't want client files leaving the building. That conversation just got a lot more interesting.\n\nPrivate used to sound expensive. Now it might sound like the laptop already on the desk.",
+        "Codex is in the ChatGPT mobile app now. Even on the free plan, in preview.\n\nWhich means that idea you had in the school pickup line doesn't have to wait until you're back at a desk and have totally forgotten why you were excited.\n\nBuild the ugly version. Show one person. See if they lean in.\n\nBaby bird has gotta jump outta the nest, even if it's jumping from a phone."
+      ]
+    }
+  },
+  {
+    "kind": "youtube",
+    "date": "2026-12-05",
+    "source": "The Koerner Office",
+    "title": "10 Simple Businesses From the Book Behind Buffett's Billions",
+    "url": "https://www.youtube.com/watch?v=tgjtcjS_F2c",
+    "video_id": "tgjtcjS_F2c"
+  },
+  {
+    "kind": "youtube",
+    "date": "2026-12-05",
+    "source": "Corey Ganim",
+    "title": "I started an AI agency from scratch (final results)",
+    "url": "https://www.youtube.com/watch?v=XevMvBeJVG8",
+    "video_id": "XevMvBeJVG8"
+  },
+  {
+    "kind": "youtube",
+    "date": "2026-12-05",
+    "source": "AI Daily Brief",
+    "title": "The NSA Crypto Warning Is Not as Dire as It Looked",
+    "url": "https://www.youtube.com/watch?v=hYZuc-i-7Js",
+    "video_id": "hYZuc-i-7Js"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-05",
+    "topic": "model_releases",
+    "title": "Qwen4-35B-A3B stuns: a small, fast, cheap Apache 2.0 open weights model that can run locally on standard laptops | VentureBeat",
+    "url": "https://venturebeat.com/technology/qwen4-35b-a3b-stuns-a-small-fast-cheap-apache-2-0-open-weights-model-that-can-run-locally-on-standard-laptops",
+    "snippet": "# Qwen4-35B-A3B stuns: a small, fast, cheap Apache 2.0 open weights model that can run locally on standard laptops\n\nFor enterprise\n\n...\n\nCarl Franzen\n\n 11:44 am, PT, December 4, 2026 \n\nCredit: VentureBeat made with OpenAI ChatGPT-Images-2.6\n\nCopy link Share on LinkedIn Share on X Share on Facebook\n\nAlibaba released Qwen4-35B-A3B on Hugging Face and ModelScope, introducing the first open-weight mod"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-05",
+    "topic": "model_releases",
+    "title": "Arcee AI debuts 400B parameter open source Trinity model to challenge Llama \u2013 DailySynapse",
+    "url": "https://dailysynapse.com/news/arcee-ai-400b-trinity-open-source-llm/",
+    "snippet": "Saturday 5 December 2026\n\n# Arcee AI debuts 400B parameter open source Trinity model to challenge Llama\n\n29 January 2026, 11:08\u00b7 2 min read\n\nArcee AI, a 30-person startup, has released Trinity, a general purpose foundation model with 400B parameters that it describes as a truly and permanently open model under an Apache license. The company says Trinity compares to Meta\u2019s Llama 4 Maverick 400B and"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-05",
+    "topic": "model_releases",
+    "title": "LG opens K-EXAONE 2.0 as Korea\u2019s largest AI model \u2013 DailySynapse",
+    "url": "https://dailysynapse.com/news/lg-opens-k-exaone-20-as-koreas-largest-ai-model/",
+    "snippet": "Saturday 5 December 2026\n\n# LG opens K-EXAONE 2.0 as Korea\u2019s largest AI model\n\n1 August 2026, 09:32\u00b7 1 min read\n\nLG AI Research released K-EXAONE 2.0, a foundation model with 750 billion parameters, on the open-source platform Hugging Face. The model is more than three times larger than LG\u2019s first model with 236 billion parameters, making it the largest AI foundation model unveiled in Korea.\n\nK-EX"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-05",
+    "topic": "model_releases",
+    "title": "China: MiniMax Introduces 2.74tn Parameter Model M4 | AI Magazine",
+    "url": "https://aimagazine.com/artificial-intelligence-ai/articles/china-minimax-introduces-274tn-parameter-model-m4",
+    "snippet": "# China: MiniMax Introduces 2.74tn Parameter Model M4\n\n4 December 2026 5 Minutes\n\nBy Adam Pond\n\nYan Junjie, CEO of MiniMax Group, led the release of the new M4 AI model, packing 66 billion active parameters and a 1-million-token context window\n\nMiniMax Founder & CEO Junjie Yan. Credit: Minimax\n\nChinese AI firm MiniMax has introduced M4, a natively multimodal model with 2.74 trillion total paramete"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-05",
+    "topic": "product_releases",
+    "title": "OpenAI\u2019s Codex is now in the ChatGPT mobile app | PulseTech.news",
+    "url": "https://pulsetech.news/article.php?id=9027",
+    "snippet": "OpenAI\u2019s Codex is now in the ChatGPT mobile app | PulseTech.news\n\n The Verge December 5, 2026 \n\n# OpenAI\u2019s Codex is now in the ChatGPT mobile app \n\n The feature is launching in preview for all ChatGPT plans \u2014 even the free one."
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-05",
+    "topic": "product_releases",
+    "title": "Appy Pie Launches ChatGPT Plugin to Build Native Mobile Apps",
+    "url": "https://www.openpr.com/news/4708494/appy-pie-launches-chatgpt-plugin-to-build-native-mobile-apps",
+    "snippet": "# Appy Pie Launches ChatGPT Plugin to Build Native Mobile Apps Through Conversation\n\n 12-05-2026 10:00 AM CET | Media & Telecommunications \n\n## Press release from: ABNewswire\n\n\"Millions of people already turn to ChatGPT when they have an idea. Now that idea can become a real mobile app without leaving the conversation. With the Appy Pie plugin, you describe the app you want, our AI builds it with "
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-05",
+    "topic": "product_releases",
+    "title": "OpenAI launches Dots always-on personal agent for ChatGPT Plus subscribers, TechGig",
+    "url": "https://techgig.com/news/ai/openai-launches-dots-always-on-personal-agent-for-chatgpt-plus-subscribers/136436666",
+    "snippet": "# OpenAI launches Dots always-on personal agent for ChatGPT Plus subscribers\n\nOpenAI has rolled out Dots, a new always-on personal agent powered by GPT-6 Astra for ChatGPT Plus subscribers. The service is available globally, including in India, priced at \u20b91,999 per month.\n\n- Published On Dec 04, 2026 at 04:40 AM IST\n\n## Highlights\n\n- OpenAI launched Dots as an always-on personal agent for ChatGPT "
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-05",
+    "topic": "product_releases",
+    "title": "Want to create your own video game? Google\u2019s new AI app Pillowfort makes it easier | Mint",
+    "url": "https://www.livemint.com/technology/apps/want-to-create-your-own-video-game-google-s-new-ai-app-pillowfort-makes-it-easier-11796354758312.html",
+    "snippet": "# Want to create your own video game? Google\u2019s new AI app Pillowfort makes it easier\n\n## Google has launched Pillowfort, a Gemini 4-powered AI platform that lets users create, edit and share 2D and 3D games using text prompts and visual references. Available in India and six other countries, the tool also supports collaborative editing, game remixing and project exports.\n\nPragya Singha Roy\n\nUpdate"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-05",
+    "topic": "product_releases",
+    "title": "Microsoft launches Copilot Code preview that turns plain-language prompts into custom tools \u2014 AI NewsCove",
+    "url": "https://ainewscove.com/news/15641/",
+    "snippet": "US 12-05 02:08\u23f1 3 min read\n\n# Microsoft launches Copilot Code preview that turns plain-language prompts into custom tools\n\nMicrosoft announced on December 4 that Copilot Code (preview) is rolling out to Windows Insiders in the US and Canada: a feature built into the Windows Copilot app that generates tools on the user's PC from plain-language descriptions, with no coding experience required. After"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-05",
+    "topic": "ai_agents",
+    "title": "Flozic Launches Flozic Agent Builder in ChatGPT, Letting Anyone Build AI Agents and App Automations by Describing Them | ABNewswire",
+    "url": "https://www.abnewswire.com/pressreleases/flozic-launches-flozic-agent-builder-in-chatgpt-letting-anyone-build-ai-agents-and-app-automations-by-describing-them_853229.html",
+    "snippet": "##### Posted on December 4, 2026\n\n...\n\n\u201cMost people already know what they want to automate. The hard part has always been the building,\u201d said Abhinav Girdhar, Founder & CEO, Flozic. \u201cWith Flozic Agent Builder in ChatGPT, you describe the chatbot, voice agent or workflow you need, and Flozic builds it, connects your apps, tests it and puts it to work. It turns a conversation into a running automat"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-05",
+    "topic": "ai_agents",
+    "title": "BGI Labs open-sources Omega Core, a developer framework for AI agents built on the Hyperon AGI stack",
+    "url": "https://www.einpresswire.com/article/960748159/bgi-labs-open-sources-omega-core-a-developer-framework-for-ai-agents-built-on-the-hyperon-agi-stack",
+    "snippet": "News Provided By BGILabs.ai, Inc December 04, 2026, 21:04 GMT \n\nThe framework lets businesses and developers run, inspect, and extend AI agents that remember, reason, and show their evidence\n\n SAN FRANCISCO, CA, UNITED STATES, December 4, 2026 / EINPresswire.com/ -- BGI Labs, a developer of next-generation Artificial General Intelligence (AGI) technology working toward Beneficial General Intellige"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-05",
+    "topic": "ai_agents",
+    "title": "Shortcut Open Agents: Bring Any Agent onto Your Team \u2014 Shortcut Blog",
+    "url": "https://www.shortcut.com/blog/shortcut-open-agents/",
+    "snippet": "Featured Article December 4, 2026 \n\n Kurt Schrader CEO, Shortcut \n\nA year ago, AI coding agents were mostly tools that one engineer ran in a terminal. Now most engineers run several of them, all day long. One writes code, one reviews it, one triages bugs, and others check every change before it merges. These agents keep getting better, but the work around them hasn\u2019t kept up. Someone still has to "
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-05",
+    "topic": "ai_agents",
+    "title": "n8n brings standalone agents into its workflow platform \u2013 DailySynapse",
+    "url": "https://dailysynapse.com/news/n8n-standalone-agents-workflow-platform/",
+    "snippet": "# n8n brings standalone agents into its workflow platform\n\n16 October 2026, 00:34\u00b7 1 min read\n\nn8n supports standalone AI agents alongside traditional workflows, combining models, instructions, tools, triggers and configurable memory. Users can describe an agent to its AI Assistant or configure it manually, then test a draft before publishing. Existing workflows, 500+ integrations, custom code and"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-05",
+    "topic": "ai_small_business",
+    "title": "ANNA launches Hire ANNA AI agent to automate small business admin tasks | Digital Infrastructure",
+    "url": "https://digitalinfrastructure.news/news/25118-anna-launches-hire-anna-ai-agent-to-automate-small-business-admin-tasks",
+    "snippet": "AI & Autonomous Systems December 4, 2026 By Shannon Shoker\n\n# ANNA launches Hire ANNA AI agent to automate small business admin tasks\n\nANNA has launched Hire ANNA, an AI agent that small business owners can delegate calls, quotes, invoicing and tax admin to, alongside a new direct ChatGPT and Claude integration for managing accounts and finances.\n\nANNA, an AI assistant for small business administr"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-05",
+    "topic": "ai_small_business",
+    "title": "Intuit and top tech players bring hands-on help to small businesses with big AI questions - Orlando Business Journal",
+    "url": "https://www.bizjournals.com/orlando/news/2026/12/04/intuit-brings-ai-tools-experts-to-small-businesses.html",
+    "snippet": "By Rob Kutner \u2013 Writer, TBJ Content Studio\n\nDec 4, 2026\n\nSmall businesses have plenty of questions about artificial intelligence. For Kristin Shaules, president and co-owner of\n\n...\n\nKristin Shaules and her husband, Cornerstone Development Companies co-owner and CEO Chad Shaules, were among hundreds of business owners and finance executives from across Southern California who came to the Intuit Do"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-05",
+    "topic": "ai_small_business",
+    "title": "Father-and-Son Team Launches Conjuro, an AI Workspace for Service Businesses",
+    "url": "https://thenextdiscovery.com/news/fatherandson-team-launches-conjuro-an-ai-workspace-for-service-businesses/572494",
+    "snippet": "Dec 4, 2026\n\nProjects, tasks, clients, pipeline, meetings, invoices, booking and e-signing in one workspace for service businesses, priced per active project instead of per seat. Launch code ENCHANTED keeps founding prices for two years when used by December 12.\n\nOrlando, United States, December 4, 2026 /PressCable/ -- ORLANDO, Fla., December 5, 2026 - Ratio.dev launches Conjuro, the AI workspace "
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-05",
+    "topic": "ai_small_business",
+    "title": "Runik AI business management platform",
+    "url": "https://dynamicbusiness.com/ai-tools/runik-ai-business-management-platform.html",
+    "snippet": "# Runik AI business management platform\n\nRunik AI is a no-code business management platform that builds custom CRMs, ERPs, dashboards, and workflows from natural language.\n\nMazi Foroudian\n\nAi Tools \u00b7 4 Dec 2026 \u00b7 2 min read\n\n\u2606 Save\n\nAbove Runik AI business management platform. Dynamic Business\n\nRunik AI is a no-code business management platform that builds custom software systems\u2014CRMs, ERPs, dashb"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-05",
+    "topic": "ai_small_business",
+    "title": "Sydney CPA launches Andy, a proactive AI agent that already runs",
+    "url": "https://www.openpr.com/news/4707391/sydney-cpa-launches-andy-a-proactive-ai-agent-that-already-runs",
+    "snippet": "12-04-2026 09:47 AM CET | IT, New Media & Software \n\n## Press release from: The Artificial Organisation\n\nSYDNEY, 4 December 2026 - The Artificial Organisation (TAO), a Sydney software company founded by CPA Shaun Paul, is now selling its all-in-one business platform and its proactive AI agent, Andy, to small businesses. We cater to Australia, the USA and Singapore. Paul is the managing director of"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-05",
+    "topic": "ai_labs",
+    "title": "Measuring model capabilities for pacing the frontier \\ Anthropic",
+    "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+    "snippet": "# Measuring model capabilities for pacing the frontier\n\nDec 4, 2026\n\nBy Jared Kaplan, Co-founder and Chief Science Officer, Anthropic.\n\nLast month Jakub Pachocki, OpenAI\u2019s Chief Scientist, published OpenAI\u2019s pretraining loss trend over time, going back to GPT-3.5. He proposed that labs could individually use this measure to help pace the frontier: they could each adopt \u201ccommon limits\u201d based on los"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-05",
+    "topic": "ai_labs",
+    "title": "OpenAI Daybreak - Trusted Access | OpenAI Help Center",
+    "url": "https://help.openai.com/en/articles/20001258-openai-daybreak-trusted-access",
+    "snippet": "# OpenAI Daybreak - Trusted Access\n\nLearn what Daybreak is, what it supports, and how to request access.\n\nUpdated: 3 hours ago\n\n...\n\n## Daybreak overview\n\nDaybreak is OpenAI\u2019s cybersecurity product suite, designed to help you build continuous defense across your critical systems. You can use Daybreak to uncover complex vulnerabilities, test defenses, and develop fixes. The Daybreak plugin in Codex"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-05",
+    "topic": "ai_labs",
+    "title": "Expanding AI access for California\u2019s public servants | OpenAI",
+    "url": "https://openai.com/index/expanding-ai-access-california-government/",
+    "snippet": "December 4, 2026\n\n# Expanding AI access for California\u2019s public servants\n\nA new statewide agreement makes OpenAI\u2019s technology available to state and local government employees to support their work on behalf of Californians.\n\nToday, OpenAI for Government is announcing a new partnership with the State of California to make our AI tools available to California\u2019s state and local government workforce."
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-05",
+    "topic": "ai_labs",
+    "title": "OpenAI releases GPT-6.2 Astra and Sol models | TLDR",
+    "url": "https://tldr.tech/story/3a5b9ea2-d590-4419-aa23-27209fe32ffe",
+    "snippet": "# OpenAI releases GPT-6.2 Astra and Sol models\n\nOpenAI has introduced GPT-6.2 Astra, its new frontier reasoning model, and GPT-6.2 Sol, a lower-cost model for everyday tasks. GPT-6.2 Astra follows the cancellation of a previous update due to safety concerns and costs less to run than Anthropic\u2019s Claude Fable 5.2. The model features always-on reasoning with five levels, ultrafast output modes, and "
   }
 ]
