@@ -36000,5 +36000,183 @@
     "title": "OpenAI releases GPT-6.2 Astra and Sol models | TLDR",
     "url": "https://tldr.tech/story/3a5b9ea2-d590-4419-aa23-27209fe32ffe",
     "snippet": "# OpenAI releases GPT-6.2 Astra and Sol models\n\nOpenAI has introduced GPT-6.2 Astra, its new frontier reasoning model, and GPT-6.2 Sol, a lower-cost model for everyday tasks. GPT-6.2 Astra follows the cancellation of a previous update due to safety concerns and costs less to run than Anthropic\u2019s Claude Fable 5.2. The model features always-on reasoning with five levels, ultrafast output modes, and "
+  },
+  {
+    "kind": "digest",
+    "date": "2026-12-06",
+    "headline": "OpenAI and Anthropic put out a joint statement. Both labs, separately, found weaknesses in some of the cryptography that protects the internet while testing models they haven't released.",
+    "url": "archive/2026-12-06.html",
+    "posts": {
+      "linkedin": [
+        "Two rival AI labs just put out a joint statement. That alone should get your attention.\n\nOpenAI and Anthropic each found weaknesses in some of the math that protects the internet. Separately. While testing models they haven't released yet.\n\nThe weaknesses have always been there. The models just found them.\n\nThey told the government first. They're not publishing their methods. And they're moving their own systems to post-quantum cryptography by the first half of 2027.\n\nBoth say it's not an immediate threat to the public. I believe them. But the part that stuck with me is simpler.\n\nThey test what the model can do before they release it, because finding the hole early gives defenders time.\n\nThat's the move for anybody putting AI in front of customers. Know what the thing can do before somebody else finds out for you.\n\nWould you rather learn what your AI can do in testing, or from a customer?",
+        "Microsoft researchers took an agent harness and stripped it down.\n\nOne bash tool. A memory file the model edits itself. A one-line cost meter. About 200 words of instructions.\n\nThen they ran it against the official harnesses from OpenAI, Anthropic and Google on frontier models. According to the paper, it scored 5.1% higher and cut cost per task by 49%.\n\nThen the twist. Swap in the cheaper models and the official harnesses won by 5 to 7 points.\n\nSo the guardrails weren't dumb. They were training wheels. Weak models need them. Strong models trip on them.\n\nThis matters if you build AI for small businesses. Every rule you hardcode is a bet the model stays weak. The models keep getting stronger.\n\nWhich rules in your own setup are training wheels you forgot to take off?",
+        "A founder with no coding experience started building with AI agents in March.\n\nHis email and SMS agency says monthly reports went from about three hours to about fifteen minutes. That's their number, so take it as theirs.\n\nHere's the part I trust more.\n\nHe said the early versions were slow and error-prone. Sometimes they took more repair work than they saved.\n\nThat's the honest version of this story. Nobody gets the clean win on day one. You build the ugly one, it breaks, you fix it, and one day the report just shows up.\n\nAnd look at what he automated. The reporting he did the same way every month. Not the client relationships.\n\nWhat are you already doing for yourself every month that someone else would find useful?"
+      ],
+      "threads": [
+        "A design model just launched with its own benchmark for \"slop.\"\n\nMagicPath says 92% of the pages Juice-1 made were slop-free. The next best model hit 67%.\n\nIt's their test, so grain of salt.\n\nBut the fact that slop is now a number somebody is trying to beat tells you everything. Everyone can generate a page now. The ones that look like a person decided something are the ones people remember.",
+        "MiniMax shipped a butler called Bunny.\n\nYou tell it a few things in one conversation. Competitor price comparison. Sort 64 pieces of customer feedback. A report every morning at 9:30.\n\nIt runs all of it quietly and only taps you when it needs a decision.\n\nThat's the part I like. Not more AI talking to you. Less. It only interrupts when a human actually matters.",
+        "Two Chinese models tied this week on the same intelligence score.\n\nOne cost $1.74 per task. The other cost $3.68.\n\nSame brain, less than half the bill.\n\nEveryone argues about which model is smartest. Cost per task is the number your client will feel on the invoice."
+      ]
+    }
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-06",
+    "topic": "model_releases",
+    "title": "Minimax M4 ties Kimi K3.1 Pro as the top open Chinese AI model while cutting task costs by more than half",
+    "url": "https://the-decoder.com/minimax-m4-ties-kimi-k3-1-pro-as-the-top-open-chinese-ai-model-while-cutting-task-costs-by-more-than-half/",
+    "snippet": "Manuel Uth Dec 5, 2026 \n\n# Minimax M4 ties Kimi K3.1 Pro as the top open Chinese AI model while cutting task costs by more than half\n\nChinese AI company MiniMax has released M4, a new model for text and images that matches Kimi K3.1 Pro on the Artificial Analysis Intelligence Index at less than half the cost per task.\n\nMiniMax says M4 is a mixture-of-experts model with 2.74 trillion parameters, 66"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-06",
+    "topic": "model_releases",
+    "title": "China Telecom Releases 285 Billion-Parameter Xing4.1-Preview Model | TokenPost",
+    "url": "https://www.tokenpost.com/news/technology/69631",
+    "snippet": "# China Telecom Releases 285 Billion-Parameter Xing4.1-Preview Model\n\nXing4.1-Preview activates 17 billion parameters during inference and supports a native 1 million-token context window.\n\nBy Simon Yoon\n\nPublished Dec 6, 2026, 12:04 AM EST\n\nA modern computing campus under pale morning light / TokenPost.ai\n\nChina Telecom has released Xing4.1-Preview, a mixture-of-experts language model with 285 bi"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-06",
+    "topic": "model_releases",
+    "title": "Qwen Releases Qwen4-35B-A3B",
+    "url": "https://appdevelopermagazine.com/qwen-releases-qwen4-35b-a3b/",
+    "snippet": "# Qwen Releases Qwen4-35B-A3B\n\n Friday, December 4, 2026 \n\n| | Ben Conway |\n| --- | --- |\n\n Qwen released Qwen4-35B-A3B on Hugging Face under Apache 2.0, a multimodal mixture-of-experts model with a one million token context. Here is what Qwen and the serving guides say it takes to run. \n\nQwen has put another open-weight model on Hugging Face. The Qwen team posted Qwen4-35B-A3B on December 3, 2026"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-06",
+    "topic": "product_releases",
+    "title": "MiniMax Code launches AI butler Bunny, coordinating multiple parallel tasks with a single conversation. - BlockBeats",
+    "url": "https://en.theblockbeats.news/flash/381314",
+    "snippet": "# MiniMax Code launches AI butler Bunny, coordinating multiple parallel tasks with a single conversation. \n\nBeating AI News Flash: MiniMax today at OpenDay launched Bunny, a built-in AI butler for its coding and office tool MiniMax Code, designed to centrally manage multiple parallel sessions for users.\n\nThe interface adopts a split-screen design of \"assign tasks in the left conversation panel, vi"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-06",
+    "topic": "product_releases",
+    "title": "Mistral launches Vibe, an AI coding agent",
+    "url": "https://aivionews.com/tools/mistral-launches-vibe-an-ai-agent-that-patches-and-tests-entire/",
+    "snippet": "# Mistral launches Vibe, an AI agent that patches and tests entire codebases\n\nMistral AI has released Vibe, a long-horizon coding agent it says can diagnose bugs, edit multiple files, and ship pull requests with tests included.\n\n AIVIO News Desk \u00b7 Dec 6, 2026, 1:00 AM EST \u00b7 2 min read Share \n\n## In short\n\n- Mistral AI launched Vibe, an AI agent it describes as built for long-horizon, multi-file co"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-06",
+    "topic": "product_releases",
+    "title": "Mistral launches Workflows in public preview \u2013 DailySynapse",
+    "url": "https://dailysynapse.com/news/mistral-launches-workflows-in-public-preview/",
+    "snippet": "Sunday 6 December 2026\n\n# Mistral launches Workflows in public preview\n\n4 May 2026, 08:10\u00b7 2 min read\n\nMistral has released Workflows in public preview as part of Studio, positioning it as an orchestration layer for enterprise Artificial Intelligence. The product is built to address common production failures that emerge when organizations move beyond prototypes, including silent pipeline failures"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-06",
+    "topic": "product_releases",
+    "title": "MagicPath launches Juice-1, an AI model trained on design taste | Apply Coding",
+    "url": "https://applycoding.com/news/2026-12-05-magicpath-launches-juice-1-an-ai-model-trained-on-design-taste",
+    "snippet": "News/ December 5, 2026\n\n# MagicPath launches Juice-1, an AI model trained on design taste\n\nMagicPath CEO Pietro Schirano introduced Juice-1, a 27-billion-parameter AI model built specifically to reason about visual design the way a human designer would, rather than just generating generic-looking layouts.\n\nDecember 5, 2026\u00b7 1 min read\u00b7 Apply\n\nImage: Pietro Schirano\n\nPietro Schirano @skirano\n\nToday"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-06",
+    "topic": "product_releases",
+    "title": "QiChat Launches Browser-Based AI Assistant Powered by Gemma 4 and WebGPU \u2014 TechNewsReel",
+    "url": "https://technewsreel.com/software-and-development/qichat-launches-browser-based-ai-assistant-powered-by-gemma-4-and-webgpu",
+    "snippet": "# QiChat Launches Browser-Based AI Assistant Powered by Gemma 4 and WebGPU\n\nThe new system moves LLM inference from the cloud to the user's local graphics chip for enhanced privacy.\n\nTechNewsReel Newsroom \u00b7 December 6, 2026\n\nQiChat has released a private AI assistant that runs Google's Gemma 4 model directly within a user's web browser. By leveraging WebGPU technology, the system shifts the heavy "
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-06",
+    "topic": "ai_agents",
+    "title": "Microsoft Freehand Cuts Procedural Agent Code \u2014 The Value Engineering",
+    "url": "https://thevalue.engineering/news/microsoft-freehand-cuts-procedural-agent-code.html",
+    "snippet": "Key AI Market Players Brief 2026-12-06 \n\n# Microsoft Freehand Framework Minimizes Procedural Agent Code\n\nMicrosoft researchers introduce Freehand, an agent framework delegating operational autonomy to AI models, reducing reliance on custom orchestration scripts.\n\nIn brief: Researchers at Microsoft and partner universities developed Freehand, an agent framework that shifts operational autonomy to l"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-06",
+    "topic": "ai_agents",
+    "title": "MSRA\u5168\u65b0\u5f00\u6e90Agent\u6846\u67b6\uff0c\u4e00\u4e2abash\u8dd1\u8d62\u5fa1\u4e09\u5bb6\u5b98\u65b9Harness \u2013 \u91cf\u5b50\u4f4d",
+    "url": "https://www.qbitai.com/2026/12/515599.html",
+    "snippet": "# MSRA\u5168\u65b0\u5f00\u6e90Agent\u6846\u67b6\uff0c\u4e00\u4e2abash\u8dd1\u8d62\u5fa1\u4e09\u5bb6\u5b98\u65b9Harness\n\n henry 2026-12-06 12:13:24 \u6765\u6e90\uff1a\u91cf\u5b50\u4f4d \n\nAgent\u6846\u67b6\u4e5f\u6709\u82e6\u6da9\u7684\u6559\u8bad\n\n> henry \u53d1\u81ea \u51f9\u975e\u5bfa \u91cf\u5b50\u4f4d | \u516c\u4f17\u53f7 QbitAI\n\n\u628a\u7cbe\u5fc3\u8bbe\u8ba1\u7684Agent\u811a\u624b\u67b6\u5168\u62c6\u4e86\uff0c\u53ea\u7559\u4e00\u4e2abash\u7ec8\u7aef\uff0c\u5c45\u7136\u6bd4OpenAI\u3001Anthropic\u548cGoogle\u5b98\u65b9\u7684\u539f\u751f\u6846\u67b6\u8fd8\u80fd\u6253\uff01\n\n\u6700\u8fd1\uff0c\u6765\u81ea\u5fae\u8f6f\u4e9a\u6d32\u7814\u7a76\u9662\uff08MSRA\uff09\u8054\u5408\u897f\u5b89\u4ea4\u901a\u5927\u5b66\u3001\u6d59\u6c5f\u5927\u5b66\u3001\u590d\u65e6\u5927\u5b66\u7684\u7814\u7a76\u56e2\u961f\uff0c\u63a8\u51fa\u4e86\u4e00\u6b3e\u5f00\u6e90Agent Harness\u2014\u2014\n\nFreehand\u3002\n\n\u5728Freehand\u4e2d\uff0c\u56e2\u961f\u53bb\u6389\u4e86\u52a8\u8f84\u51e0\u5343\u8bcd\u7684\u7cfb\u7edf\u63d0\u793a\u8bcd\u89c4\u77e9\u3001\u51e0\u5341\u4e2a\u9884\u8bbe\u4e13\u7528\u5de5\u5177\uff0c\u4ee5\u53ca\u56fa\u5b9a\u9608\u503c\u7684\u81ea\u52a8\u4e0a\u4e0b\u6587\u538b\u7f29\u3002\n\n\u53d6\u800c\u4ee3\u4e4b\u7684\u662f\u53ea\u7ed9\u5927\u6a21\u578b\u7ea6200\u8bcd\u7684\u8fd0\u884c\u8bf4\u660e\u3001\u4e00\u4e2a\u53ef\u81ea\u8bbe\u8d85\u65f6\u7684 bash\u5de5\u5177\u3001\u4e00\u4efd\u6a21\u578b\u53ef\u81ea\u884c\u7f16\u8f91\u7684\u672c\u5730\u8bb0\u5fc6\u6587\u4ef6\uff0c\u5916\u52a0\u6bcf\u8f6e\u4e00\u884c\u5b9e\u65f6\u663e\u793a\u5f00\u9500\u7684\u8d44\u6e90\u4eea\u8868\u76d8"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-06",
+    "topic": "ai_small_business",
+    "title": "Making AI accessible to India\u2019s MSMEs | Hindustan Times",
+    "url": "https://www.hindustantimes.com/ht-insight/economy/making-ai-accessible-to-india-s-msmes-101796458982632.html",
+    "snippet": "# Making AI accessible to India\u2019s MSMEs\n\n## AI could help India\u2019s small businesses save time, improve customer service and expand their reach. \n\nPublished on: Dec 5, 2026, 13:55:47 IST\n\nBy\n\nRavi Neb\n\nWalk into any neighbourhood shop, small factory or home-run studio in India, and you will meet someone who knows their customers better than any algorithm could. What many of them have lacked is not a"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-06",
+    "topic": "ai_small_business",
+    "title": "Four automations that run the business while you do the work - DEV Community",
+    "url": "https://dev.to/aisolodesk/four-automations-that-run-the-business-while-you-do-the-work-19hn",
+    "snippet": "AISoloDesk\n\n Posted on Dec 5 \n\n# Four automations that run the business while you do the work \n\nThe solo business has a quiet problem that no tool list fixes: the owner is the system.\n\nEvery enquiry, every follow-up, every onboarding step, every \"just checking in\" message passes through one person's head. It works until it doesn't \u2014 usually on the week you finally have too much work. That's when t"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-06",
+    "topic": "ai_small_business",
+    "title": "Business Surgery:\u00a0How to Embrace AI for Small Businesses Without Losing The Personal Touch",
+    "url": "https://www.suffolknews.co.uk/sudbury/news/business-surgery-how-to-embrace-ai-for-small-businesses-wit-9494357/",
+    "snippet": "By Suffolk News Reporter\n\nsuffolk@iliffepublishing.co.uk\n\n Published: 05:00, 05 December 2026 \n\nBy Megan Davies, Mackman Branding & Marketing Agency\n\nArtificial Intelligence (AI) is rapidly changing how businesses operate.\n\nFrom drafting communications to analysing information and streamlining everyday tasks, it offers opportunities for teams of all sizes to work more efficiently.\n\nMegan Davies, M"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-06",
+    "topic": "ai_small_business",
+    "title": "Stimulate founder builds custom agency software with AI agents \u2013 DailySynapse",
+    "url": "https://dailysynapse.com/news/stimulate-founder-builds-custom-agency-software-with-ai-agents/",
+    "snippet": "# Stimulate founder builds custom agency software with AI agents\n\n18 November 2026, 21:10\u00b7 1 min read\n\nStimulate, an email and SMS marketing agency for eCommerce brands, says its custom AI-powered operating system has reduced reporting and campaign planning time by 92%. Founder Randy McHugh, who had no coding experience, began experimenting with AI agents in March 2026. He used OpenClaw, an open-s"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-06",
+    "topic": "ai_small_business",
+    "title": "Google pitches Gemini Enterprise app as a governed agent platform \u2013 DailySynapse",
+    "url": "https://dailysynapse.com/news/google-pitches-gemini-enterprise-app-as-a-governed-agent-platform/",
+    "snippet": "# Google pitches Gemini Enterprise app as a governed agent platform\n\n14 August 2026, 16:30\u00b7 1 min read\n\nGoogle Cloud is presenting Gemini Enterprise app as an agentic platform that gives employees access to Gemini models, business-data search and workflow automation in a secure environment. The app connects to Google Drive, Microsoft OneDrive, SharePoint, HubSpot, Jira, Microsoft 365, Google Works"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-06",
+    "topic": "ai_labs",
+    "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography | OpenAI",
+    "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+    "snippet": "Joint statement from OpenAI and Anthropic on recent advances in cryptography | OpenAI\n\nDecember 5, 2026\n\n# Joint statement from OpenAI and Anthropic on recent advances in cryptography\n\nIn recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathema"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-06",
+    "topic": "ai_labs",
+    "title": "Google DeepMind uses AI to audit and correct mathematical\u2026 | TLDR",
+    "url": "https://tldr.tech/story/b5c0d07b-a66c-4f5f-8aa4-b83a8f54bc9f",
+    "snippet": "google-deepmind/formal-papers: Collection of AI-generated\u2026 | TLDR\n\n# google-deepmind/formal-papers: Collection of AI-generated Lean 4 formalizations\n\nGoogle DeepMind has released Formal Papers, an open collection of machine-checked mathematical and computer science formalizations written in Lean 4 and built on a shared library called PaperLib. The AI-generated formalizations aim to reduce the burd"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-06",
+    "topic": "ai_labs",
+    "title": "Gemini can now change system prompts without breaking the cache \u00b7 TLDR Community",
+    "url": "https://tldr.tech/community/t/gemini-can-now-change-system-prompts-without-breaking-the-cache",
+    "snippet": "Gemini can now change system prompts without breaking the cache \u00b7 TLDR Community\n\n# Gemini can now change system prompts without breaking the cache blog.google\n\nIntroducing mid-conversation instructions in the Gemini API\n\n- Google released mid-conversation instruction and tool updates in public preview for all Gemini 4 models through the Interactions API, preserving earlier turns\u2019 prompt cache.\n- "
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-06",
+    "topic": "ai_labs",
+    "title": "Mistral releases Mistral Multimodal Embed 1.2B | TLDR",
+    "url": "https://tldr.tech/story/b7c846fe-96b4-4ed6-be13-f2e75d316368",
+    "snippet": "Mistral releases Mistral Multimodal Embed 1.2B | TLDR\n\n# Mistral releases Mistral Multimodal Embed 1.2B\n\nThe author built a local image and video search API using Mistral's open-weight Clipstral multimodal embedder, FastAPI, and ChromaDB running entirely on an 8-core CPU. The system indexes images and short video clips into a 1,024-dimensional vector space, enabling sub-second text queries that su"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-06",
+    "topic": "ai_labs",
+    "title": "Getting started with Space in ChatGPT | OpenAI Help Center",
+    "url": "https://help.openai.com/en/articles/20001549-getting-started-with-space-in-chatgpt?silentLogin=done",
+    "snippet": "Getting started with Space in ChatGPT | OpenAI Help Center\n\n# Getting started with Space in ChatGPT\n\nCreate and organize pages, work with ChatGPT, and collaborate on documents.\n\nUpdated: 2 days ago\n\nSpace is rolling out to eligible ChatGPT Plus accounts. If you don\u2019t see Space in the ChatGPT desktop app, update to the latest version. If you still don\u2019t see Space, it may not be available for your a"
   }
 ]
