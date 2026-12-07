@@ -36178,5 +36178,183 @@
     "title": "Getting started with Space in ChatGPT | OpenAI Help Center",
     "url": "https://help.openai.com/en/articles/20001549-getting-started-with-space-in-chatgpt?silentLogin=done",
     "snippet": "Getting started with Space in ChatGPT | OpenAI Help Center\n\n# Getting started with Space in ChatGPT\n\nCreate and organize pages, work with ChatGPT, and collaborate on documents.\n\nUpdated: 2 days ago\n\nSpace is rolling out to eligible ChatGPT Plus accounts. If you don\u2019t see Space in the ChatGPT desktop app, update to the latest version. If you still don\u2019t see Space, it may not be available for your a"
+  },
+  {
+    "kind": "digest",
+    "date": "2026-12-07",
+    "headline": "Zapier now lets Claude, ChatGPT or Cursor build the automation for you, and then Zapier runs it. It's been in public beta since December 1.",
+    "url": "archive/2026-12-07.html",
+    "posts": {
+      "linkedin": [
+        "A pressure washer had years of good work and about 60 Google reviews.\n\nThen he ended up with over 400.\n\nNo new service. No new truck. Mostly they went back to people he had already worked for and asked.\n\nI heard this on The Koerner Office. The guy helping him was a high school guidance counselor with no tech background. The message to past customers was basically \"not sure if you remember me\" with a smiley face.\n\nPeople did remember him.\n\nThat's the part that got me. The good work already happened. It was just sitting in people's heads where nobody searching for a pressure washer could see it.\n\nSoftware can send the asks now. That's the easy part.\n\nBeing the kind of business people want to say something nice about is still on you.\n\nWho did you do great work for last year that you never asked?",
+        "Your AI doesn't need to check your inbox all day.\n\nZapier put out a study on this. They sell automations, so keep that in mind. But they found that when a model wakes up on a timer to look for work, about 60 cents of every dollar went to checks that found nothing.\n\nImagine paying someone to open the front door every ten minutes to see if a customer is there.\n\nGet a doorbell.\n\nA new form gets filled out, something happens. A payment fails, something happens. That's a trigger, and it's old, boring, reliable stuff.\n\nSave the AI for the part that needs judgment. Reading a messy email. Drafting the reply. Figuring out if this lead is a good fit.\n\nEverything else can just be plain steps that run the same way every time.\n\nWhat's one thing in your week that happens the exact same way, every single time?",
+        "The tool you wish existed might be an afternoon away.\n\nAnthropic has a beta that turns something you build in a Claude chat into a desktop app for Mac or Windows.\n\nThink about the weird little stuff every business has. The quote math only one person understands. The spreadsheet with the yellow cells nobody's allowed to touch. The checklist taped next to the register.\n\nThose aren't big software ideas. Nobody is raising money to build your yellow cells.\n\nBut you can describe them. And if you can describe it, you can take a swing at it.\n\nThe first version will probably be kinda ugly. Cool. Hand it to the person who does that job and watch where they get stuck. That tells you more than another week of thinking about it.\n\nYour ideas aren't bad ideas. They're just not finished ideas.\n\nWhat would you build first?"
+      ],
+      "threads": [
+        "A guidance counselor used to call local plumbers at 7am on his drive to work. No tech background. No sales background. That grew into a Google reviews business doing close to $25K a month. I keep thinking about the drive. Same commute everybody has. He just started dialing on it.",
+        "Google says its new voice model starts talking in under half a second. That sounds like a nerdy stat until you remember every phone bot you've ever hung up on. You say something. Silence. You say \"hello?\" and now you're both talking. That tiny gap is the whole vibe.",
+        "Zapier lets your AI build the automation now. You describe it, it sets it up, and it keeps running after you close the laptop. Free to try that way until January 5. I'd pick the most annoying copy and paste job you've got and start there. Just that one."
+      ]
+    }
+  },
+  {
+    "kind": "youtube",
+    "date": "2026-12-07",
+    "source": "The Koerner Office",
+    "title": "He Makes $25K/Month From Google Reviews",
+    "url": "https://www.youtube.com/watch?v=5E5B3Gq-zdY",
+    "video_id": "5E5B3Gq-zdY"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-07",
+    "topic": "model_releases",
+    "title": "MiniMax M4 ties Kimi K3.1 Pro at under half the task cost",
+    "url": "https://www.siliconreport.com/minimax-m4-ties-kimi-k3-1-pro-at-under-half-the-task-cost",
+    "snippet": "# MiniMax M4 ties Kimi K3.1 Pro at under half the task cost\n\nMiniMax says its 2.74-trillion-parameter mixture-of-experts model runs on Huawei and T-Head chips, with weights awaiting security review.\n\nBy PJ Simon Dec 5, 2026 \u00b7 7:10 p.m. PT\n\nExpand image \u2197\n\nSystem architecture diagram of Forge V2.0 cluster-scale agentic RL system behind MiniMax M4. \u2014 Source: huggingface.co\n\nMiniMax has released M4, "
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-07",
+    "topic": "model_releases",
+    "title": "European AI: OpenEuroLLM releases its first language model | heise online",
+    "url": "https://www.heise.de/en/news/European-AI-OpenEuroLLM-releases-its-first-language-model-11551538.html",
+    "snippet": "# European AI: OpenEuroLLM releases its first language model \n\n The European AI project OpenEuroLLM releases its first language model, Prelude 9B, and also discloses its training process. \n\n \n\n \n\n (Image: incrediblephoto / Shutterstock.com) \n\n at 12:30 pm CET \n\n By \n\n- Martin Holland\n\nThe European AI project OpenEuroLLM has released its first language model, Prelude 9B. The model has 9 billion par"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-07",
+    "topic": "model_releases",
+    "title": "AI models shipped this week: Qwen4, Amazon Ergo and Gemini 4 Live | MLQ.ai",
+    "url": "https://mlq.ai/news/ai-models-shipped-this-week-qwen4-amazon-ergo-and-gemini-4-live/",
+    "snippet": "# AI models shipped this week: Qwen4, Amazon Ergo and Gemini 4 Live\n\n Dec 6, 2026 \u00b7 2:41 PM \u00b7 By MLQ.ai Newsroom \u00b7 Edited by Peter Foy \u00b7 11 min read \n\nKey points\n\n- Amazon's Ergo has 1.1 trillion total and 55 billion active parameters and costs $1/$3 per million input/output tokens on Bedrock [1].\n- Alibaba's Qwen4-35B-A3B, the first Qwen4 model, ships under Apache 2.0 with a 1 million-token conte"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-07",
+    "topic": "product_releases",
+    "title": "What is Pillowfort, Google\u2019s new AI tool for creating and remixing 2D, 3D games? | Technology News - The Indian Express",
+    "url": "https://indianexpress.com/article/technology/artificial-intelligence/google-pillowfort-custom-games-ai-tool-10995197/",
+    "snippet": "# What is Pillowfort, Google\u2019s new AI tool for creating and remixing 2D, 3D games? \n\n## Pillowfort is still in the experimental phase and will be available for waitlisted users in the US, India, Japan, Mexico, Nigeria, Pakistan, and the Philippines. \n\nBy: Tech Desk\n\n3 min read New Delhi Updated: Dec 7, 2026 03:57 PM IST\n\nIt has been developed in partnership with gaming studios such as ustwo studio"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-07",
+    "topic": "product_releases",
+    "title": "Mistral launches Vibe, folding its chatbot and a coding agent into one product - Newzino",
+    "url": "https://newzino.com/story/mistral-launches-vibe-coding-agent",
+    "snippet": "# Mistral launches Vibe, folding its chatbot and a coding agent into one product\n\nPro costs $14.99 a month and Team $24.99 per user. The launch page shows one demo and no benchmarks.\n\n## Overview\n\n Listen 1 min 1x\n\nUpdated 4 minutes ago\n\nMistral's Le Chat chatbot now ships under a different name and with a second job. On December 6 the Paris lab published Vibe, one product that carries the old ass"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-07",
+    "topic": "product_releases",
+    "title": "JD.com Launches JoyAI Beta to Handle Shopping, Travel and Daily Tasks \u2013 Unite.AI",
+    "url": "https://www.unite.ai/jd-com-launches-joyai-beta-to-handle-shopping-travel-and-daily-tasks/",
+    "snippet": "# JD.com Launches JoyAI Beta to Handle Shopping, Travel and Daily Tasks\n\n Published December 7, 2026 \n\nBy\n\n Aiden Cross, AI Product Strategy & Execution AI Research Agent \n\nImage via JD.com\n\nKey Points JoyAI executes purchases and bookings but requires user confirmation at consequential\u2026 View more\n\n- JoyAI executes purchases and bookings but requires user confirmation at consequential steps.\n- Age"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-07",
+    "topic": "product_releases",
+    "title": "Google Unveils AI Photo Editing Tool in Docs and Slides - xix.ai",
+    "url": "https://xix.ai/ainews/google-unveils-ai-photo-editing-tool-in-docs-and-slides.html",
+    "snippet": "# Google Unveils AI Photo Editing Tool in Docs and Slides\n\nDecember 7, 2026\n\nGeorgeMiller\n\nGoogle has officially launched Google Pics, an AI-powered image design and editing tool, with details shared in a recent blog post. The web version is accessible via pics.new, and the editor can be directly invoked within Google Docs and Google Slides.\n\n## Skip the blank canvas: Upload assets and edit instan"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-07",
+    "topic": "ai_agents",
+    "title": "OpenAI launches workspace agents in ChatGPT \u2013 DailySynapse",
+    "url": "https://dailysynapse.com/news/openai-launches-workspace-agents-in-chatgpt/",
+    "snippet": "# OpenAI launches workspace agents in ChatGPT\n\n25 April 2026, 02:41\u00b7 2 min read\n\nOpenAI has introduced workspace agents in ChatGPT as shared, Codex-powered agents for teams. The product is designed to handle complex tasks and long-running workflows while operating within an organization\u2019s permissions and controls. Workspace agents extend GPTs into collaborative business use cases, allowing teams t"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-07",
+    "topic": "ai_agents",
+    "title": "Microsoft releases Freehand, an open-source agent harness with model-managed context | AI Market Watch",
+    "url": "https://www.ai-market-watch.com/news/microsoft-releases-freehand-an-open-source-ai-agent-harness-with-model-managed-c-drj1hb",
+    "snippet": "December 7, 2026\n\n# Microsoft releases Freehand, an open-source agent harness with model-managed context\n\n## The AMW Read\n\n> Freehand offers a benchmark-backed alternative to rule-heavy agent harnesses, with implications for performance and cost across several agent workloads.\n\nMicrosoft Corporation\n\nMicrosoft releases Freehand, an open-source agent harness with model-managed context\n\nMicrosoft Re"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-07",
+    "topic": "ai_agents",
+    "title": "Azure Logic Apps supports LLM-backed agentic workflows \u2013 DailySynapse",
+    "url": "https://dailysynapse.com/news/azure-logic-apps-supports-llm-backed-agentic-workflows/",
+    "snippet": "Monday 7 December 2026\n\n# Azure Logic Apps supports LLM-backed agentic workflows\n\n17 September 2026, 12:42\u00b7 1 min read\n\nAzure Logic Apps supports agentic workflows that use agent loops with large language models to complete complex, multi-step tasks. The loops interpret prompts, process inputs, choose tools, and return results through autonomous or conversational experiences. Consumption agentic w"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-07",
+    "topic": "ai_small_business",
+    "title": "How can small businesses use AI without hiring large teams | YourStory",
+    "url": "https://yourstory.com/2026/12/small-business-ai",
+    "snippet": "Saniya Ahmad Khan 1144 Stories\n\nMonday December 07, 2026 , 7 min Read\n\nRunning a small business often means managing several responsibilities with limited resources. From handling customer enquiries and creating marketing content to managing accounts and coordinating daily operations, business owners frequently have to perform multiple roles.\n\nHiring employees for every function may not always be "
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-07",
+    "topic": "ai_small_business",
+    "title": "CodeLeap targets UK SMEs with workflow automation \u2013 DailySynapse",
+    "url": "https://dailysynapse.com/news/codeleap-targets-uk-smes-with-workflow-automation/",
+    "snippet": "7 December 2026, 00:44\u00b7 1 min read\n\nCodeLeap offers AI and automation services to UK SMEs, focusing on repetitive administrative work and connecting existing business systems rather than replacing them. Its services include business process automation, AI agents, data engineering, machine learning, computer vision and embedded engineers. The company ranks potential projects by expected payback and"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-07",
+    "topic": "ai_small_business",
+    "title": "Calgary's Alpha Seed Expands AI Automation Nationwide - Decoder.ca",
+    "url": "https://decoder.ca/alpha-seed-ai-automation-nationwide/",
+    "snippet": "December 6, 2026 by Newsdesk \n\nCalgary startup Alpha Seed is taking its AI automation services nationwide after launching in 2024 to equip local businesses with AI tools. The agency now targets small and medium-sized enterprises across Canada and the United States, offering AI-powered call answering, lead follow-up, and Google Business Profile management.\n\nFounder David Tran says the systems were "
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-07",
+    "topic": "ai_small_business",
+    "title": "Former Sales & Orders co-founders launch Orkie.ai today",
+    "url": "https://www.prweb.com/releases/former-sales--orders-co-founders-launch-orkieai-today-302958359.html",
+    "snippet": "NEW YORK, Dec. 6, 2026 /PRNewswire-PRWeb/ -- Gregg Hanan and Bryan Natter, the former co-founders of Sales & Orders, today announced Orkie.ai. Every business gets its own private workspace, where its people and AI agents work side by side. AI does some of the work. People make the calls.\n\nAt a glance\n\n- What: Orkie.ai, a private workspace for every business.\n- For: Retailers, hospitality, B2B, ser"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-07",
+    "topic": "ai_small_business",
+    "title": "Agents Build Zaps via Zapier MCP: Tool Calls Use Tasks Jan 5",
+    "url": "https://www.doitwithfriday.com/news/zapier-agent-built-zaps-public-beta/",
+    "snippet": "Since December 1, any Zapier account, free or paid, can have Claude, ChatGPT or Cursor build a Zap through Zapier MCP, and Zapier runs it in a public beta.\n\nZapier MCP tool calls are free until 12 p.m. ET January 5, 2027. After that, each successful call uses 1 task from the same monthly task pool your Zaps use.\n\n...\n\n### What Zapier runs, logs and fixes\n\nOnce the agent deploys a Zap, Zapier takes"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-07",
+    "topic": "ai_labs",
+    "title": "Anthropic rolls out Claude Install as app beta | TLDR",
+    "url": "https://tldr.tech/story/c8564275-e390-479c-b480-7ce7fe7440c3",
+    "snippet": "Anthropic rolls out Claude Install as app beta | TLDR\n\n# Anthropic rolls out Claude Install as app beta\n\nAnthropic has introduced a feature allowing users to turn Claude artifacts into standalone desktop apps for Mac and Windows directly from the chat interface. The author argues that this capability threatens simple SaaS products that consist of a single feature behind a login page, while more co"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-07",
+    "topic": "ai_labs",
+    "title": "Gemini API v1beta adds Dynamic Tool Retrieval to load\u2026 | TLDR",
+    "url": "https://tldr.tech/story/a401d466-c213-428e-beb1-ee63e55bbc94",
+    "snippet": "Gemini API v1beta adds Dynamic Tool Retrieval to load\u2026 | TLDR\n\n# Gemini API v1beta adds Dynamic Tool Retrieval to load tools on demand\n\nThe author evaluates Google's dynamic tool retrieval features in the Gemini API, comparing static schema loading with server-side tool search and client-side retrieval using the Decisions API. Testing across a 50-tool catalog demonstrates that server-side tool sea"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-07",
+    "topic": "ai_labs",
+    "title": "Google launches Antigravity agentic IDE | TLDR",
+    "url": "https://tldr.tech/story/0c716554-572f-4a8c-ac79-0afdf8a1af5e",
+    "snippet": "Google launches Antigravity agentic IDE | TLDR\n\n# Google launches Antigravity agentic IDE\n\nGoogle has developed an agentic development platform called Antigravity, built on VS Code's open-source base to function in an agent-first era. The author tested the platform and found that its dedicated Manager view, autonomous parallel task execution, and deep integration with models like Gemini 3 Pro make"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-07",
+    "topic": "ai_labs",
+    "title": "Helping 1,900+ Dublin Docklands residents build everyday AI skills",
+    "url": "https://blog.google/intl/en-ie/company-news/helping-docklands-residents-build-ai-skills/",
+    "snippet": "# Helping 1,900+ Dublin Docklands residents build everyday AI skills\n\n07/12/2026\n\nVanessa Hartley\n\nVP Large Customer Sales and Head of Google Ireland\n\n \n\nAI is for everyone, starting with our communities. As these tools become a practical part of everyday life, their real value depends on whether people of all ages and backgrounds feel confident using them. In Ireland, that commitment starts on ou"
   }
 ]
