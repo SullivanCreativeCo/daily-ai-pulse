@@ -36356,5 +36356,191 @@
     "title": "Helping 1,900+ Dublin Docklands residents build everyday AI skills",
     "url": "https://blog.google/intl/en-ie/company-news/helping-docklands-residents-build-ai-skills/",
     "snippet": "# Helping 1,900+ Dublin Docklands residents build everyday AI skills\n\n07/12/2026\n\nVanessa Hartley\n\nVP Large Customer Sales and Head of Google Ireland\n\n \n\nAI is for everyone, starting with our communities. As these tools become a practical part of everyday life, their real value depends on whether people of all ages and backgrounds feel confident using them. In Ireland, that commitment starts on ou"
+  },
+  {
+    "kind": "digest",
+    "date": "2026-12-08",
+    "headline": "Anthropic gave 400 researchers Claude Code, and they started 14% more projects than the control group.",
+    "url": "archive/2026-12-08.html",
+    "posts": {
+      "linkedin": [
+        "AI is really good at helping you start things.\n\nFinishing is a different animal.\n\nAnthropic just shared a study. They gave 400 researchers Claude Code, then compared them to a group that didn't get it. The ones with access started 14% more projects.\n\nAfter six months, they hadn't put out meaningfully more papers.\n\nWhy? Part of it might just be time. But a lot of them pointed the tool at code and data, while some of their biggest roadblocks were finding the data and actually writing the thing.\n\nI think business owners do this too. You use AI on the part that's fun or obvious. Another logo idea. Another outline. Another plan.\n\nMeanwhile the quote that needs to go out is still sitting there.\n\nYour ideas aren't bad ideas. They're just not finished ideas.\n\nSo before you open a new chat to start something, look at what's already half done. What's the actual thing stopping it from getting out the door?",
+        "Do a context audit before you buy another AI tool.\n\nI heard this on the AI Daily Brief and it's so simple.\n\nOpen whatever you use. Claude, ChatGPT, Gemini. Ask it to tell you everything it knows about you, your business, your customers and your projects.\n\nThen read it like a new hire wrote it.\n\nOld pricing? A service you quit offering? No clue who your best customer is?\n\nThat's why the answers feel generic. You've been asking somebody to write your emails when they barely know what you sell.\n\nFix the wrong stuff. Add the stuff you keep re-explaining. How you talk. What you won't do. The question every customer asks right before they buy.\n\nIt isn't glamorous. It's kinda like cleaning out the garage.\n\nBut every ask after that starts from a better place.\n\nWhat would your AI get wrong about your business right now?",
+        "Making the video is getting easy. Knowing what to say is still your job.\n\nThis week Google added promo videos to Pomelli. Drop in shop photos, get a vertical video in your brand colors. Emergent launched a video agent too, where you go from a prompt to a finished ad.\n\nThat's a big deal if you're a cafe owner with a camera roll full of good stuff and zero time to edit.\n\nBut everybody else gets the same button.\n\nSo the edge is the stuff only you know. The thing customers say at the counter. The mistake people make before they call you. The reason you started doing it your way.\n\nA slick video about nothing is still about nothing.\n\nWrite down three things customers asked you this week. Hand the tool one of those. Use your own photos, even the slightly crooked ones.\n\nWhat's a question you've answered so many times you could do it half asleep?"
+      ],
+      "threads": [
+        "AI made starting stuff way too easy. New idea at 9, outline by 9:05, name for it by 9:10. Feels amazing. Then it sits there with the other six. I don't think most of us need help starting. We need help with the boring last part where a real person can see it and maybe say no. Go finish one of the old ones. It's been waiting patiently.",
+        "Go try the thing AI was bad at a few months ago. Seriously. A lot of us tested something once, got a weird answer, and decided \"yeah, it can't do that.\" Then the models changed a few times and we never went back to check. Got that idea from the AI Daily Brief and it's a good one. Make a little list of your old no's. Run one today.",
+        "Found a good content trick. Look for videos with big views from tiny accounts. If somebody with a thousand followers pulls a million views, the video did the heavy lifting, not the audience. Victor Gao broke that down on the Startup Ideas Podcast. So quit studying the huge creators for a sec. The small account that popped off is showing you something you can actually try."
+      ]
+    }
+  },
+  {
+    "kind": "youtube",
+    "date": "2026-12-08",
+    "source": "The Koerner Office",
+    "title": "The $1,500/Month Service Almost Nobody Offers Yet [NO ADS + EARLY ACCESS]",
+    "url": "https://www.youtube.com/watch?v=tE_1HBJJN84",
+    "video_id": "tE_1HBJJN84"
+  },
+  {
+    "kind": "youtube",
+    "date": "2026-12-08",
+    "source": "Startup Ideas Podcast",
+    "title": "How to go viral (without getting lucky)",
+    "url": "https://www.youtube.com/watch?v=_EoL9DN3Bx8",
+    "video_id": "_EoL9DN3Bx8"
+  },
+  {
+    "kind": "youtube",
+    "date": "2026-12-08",
+    "source": "AI Daily Brief",
+    "title": "15 Ideas for Doing More With AI Right Now",
+    "url": "https://www.youtube.com/watch?v=-BjpbKmqaNE",
+    "video_id": "-BjpbKmqaNE"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-08",
+    "topic": "model_releases",
+    "title": "Pretraining Beam 2 \u2014 Reflection",
+    "url": "https://reflection.ai/blog/pretraining-beam2",
+    "snippet": "Pretraining Beam 2 \u2014 Reflection\n\n# Pretraining Beam 2\n\nReflection team\n\nDecember 8, 2026| 16 min read\n\n## Key takeaways\n\n- Beam 2 is an 839B-parameter (39B active) MoE model pretrained on 30.7T tokens. Averaged across our three held-out validation sets (private code, recent papers, and recent web data), it outperforms every other open-weight base model we evaluated.\n- Pretraining recipe advancemen"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-08",
+    "topic": "model_releases",
+    "title": "EmperoAI puts a million-token context into a 165M-parameter open model",
+    "url": "https://runtimewire.com/article/emperoai-quark-1m-165m-million-token-context",
+    "snippet": "EmperoAI puts a million-token context into a 165M-parameter open model\n\n# EmperoAI puts a million-token context into a 165M-parameter open model\n\nQuark 1M ships Base, SFT and RL checkpoints under Apache-2.0, with EmperoAI warning that context past 128K tokens is only lightly validated.\n\n By RuntimeWire Staff \u00b7 Published Dec 7th, 2026, 8:50pm CT \u00b7 Updated Dec 7th, 2026, 8:52pm CT \n\nQuark 1M ships B"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-08",
+    "topic": "model_releases",
+    "title": "MiniMax launches M4, a 2.74 trillion parameter model that offloads memory to SSDs",
+    "url": "https://cryptobriefing.com/minimax-m4-model-ssd-memory-launch/",
+    "snippet": "# MiniMax launches M4, a 2.74 trillion parameter model that offloads memory to SSDs\n\nThe Shanghai AI firm's new flagship moves conversation memory to SSDs, a design aimed at chips with tighter memory limits\n\n by Diego Almada Lopez \n\n Mon 7 Dec 2026 \u00b7 12:34 EST \u00b7 2 min read \n\nMiniMax has launched M4, a 2.74-trillion-parameter AI model that stores conversation memory on solid-state drives rather tha"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-08",
+    "topic": "product_releases",
+    "title": "Emergent Launches AI Video Agent and Social Media Manager, Giving SMBs an AI Marketing Team to Build and Grow Autonomous Businesses",
+    "url": "https://www.businesswire.com/news/home/20261207768035/en/Emergent-Launches-AI-Video-Agent-and-Social-Media-Manager-Giving-SMBs-an-AI-Marketing-Team-to-Build-and-Grow-Autonomous-Businesses",
+    "snippet": "Emergent Launches AI Video Agent and Social Media Manager, Giving SMBs an AI Marketing Team to Build and Grow Autonomous Businesses\n\n- Video Agent takes businesses from a text prompt to a finished video ad, combining scripting, visual development and production in one guided workflow, with over 300 ready-to-use templates.\n- Social Media Manager, available from December the 8th, turns a finished Em"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-08",
+    "topic": "product_releases",
+    "title": "Meta's AI agent is now live in the EU to handle emails, plan trips and build custom tools \u2014 TFN",
+    "url": "https://techfundingnews.com/metas-ai-agent-is-now-live-in-the-eu-to-handle-emails-plan-trips-and-build-custom-tools/",
+    "snippet": "# Meta\u2019s AI agent is now live in the EU to handle emails, plan trips and build custom tools\n\nby Abhinaya Prabhu\n\nDecember 8, 2026\n\n Image credits: Meta \n\n- Meta has launched its personal AI agent, Muse, across the EU. It is now available to adults aged 18 and over on iOS, Android, and the web.\n\n- Powered by Muse Spark, the agent can plan trips, manage emails, book services, build personalised tool"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-08",
+    "topic": "product_releases",
+    "title": "Appy Pie Launches ChatGPT and Claude Plugins to Build Native Mobile Apps Through Conversation",
+    "url": "https://www.prnewswire.com/news-releases/appy-pie-launches-chatgpt-and-claude-plugins-to-build-native-mobile-apps-through-conversation-302959206.html",
+    "snippet": "# Appy Pie Launches ChatGPT and Claude Plugins to Build Native Mobile Apps Through Conversation\n\n Snappy LLC \n\nDec 07, 2026, 11:40 ET\n\nUsers can now create, change and manage iOS and Android apps directly from two of the world's most widely used AI assistants - ChatGPT and Claude.\n\nNOIDA, India, Dec. 7, 2026 /PRNewswire/ -- Appy Pie, the no-code AI platform behind more than 10 million apps since 2"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-08",
+    "topic": "ai_agents",
+    "title": "FLock.io launches FLock Cortex: a local-first, model-agnostic agentic AI workspace for enterprises and individuals",
+    "url": "https://www.flock.io/blog/flockio-launches-flock-cortex-a-local-first-model-agnostic-agentic-ai-workspace-for-enterprises-and-individuals",
+    "snippet": "# FLock.io launches FLock Cortex: a local-first, model-agnostic agentic AI workspace for enterprises and individuals\n\nDec 07, 2026\n\nNew local-first workspace enables users to execute multi-step workflows using AI agents customised on company data, flexibly switching between various models while ensuring data sovereignty.\n\nFLock.io, a leading provider of private and sovereign AI solutions, has laun"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-08",
+    "topic": "ai_agents",
+    "title": "Apple subsidiary Claris integrates autonomous AI agents into FileMaker to automate enterprise workflows",
+    "url": "https://macdailynews.com/2026/12/07/apple-subsidiary-claris-integrates-autonomous-ai-agents-into-filemaker-to-automate-enterprise-workflows/",
+    "snippet": "Monday, December 7, 2026 12:30 pm Monday, December 7, 2026 No Comments\n\nClaris FileMaker\n\nApple subsidiary Claris has rolled out a major update to its flagship workplace innovation platform, FileMaker, introducing native AI agent capabilities designed to automate multi-step business operations without requiring complex custom code. While consumer-facing debates continue in Cupertino over how deepl"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-08",
+    "topic": "ai_agents",
+    "title": "Introducing Druid WorkOne: where people and agents work as one",
+    "url": "https://www.druidai.com/news/introducing-druid-workone-where-people-and-agents-work-as-one",
+    "snippet": "December 07, 2026\n\n# Introducing Druid WorkOne: where people and agents work as one\n\n Druid AI \n\n \n\nDruid WorkOne is now in beta. WorkOne gives your people more freedom to do their best work by bringing humans and AI agents into one visual workspace. Work Agents handle routine tasks and escalate when needed, while a Knowledge Agent sits alongside your people to help them work through more complex "
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-08",
+    "topic": "ai_agents",
+    "title": "UiPath Brings Enterprise Agentic AI Across All Self-Hosted Deployment Options with Automation Suite 2.2610",
+    "url": "https://www.businesswire.com/news/home/20261207768617/en/UiPath-Brings-Enterprise-Agentic-AI-Across-All-Self-Hosted-Deployment-Options-with-Automation-Suite-2.2610",
+    "snippet": "The 2026 LTS release delivers agentic orchestration, desktop and conversational agents, and unstructured document processing to customer-managed infrastructure\n\nNEW YORK--(BUSINESS WIRE)-- UiPath, Inc. (NYSE: PATH), a leader in business orchestration and automation, today announced the availability of Automation Suite 2.2610, bringing agentic capabilities to every Automation Suite deployment optio"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-08",
+    "topic": "ai_agents",
+    "title": "Work that took 30 days now done in one hour\u2026 Hancom launches 'Agentic OS' beta - MoneyToday",
+    "url": "https://www.mt.co.kr/en/tech/2026/12/08/2026120809043790885",
+    "snippet": "# Hancom launches beta version of agentic OS, cutting 30-day tasks to just one hour\n\nBy KIM PYOUNG HWA\n\n Updated Dec 8, 2026, 9:20 a.m. KST Published Dec 8, 2026, 9:06 a.m. KST \n\nHancom unveiled a platform that connects AI agents to companies' existing business systems to automate workflows. The company is expanding its business scope from document-centric AI solutions to an AI platform that suppo"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-08",
+    "topic": "ai_small_business",
+    "title": "Fir Cove Group Introduces Three-Week AI Workflow Audit for Oregon Small Businesses | The Oregon Times",
+    "url": "https://www.theoregontimes.com/article/960776105-fir-cove-group-introduces-three-week-ai-workflow-audit-for-oregon-small-businesses",
+    "snippet": "News originally published by\n\nEIN Presswire\n\nDecember 7, 2026, 18:35 GMT\n\nA three-week audit shows teams of 5 to 50 which repetitive work is worth automating, what it costs today and what to do first, before buying AI tools.\n\n TIGARD, OR, UNITED STATES, December 7, 2026 / EINPresswire.com/ -- Fir Cove Group, a Tigard, Oregon consulting firm, has introduced an AI Workflow Audit for owner-led compan"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-08",
+    "topic": "ai_small_business",
+    "title": "Founders, Meet Your First Hires: Nomadian Unveils Five AI Employees Built on AWS",
+    "url": "https://www.prnewswire.com/news-releases/founders-meet-your-first-hires-nomadian-unveils-five-ai-employees-built-on-aws-302958979.html",
+    "snippet": "Nomadian \n\nDec 07, 2026, 08:00 ET\n\n- Beta opens Dec. 15: Sign up, hire AI employees and run your company \u2014 founders and small businesses alike\n\n- Beyond the AI assistant to the AI team: Built on Amazon Bedrock, debuting first in the U.S.\n\nYour first hires are almost ready to start work\n\nSEOUL, South Korea, Dec. 7, 2026 /PRNewswire/ -- Nomadian, an AI workforce platform built on Amazon Web Services"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-08",
+    "topic": "ai_labs",
+    "title": "Turn photos into promo videos with Pomelli",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/pomelli-features-update/",
+    "snippet": "Turn photos into promo videos with Pomelli\n\n# Pomelli can now turn your photos and video clips into short promo videos.\n\nDec 07, 2026\n\nFor your business, whether it\u2019s a local cafe, boutique skincare line, or the next disruptor in a category all its own, your photos and video clips are all you need to create a high-quality promotional video. Today, we\u2019re introducing three new kinds of video formats"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-08",
+    "topic": "ai_labs",
+    "title": "Google and Kaggle launch AI Evaluation Intensive course",
+    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+    "snippet": "# Join Google and Kaggle\u2019s new AI Evaluation Intensive\n\nDec 07, 2026\n\n Google\u2019s new 5-Day AI Evaluation Intensive with Kaggle runs January 25 to 29, 2027, and registration is now open. \n\nAnant Nawalgaria\n\nGroup Product Manager, Founder of GenAI Intensive\n\nFrank Guan\n\nProduct Marketing Lead, AI Agents\n\n \n\nMore than 2 million learners have joined our 5-Day AI Intensive courses with Kaggle. Now we\u2019re"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-08",
+    "topic": "ai_labs",
+    "title": "Can coding agents accelerate social science? \\ Anthropic",
+    "url": "https://www.anthropic.com/research/social-science-rct",
+    "snippet": "\\ Anthropic\n\n# Can coding agents accelerate social science?\n\nDec 7, 2026\n\n- Thomas Lyttelton\n- Maxim Massenkoff\n- Nathan Wilmers\n\nOver the last year, researchers have rapidly adopted coding agents. In March 2026, we launched a randomized controlled trial to study how these coding agents affect social science researchers\u2019 productivity. We recruited researchers who hadn\u2019t yet adopted coding agents a"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-08",
+    "topic": "ai_labs",
+    "title": "Anthropic testing Auto model router for Claude Enterprise | TLDR",
+    "url": "https://tldr.tech/story/b77718be-7ec8-4bfe-ad59-688dfb4e9453",
+    "snippet": "Anthropic testing Auto model router for Claude Enterprise | TLDR\n\n# Anthropic testing Auto model router for Claude Enterprise\n\nAnthropic is testing a new Auto model router in private beta for select Claude Enterprise accounts. The feature automatically routes each new chat to Opus, Sonnet, or Haiku so users do not have to choose manually. According to the company, the routing is roughly cost neutr"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-08",
+    "topic": "ai_labs",
+    "title": "Relive your favorite 2026 moments with Google Photos Recap",
+    "url": "https://blog.google/products-and-platforms/products/photos/google-photos-recap-2026/",
+    "snippet": "# Relive your favorite 2026 moments with Google Photos Recap\n\nDec 07, 2026\n\n Our third annual Google Photos Recap is rolling out globally. Here\u2019s what\u2019s inside and how to find yours. \n\nKwabena Boateng\n\nSenior Product Manager, Google Photos\n\n- We're rolling out Google Photos Recap globally to help you look back on your favorite 2026 memories.\n- Your Recap automatically organizes personalized stats,"
   }
 ]
