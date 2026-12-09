@@ -36542,5 +36542,207 @@
     "title": "Relive your favorite 2026 moments with Google Photos Recap",
     "url": "https://blog.google/products-and-platforms/products/photos/google-photos-recap-2026/",
     "snippet": "# Relive your favorite 2026 moments with Google Photos Recap\n\nDec 07, 2026\n\n Our third annual Google Photos Recap is rolling out globally. Here\u2019s what\u2019s inside and how to find yours. \n\nKwabena Boateng\n\nSenior Product Manager, Google Photos\n\n- We're rolling out Google Photos Recap globally to help you look back on your favorite 2026 memories.\n- Your Recap automatically organizes personalized stats,"
+  },
+  {
+    "kind": "digest",
+    "date": "2026-12-09",
+    "headline": "The NSA reportedly asked frontier labs to pause AI work on breaking encryption.",
+    "url": "archive/2026-12-09.html",
+    "posts": {
+      "linkedin": [
+        "ChatGPT agents now have their own email addresses.\n\nForward one a contractor invoice. Cc it on a thread. It does the work and replies from its own inbox.\n\nOpenAI's demo has one catching an $850 duplicate charge on a remodel bill. That's a real catch. That's the kind of thing a busy owner misses at 10pm.\n\nHere's the part I keep chewing on. It can reply without you approving it first if its own checks pass.\n\nSo the question isn't whether it can do the task. It can.\n\nThe question is which tasks you'd let go out with your name on them, unseen.\n\nComparing an invoice to an estimate? Sure. Finding a meeting time? Probably. A note to a client who's having a rough week? No way.\n\nDraft automatic. Send personal. That's my line for now.\n\nWhere's yours?",
+        "A video format with almost 200 million views just worked again in a totally different niche.\n\nThe format is $1 versus a big-money version of the same thing. Mr. Beast did a $1 cake versus a $10,000 cake.\n\nComposio did $1 versus a million dollar engineer, where the cheap one gets to use AI.\n\nFirst video got 2.6 million views on Instagram. Over a million on TikTok. Brand new accounts. No audience.\n\nHere's why it worked. The format was already proven. They didn't invent anything. They just ran it where nobody had done it well.\n\nAlso, Mr. Beast mostly sells chocolate bars to kids. Composio sells to companies. Same skeleton, way more valuable customer.\n\nYour ideas aren't bad ideas. They're just not finished ideas.\n\nSometimes finishing one means borrowing the skeleton and putting your own world on it.\n\nWhat's a format in your industry that nobody's done well yet?",
+        "A PhD student who studies galaxies just helped find a dwarf planet candidate.\n\nHe'd never searched for one before.\n\nNolan Koblischke gave Claude a simple prompt. In under five hours it found something around 700 to 900 kilometers across, hiding in public telescope data.\n\nA team at MIT found the same object at the same time. Neither knew about the other.\n\nWhat gets me is the data was just sitting there. Free. Open. Petabytes of it.\n\nThe missing piece was somebody asking the question, then checking the answer against other telescopes until it held up.\n\nClaude wrote the software. He still had to call the specialists and verify the thing.\n\nThat's the split I keep seeing. The model does the grinding. The human decides if it's real.\n\nHow many problems in your world are really just public data nobody pointed a tool at?"
+      ],
+      "threads": [
+        "Canva's new assistant keeps working after you close your laptop.\n\nThat's the whole feature honestly. Ask for a flyer, then Instagram posts, a landing page and an email campaign off it. It runs in the background while you go live your life.\n\nDesign used to be sit down and push pixels. Now it's describe the thing and check it later.\n\nFeels like the checking is the real job now.",
+        "94% of small business leaders using AI say it lets their team take on work that used to need more staff.\n\n68% also say the output usually needs editing.\n\nBoth are true. That's the honest picture.\n\nIt's not replacing the person. It's handing them a rough draft at 8am instead of a blank page.\n\nDo more with the same, not the same with less.",
+        "Google says Gemini 4 Neon crossed 100 trillion tokens in two weeks.\n\nSame week, OpenAI told staff to stop caring about user counts and chase revenue.\n\nOne team is watching what people actually use. The other is rewriting the scoreboard.\n\nI'm just curious which one builders end up picking."
+      ]
+    }
+  },
+  {
+    "kind": "youtube",
+    "date": "2026-12-09",
+    "source": "The Koerner Office",
+    "title": "The Online Business He Runs With a Team of Grokbots",
+    "url": "https://www.youtube.com/watch?v=9gaKgG0cwQk",
+    "video_id": "9gaKgG0cwQk"
+  },
+  {
+    "kind": "youtube",
+    "date": "2026-12-09",
+    "source": "Startup Ideas Podcast",
+    "title": "Take a proven format to a new niche",
+    "url": "https://www.youtube.com/watch?v=VdBshOWDRFc",
+    "video_id": "VdBshOWDRFc"
+  },
+  {
+    "kind": "youtube",
+    "date": "2026-12-09",
+    "source": "AI Daily Brief",
+    "title": "AI Is Reviving the Crypto Wars",
+    "url": "https://www.youtube.com/watch?v=awlQKLd4s80",
+    "video_id": "awlQKLd4s80"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-09",
+    "topic": "model_releases",
+    "title": "Amazon Releases Ergo, a 1.1T-Parameter Open-Weight Agentic Model - InfoQ",
+    "url": "https://www.infoq.com/news/2026/12/amazon-ergo/",
+    "snippet": "# Amazon Releases Ergo, a 1.1T-Parameter Open-Weight Agentic Model \n\nDec 08, 2026 2 min read \n\nby\n\n- Anthony Alford \n\nAmazon recently unveiled their open-weight agentic reasoning model Ergo. Ergo is a 1.1T parameter mixture-of-experts (MoE) model that outperforms other U.S. open-weight models on seven coding benchmarks and beats all open-weight models on four.\n\nAmazon announced the model at their "
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-09",
+    "topic": "model_releases",
+    "title": "Microsoft AI launches seven new MAI models \u2013 DailySynapse",
+    "url": "https://dailysynapse.com/news/microsoft-artificial-intelligence-launches-seven-new-mai-models/",
+    "snippet": "# Microsoft AI launches seven new MAI models\n\n6 June 2026, 18:18\u00b7 2 min read\n\nMicrosoft Artificial Intelligence announced a family of seven new models developed in-house and framed the launch as part of a broader effort to build a superintelligence lab. The compute used to train frontier models has increased by a factor of one trillion. Microsoft now expects another thousand-fold increase over the"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-09",
+    "topic": "product_releases",
+    "title": "Canva launches Cora, its new AI assistant that can think, create and work on its own - India Today",
+    "url": "https://www.indiatoday.in/technology/news/story/canva-launches-cora-its-new-ai-assistant-that-can-think-create-and-work-on-its-own-3057484-2026-12-09",
+    "snippet": "# Canva launches Cora, its new AI assistant that can think, create and work on its own\n\n## Canva has launched Cora, a new AI assistant that can create editable designs and handle entire creative projects across its platform. According to the company, it can create everything from presentations and websites to social media posts and spreadsheets.\n\nNew Delhi, Dec 9, 2026 13:21 IST\n\nCanva has launche"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-09",
+    "topic": "product_releases",
+    "title": "Appy Pie Launches ChatGPT and Claude Plugins to Build Mobile Apps",
+    "url": "https://techintelpro.com/news/cloud/cloud-ai/appy-pie-launches-chatgpt-and-claude-plugins-to-build-mobile-apps",
+    "snippet": "# Appy Pie Launches ChatGPT and Claude Plugins to Build Mobile Apps\n\n \n\n- by:\n- |\n- December 9, 2026 \n\nAppy Pie, the no-code AI platform behind more than 10 million apps since 2016, today launched its Appy Pie plugin for ChatGPT and Appy Pie plugin for Claude, bringing native mobile app creation directly into AI conversations. Users can describe the app they want in plain language and have Appy Pi"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-09",
+    "topic": "product_releases",
+    "title": "Dotmail: ChatGPT Dots now have their own email addresses, letting users assign tasks to AI agents by email - Tech Startups",
+    "url": "https://techstartups.com/2026/12/08/dotmail-chatgpt-dots-now-have-their-own-email-addresses-letting-users-assign-tasks-to-ai-agents-by-email/",
+    "snippet": "# Dotmail: ChatGPT Dots now have their own email addresses, letting users assign tasks to AI agents by email\n\n Daniel Levi Posted On December 8, 2026 \n\nOpenAI is giving its AI agents something humans have relied on for decades: their own email addresses. On Tuesday, the ChatGPT maker introduced Dotmail, a new feature that lets users assign tasks to their Dots by sending emails, forwarding messages"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-09",
+    "topic": "product_releases",
+    "title": "OpenAI launches Codex official plugin Capture, automatically records, edits, and posts screen recordings to PRs after code is written. - BlockBeats",
+    "url": "https://en.theblockbeats.news/flash/381861",
+    "snippet": "# OpenAI launches Codex official plugin Capture, automatically records, edits, and posts screen recordings to PRs after code is written. \n\nBeating AI News Flash: OpenAI has launched an official plugin called Capture for Codex. By typing @Capture in the conversation and specifying what you want to showcase, Codex will automatically open the running application, operate the interface on its own, and"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-09",
+    "topic": "ai_agents",
+    "title": "Flozic Brings Its AI Agent Builder to ChatGPT and Claude, Letting Anyone Build AI Agents and App Automations Just by Describing Them",
+    "url": "https://www.prnewswire.com/news-releases/flozic-brings-its-ai-agent-builder-to-chatgpt-and-claude-letting-anyone-build-ai-agents-and-app-automations-just-by-describing-them-302960860.html",
+    "snippet": "Dec 08, 2026, 12:09 ET\n\nThe new ChatGPT app and Claude connector design, connect, test and deploy chatbots, voice agents and multi-step workflows across Gmail, Google Sheets, Slack, WhatsApp and hundreds of other apps, without leaving the conversation.\n\nNOIDA, India, Dec. 8, 2026 /PRNewswire/ -- Flozic, the AI agent and workflow automation platform from Snappy LLC, today announced the launch of Fl"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-09",
+    "topic": "ai_agents",
+    "title": "Introducing Kite: An AI Agent in Slack for Software Teams",
+    "url": "https://blog.jetbrains.com/air/2026/12/air-kite-agent/",
+    "snippet": "Today we\u2019re opening the Early Access Program for Kite, an AI agent in Slack for software teams. Kite learns how your team builds software from your code, channels, and tickets, and applies that context to every task. As part of Air, Kite lets you set up custom environments and connectors, and choose the repositories you want it to work with.\n\n## We build Kite with Kite\n\n 1 in 5 merged PRs in its r"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-09",
+    "topic": "ai_agents",
+    "title": "AgentTeams v1.2.9 Is Here: Deploy an AI Engineering Team in One Click - Alibaba Cloud Community",
+    "url": "https://www.alibabacloud.com/blog/agentteams-v1-2-9-is-here-deploy-an-ai-engineering-team-in-one-click_603857",
+    "snippet": "Alibaba Cloud Native Community December 9, 2026 280 0 \n\nThis article introduces AgentTeams v1.2.9, enabling one-click deployment of multi-agent AI teams to automate software development workflows.\n\nBy Liu Zunfei and Jiang Zhanpeng\n\nVibe Coding shortens the path from idea to code. To carry those gains through the entire development cycle, teams also need to confirm requirements, hand off work from "
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-09",
+    "topic": "ai_agents",
+    "title": "Introducing Ringleader: Run, Track, and Share Your AI Coding Agents in One App | Ringleader",
+    "url": "https://ringleader.dev/blog/introducing-ringleader/",
+    "snippet": "Kim Lewandowski, Brad Bock and Wojciech Kocjan December 8, 2026\n\nToday we\u2019re introducing Ringleader, a new company building tools that help developers do their best work with AI coding agents. Most tools built for agents focus on giving the agent a safe place to run. Ringleader does that too, but we designed it around the developer who directs the agents. Our first product, the Ringleader app, let"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-09",
+    "topic": "ai_agents",
+    "title": "Introducing Operator | Concept",
+    "url": "https://concept.dev/blog/introducing-operator",
+    "snippet": "By TK Kong and Phil Chen\n\nDec 8, 2026\n\nToday, we're launching Operator, the first company-aligned agent that you hire for a job, not a task.\n\nWe\u2019ve raised an $18 million seed round led by Andreessen Horowitz, joined by Abstract, Definition, and Conviction, along with angels including Ramp co-founders Eric Glyman and Karim Atiyeh and researchers from frontier labs.\n\nAI agents have gotten remarkably"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-09",
+    "topic": "ai_small_business",
+    "title": "AI Tools for Freelancers: A Free-First Stack, With the Limits Included - DEV Community",
+    "url": "https://dev.to/byteforgehq/ai-tools-for-freelancers-a-free-first-stack-with-the-limits-included-2g64",
+    "snippet": "That surrounding work is where AI tools for freelancers genuinely help in December 2026. Not the craft itself \u2014 clients can smell generic work, and they are paying you precisely because yours is not. But the proposals, the call notes, the follow-ups, the first drafts, the admin: that is repetitive work with your name on it, and repetitive work is what these tools are for.\n\n...\n\nOne rule before any"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-09",
+    "topic": "ai_small_business",
+    "title": "Stop Renting Your Intelligence: Taylor Duncan on Building AI That Small Businesses Own \u2013 smbaimagazine.com",
+    "url": "https://smbaimagazine.com/stop-renting-your-intelligence-taylor-duncan-on-building-ai-that-small-businesses-own/",
+    "snippet": "In an exclusive interview with SMB AI Magazine, Taylor Duncan, Co-Founder of North Group, shares how custom AI systems, practical training, and clear accountability can help small businesses reduce repetitive work, measure results, and turn individual experiments into reliable tools for the whole team.\n\n...\n\nTaylor Duncan is the Co-Founder of North Group, which builds the AI department inside smal"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-09",
+    "topic": "ai_small_business",
+    "title": "Oviway Launches AI-Powered CRM and Business Automation Platform to Help Businesses Work Smarter and Grow Faster",
+    "url": "https://martechseries.com/sales-marketing/crm/oviway-launches-ai-powered-crm-and-business-automation-platform-to-help-businesses-work-smarter-and-grow-faster/",
+    "snippet": "Oviway (www.oviway.com), an AI-powered customer relationship management (CRM) and business automation platform, announces its launch, introducing a modern approach to managing customer relationships, sales activities and everyday business operations within a centralised digital environment.\n\nDeveloped to address the evolving needs of independent professionals, small and medium-sized businesses (SM"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-09",
+    "topic": "ai_small_business",
+    "title": "SMB Leaders Say AI Helps Them Stay Competitive and Lean - Salesforce",
+    "url": "https://www.salesforce.com/news/stories/smb-ai-trends/",
+    "snippet": "- AI extends lean teams, but SMBs still plan to hire: Ninety-four percent ... However, 71% of SMBs with AI still plan to grow their teams.\n\n...\n\n## SMBs need additional expertise to guide their agent adoption\n\nNinety percent of SMB leaders say their companies use AI. Generative AI is the most common type used (73%), and half say their companies use AI agents (50%).\n\nMost of the rest expect to star"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-09",
+    "topic": "ai_labs",
+    "title": "Update-aware reasoning in an internal OpenAI model | OpenAI",
+    "url": "https://openai.com/safety-alignment/update-aware-reasoning/",
+    "snippet": "# Update-aware reasoning in an internal OpenAI model\n\nMarcus Williams and David Oks\n\nPublished: December 8, 2026\n\nDuring reinforcement learning (RL) post-training of an internal OpenAI research model, we observed several examples of what H\u00f8jmark and Newman (2026\u2060(opens in a new window)) call update-aware reasoning. In these examples, the model considered how its actions during training might shape"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-09",
+    "topic": "ai_labs",
+    "title": "Introducing Nano Banana 3",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+    "snippet": "# Nano Banana 3 brings precise creative control to your images\n\nDec 08, 2026\n\n Nano Banana 3 is our best and most precise image model yet. Pick out any object in an image and edit it while the rest of the scene stays intact. It also brings transparent backgrounds, more consistent characters, and edits that hold up over many turns. \n\nBea Alessio\n\nGroup Product Manager, Google DeepMind\n\nNicole Segar"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-09",
+    "topic": "ai_labs",
+    "title": "Using Claude to find a new dwarf planet candidate in public telescope data \\ Anthropic",
+    "url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data",
+    "snippet": "# A new dwarf planet, hidden in public data\n\nDec 8, 2026\n\n> Astronomers have found thousands of planets around other stars, but only a few dozen bodies with a size greater than 500 kilometers have been discovered in our solar system beyond Neptune. This November, a new candidate turned up in public telescope archives. It was found in parallel by a team of scientists at MIT and by Nolan Koblischke,"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-09",
+    "topic": "ai_labs",
+    "title": "Create and edit images in Search with Nano Banana 3",
+    "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+    "snippet": "Dec 08, 2026\n\nStarting today, our best and most precise image model yet \u2014 Nano Banana 3 \u2014 is rolling out globally in Google Search. 1 \n\nNano Banana 3 was built to give people more precision and control, so you can edit and refine your images until they look just right. It also brings big improvements across instruction following, character consistency, and real-world knowledge, as well as support "
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-09",
+    "topic": "ai_labs",
+    "title": "Anthropic introduces WAG standard for Claude agents | TLDR",
+    "url": "https://tldr.tech/story/49761d80-2bb4-4c62-8069-a604ee43bbab",
+    "snippet": "# Anthropic introduces WAG standard for Claude agents\n\nAnthropic is introducing Workload Authorization Grant (WAG), an open OAuth-based standard that gives each agent a traceable identity and scoped access to tools and systems. WAG is available in beta in Claude Tag and Claude Managed Agents, aiming to help organizations monitor agent access and revoke credentials without disrupting other agents. "
   }
 ]
