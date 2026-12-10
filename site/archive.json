@@ -36744,5 +36744,215 @@
     "title": "Anthropic introduces WAG standard for Claude agents | TLDR",
     "url": "https://tldr.tech/story/49761d80-2bb4-4c62-8069-a604ee43bbab",
     "snippet": "# Anthropic introduces WAG standard for Claude agents\n\nAnthropic is introducing Workload Authorization Grant (WAG), an open OAuth-based standard that gives each agent a traceable identity and scoped access to tools and systems. WAG is available in beta in Claude Tag and Claude Managed Agents, aiming to help organizations monitor agent access and revoke credentials without disrupting other agents. "
+  },
+  {
+    "kind": "digest",
+    "date": "2026-12-10",
+    "headline": "A little form builder called Tally lost about 75% of its Google traffic and still doubled revenue, per Chris Koerner's breakdown.",
+    "url": "archive/2026-12-10.html",
+    "posts": {
+      "linkedin": [
+        "A company lost most of its Google traffic and doubled its revenue.\n\nIt's a little form builder called Tally. Chris Koerner broke it down, and 43% of their new customers said they found them by asking AI.\n\nSo why would AI pick the small guy?\n\nKoerner's read is that it listens to what everybody else says about you. Reviews. Reddit. Other people's articles. Tally's founders spent years showing up in threads and being helpful. No tricks.\n\nThat's really good news for a local business. You don't need the biggest website. You need people talking about you and a few honest reviews in the right places.\n\nHere's a ten minute test. Open ChatGPT and ask it what a customer would ask. \"Who's a good plumber in my town?\" Use your trade and your town.\n\nDid your name come up?\n\nIf it didn't, who did, and what are people saying about them that nobody's saying about you yet?",
+        "Your AI agent isn't bad at the job. It just hasn't been told why.\n\nI keep seeing the same thing from people getting real work out of this stuff.\n\nKenshi Arasaki runs nine agent \"departments\" with a team of three. He says the first outputs were terrible. Then he explained what was wrong and why, like you would with a new hire. By around round six it was passable. By round twenty it was strong.\n\nNate Herk says the same about video editing. \"I don't like this\" gets you nowhere. \"I don't like this because the viewer gets confused\" gets you somewhere.\n\nThink about the last thing you handed off, to a person or a model. Did you give the reason, or just the correction?\n\nAnd both of them keep that feedback somewhere it gets used again. That's the part that compounds.\n\nIf it's repeatable, it's a skill.\n\nWhat's one thing you keep re-explaining that you could write down once?",
+        "AI agents are starting to get their own email addresses.\n\nGoogle is rolling out little coworker agents inside Gemini. The team versions get an address, an account and a named human who owns them.\n\nThat sounds like a big company thing. But Google opened the Gemini agent to small businesses too.\n\nSo before you hand one your inbox, steal the four questions Google says security folks ask.\n\nWho is the agent?\n\nWhat is it allowed to do?\n\nWhat did it do?\n\nWhat should it never touch?\n\nYou don't need an IT department to answer those. You need a sticky note. Maybe it can draft the quote but it can't send it. Maybe it can read the calendar but it never touches the bank.\n\nYou'd do the same for a new hire on day one. You wouldn't toss them the keys and the checkbook and say good luck.\n\nWhat's the one thing in your business an agent should never touch?"
+      ],
+      "threads": [
+        "Go ask ChatGPT who it would recommend for what you do, in your town. Chris Koerner tried it on his own businesses and got named zero times. Kinda humbling. Also kinda useful, because now you know. Reviews and real people talking about you seem to carry a lot of weight. So who's talking about you right now?",
+        "You know that image that was perfect except for one weird thing? So you regenerated it and lost the whole vibe? Google's new Nano Banana 3 lets you tap the one thing and change just that. Layers, exact colors, the works. Not the flashiest news this week, but it might be the one that saves you an entire evening.",
+        "Claude now has an Explore page where you can grab little apps other people built and make your own version. Which is cool, because the blank box is the hardest part. Start with somebody's tracker, tell it how your business actually works, and see what happens. Just peek at what it can access before you plug your stuff in."
+      ]
+    }
+  },
+  {
+    "kind": "youtube",
+    "date": "2026-12-10",
+    "source": "The Koerner Office",
+    "title": "You're Still Early to This Simple $15K+/Month AI Business",
+    "url": "https://www.youtube.com/watch?v=m2ULmUqOALQ",
+    "video_id": "m2ULmUqOALQ"
+  },
+  {
+    "kind": "youtube",
+    "date": "2026-12-10",
+    "source": "Startup Ideas Podcast",
+    "title": "Build a 1-Person Business with AI Agents",
+    "url": "https://www.youtube.com/watch?v=oYPrhYiPaMY",
+    "video_id": "oYPrhYiPaMY"
+  },
+  {
+    "kind": "youtube",
+    "date": "2026-12-10",
+    "source": "Corey Ganim",
+    "title": "Give me 38 minutes and I'll make you disgustingly good at AI video editing",
+    "url": "https://www.youtube.com/watch?v=tvgaWCpvF-4",
+    "video_id": "tvgaWCpvF-4"
+  },
+  {
+    "kind": "youtube",
+    "date": "2026-12-10",
+    "source": "AI Daily Brief",
+    "title": "Anthropic Just Solved All Math",
+    "url": "https://www.youtube.com/watch?v=aDG1bHODSIg",
+    "video_id": "aDG1bHODSIg"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-10",
+    "topic": "model_releases",
+    "title": "Meta AI Releases Muse Ember 1.1: 30% Cheaper Small Model Built for Agent Subtasks - MarkTechPost",
+    "url": "https://www.marktechpost.com/2026/12/09/meta-muse-ember-1-1-release/",
+    "snippet": "# Meta AI Releases Muse Ember 1.1: 30% Cheaper Small Model Built for Agent Subtasks\n\nBy\n\nAsif Razzaq\n\n - \n\nDecember 9, 2026\n\nMeta just released Muse Ember 1.1. It updates Muse Ember 1.0, the smallest model in Meta\u2019s Muse family. Muse Ember 1.1 is a proprietary multimodal reasoning model from Meta, built for repeated agent tasks. Meta says it scores higher on agent, coding and multimodal tests at r"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-10",
+    "topic": "model_releases",
+    "title": "Basil 1B: An AI large language model from Basel for math and coding | University of Basel",
+    "url": "https://www.unibas.ch/en/News-Events/News/Uni-Research/Basil-1B-Basel-AI-Model-for-Math-Code-Diffusion-Reasoning-data-efficient.html",
+    "snippet": "# Basil 1B: An AI large language model from Basel for math and coding\n\n \n\n Built from scratch in Basel: Basil 1B can match similar AI models from big tech companies in solving math and programming problems. (Image: Background photo: pixabay; code overlay AI generated) \n\nResearchers at the University of Basel have developed Basil 1B, an AI large language model that matches similarly sized models fr"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-10",
+    "topic": "model_releases",
+    "title": "ModelBest and OpenBMB Release MiniCPM5-15B-A2.5B, the First On-Device Model to Reach Gold-Medal Level at Both the IMO and the CMO",
+    "url": "https://www.prnewswire.com/news-releases/modelbest-and-openbmb-release-minicpm5-15b-a2-5b-the-first-on-device-model-to-reach-gold-medal-level-at-both-the-imo-and-the-cmo-302961386.html",
+    "snippet": "# ModelBest and OpenBMB Release MiniCPM5-15B-A2.5B, the First On-Device Model to Reach Gold-Medal Level at Both the IMO and the CMO\n\nDec 08, 2026, 22:53 ET\n\nBEIJING, Dec. 8, 2026 /PRNewswire/ -- On Dec. 4, 2026, ModelBest, together with the OpenBMB open-source community, released and open-sourced MiniCPM5-15B-A2.5B, a native on-device agentic foundation model designed from the ground up to run cap"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-10",
+    "topic": "model_releases",
+    "title": "Molmo 3 Makes Spatial Vision a First-Class Model Capability \u00b7 Hugging Face Blog",
+    "url": "https://huggingface.blog/blog/allenai-molmo3/",
+    "snippet": "# Molmo 3 Makes Spatial Vision a First-Class Model Capability\n\nAi2\u2019s open Molmo 3 family combines visual grounding, scene geometry, segmentation, and spatial reasoning. The release matters less as a universal winner than as a testable foundation for systems that must connect language to locations and 3D relationships.\n\nHugging Face Blog Editorial Editorial team \u00b7 6 min read\n\nAnnouncement: December"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-10",
+    "topic": "product_releases",
+    "title": "Meta Launches Personal AI Agent Muse in South Korea",
+    "url": "https://www.chosun.com/english/industry-en/2026/12/10/NZ3VHJ55VVFPHOI6JP5AWVKBVA/",
+    "snippet": "# Meta Launches Personal AI Agent Muse in South Korea\n\nThe service plans and performs tasks through conversation, with partnerships including 11st, MyRealTrip, Musinsa, SOCAR, and Yogiyo\n\nBy Kim Su-jeong(ChosunBiz)\n\nPublished 2026.12.10. 09:42\n\nMeta announced on the 10th that it will officially launch \"Muse,\" a personal artificial intelligence (AI) agent that plans and performs tasks on behalf of "
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-10",
+    "topic": "product_releases",
+    "title": "Google Launches Nano Banana 3, Its Most Precise Image Model Yet, in the Gemini App - GenCrunch",
+    "url": "https://gencrunch.com/2026/12/10/google-launches-nano-banana-3-its-most-precise-image-model-yet-in-the-gemini-app/",
+    "snippet": "# Google Launches Nano Banana 3, Its Most Precise Image Model Yet, in the Gemini App\n\n- December 10, 2026\n- 0\n- - Global\n\nGoogle launched Nano Banana 3 on Tuesday, its newest image generation and editing model, calling it its \u201cbest and most precise image model yet\u201d. Built by Google DeepMind, the model turns image generation into an editing workflow: instead of regenerating a whole picture when one"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-10",
+    "topic": "product_releases",
+    "title": "Anthropic\u2019s new Explore page turns Claude into a showroom for homemade AI apps",
+    "url": "https://www.digitaltrends.com/computing/anthropics-new-explore-page-turns-claude-into-a-showroom-for-homemade-ai-apps/",
+    "snippet": "# Anthropic\u2019s new Explore page turns Claude into a showroom for homemade AI apps \n\n## The idea is to stop five teams from building the same dashboard five times. \n\n By Dwayne Cubbins Published December 9, 2026 9:24 PM \n\n Anthropic \n\nAnthropic is trying to make sure that small apps built using Claude don\u2019t just get lost in your old chats. To tackle this, the company has launched Claude Explore, a d"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-10",
+    "topic": "product_releases",
+    "title": "Anthropic Launches Claude Explore to Let Users Discover, Share and Customise AI-Created Tools | Technology News",
+    "url": "https://www.gadgets360.com/ai/news/anthropic-claude-explore-discover-share-tool-feature-news-12444864",
+    "snippet": "Written by Nithya P Nair, Edited by Rohan Pal | Updated: 10 December 2026 17:13 IST \n\n \n\nPhoto Credit: Claude\n\nPublic Explore page is currently unavailable in the European Union and the UK\n\nHighlights\n\n- Anthropic's Explore page lets users discover and share artifacts \n- Companies on Team and Enterprise get their own Explore page \n- Anyone can browse a public one\n\nAnthropic has introduced a new pa"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-10",
+    "topic": "ai_agents",
+    "title": "Announcing ADK for Kotlin 2.0: Graph-Based Workflows and Production-Ready Agents for the JVM\n            \n            \n            - Google Developers Blog",
+    "url": "https://developers.googleblog.com/announcing-adk-for-kotlin-20-graph-based-workflows-and-production-ready-agents-for-the-jvm/",
+    "snippet": "DEC. 9, 2026\n\n Guillaume Laforge Developer Advocate \n\nToday, we are excited to announce Agent Development Kit (ADK) for Kotlin 2.0! Check out the GitHub repository to explore the new workflow examples, and jump straight into the ADK Kotlin Graph Workflows documentation to start building.\n\nWhen we launched ADK for Kotlin 1.0, our goal was to bring core multi-agent orchestration and Android on-devic"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-10",
+    "topic": "ai_agents",
+    "title": "Iru introduces Agent Loops: Agentic workflows for IT, security, and GRC teams",
+    "url": "https://www.iru.com/newsroom/agent-loops",
+    "snippet": "Agent Loops, now in Early Access, allows teams to build and run agentic workflows in a unified platform that secures devices, identities, and AI agents.\n\nMIAMI, December 9, 2026. Iru, the IT & Security platform for devices, identities & AI agents, today introduced Agent Loops at its launch event. Agent Loops are adaptive agentic workflows that continuously work towards a stated outcome.\n\nThis brin"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-10",
+    "topic": "ai_agents",
+    "title": "LangChain puts persistent agents in LangSmith with code and no-code paths | AI.info",
+    "url": "https://ai.info/news/langchain-langsmith-managed-agents",
+    "snippet": "LangSmith Managed Agents lets teams build persistent agents in Studio or code and deploy them across cloud and self-hosted environments. The service is in beta on LangSmith Cloud and Bring Your Own Cloud, according to the documentation.\n\nAI.info Team \u00b7 \u00b7 fact-checked \u00b7 against 2 sources \u2193 \u00b7 Published 9 Dec 2026\n\nTeams can now build and deploy persistent AI agents in LangSmith using either a plain-"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-10",
+    "topic": "ai_agents",
+    "title": "Europe's Domyn takes on Claude Code with a cheaper, open-source operating system for AI agents",
+    "url": "https://www.domyn.com/news/domyn-europe-vs-claude-code-cheaper-open-source-agent-operating-system",
+    "snippet": "December 9, 2026\n\n# Europe's Domyn takes on Claude Code with a cheaper, open-source operating system for AI agents\n\nDomyn\u2019s agent harness tied for the top score against 17 leading systems, including Claude Code and Codex, and is free for anyone to use.\n\nDomyn has open-sourced the agent harness it runs in production. In head-to-head benchmark tests it performed as well as the best harnesses from An"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-10",
+    "topic": "ai_agents",
+    "title": "Whats new with the Gemini agent | Google Cloud Blog",
+    "url": "https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent",
+    "snippet": "December 9, 2026\n\n##### Thomas Kurian\n\nCEO, Google Cloud\n\nTwo months ago at Gemini at Work, we introduced the Gemini agent as a single, universal agent for work. You give it objectives, not step-by-step instructions. From one prompt window, it draws on your business context, memory, and reusable skills to complete multi-step work across research, analysis, code, and media. \n\nStarting today, we are"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-10",
+    "topic": "ai_small_business",
+    "title": "Mainwise Launches to Help Main Street Businesses Put AI to Work, With 20 Free Tools and Open-Source Starter Projects | ABNewswire",
+    "url": "https://www.abnewswire.com/pressreleases/mainwise-launches-to-help-main-street-businesses-put-ai-to-work-with-20-free-tools-and-opensource-starter-projects_854385.html",
+    "snippet": "Portland, Oregon consultancy offers small and mid-sized businesses a practical path to AI, from no-cost browser tools to hands-on setup, without an enterprise budget or an in-house tech team\n\nPORTLAND, Ore. \u2013 December 10, 2026 \u2013 Mainwise, an AI implementation consultancy for small and mid-sized businesses, today announced its launch. The company helps owners of businesses with up to roughly $10 mi"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-10",
+    "topic": "ai_small_business",
+    "title": "Hire ANNA: AI agent takes on small business admin",
+    "url": "https://bmmagazine.co.uk/ai/hire-anna-ai-agent-small-business-admin/",
+    "snippet": "By Amy Ingham Published 9 December 2026, 20:30 GMT \n\nANNA, the London-based small business account and admin provider, has launched Hire ANNA, an AI agent platform that takes on tasks from answering customer calls to preparing VAT returns and company accounts. Owners choose which jobs to hand over, with plans priced from \u00a329 plus VAT a month.\n\nThe company announced the launch last week. It said Hi"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-10",
+    "topic": "ai_labs",
+    "title": "Gemini agent for business expands globally",
+    "url": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/",
+    "snippet": "# Bringing the Gemini agent to businesses everywhere\n\nDec 09, 2026\n\n We\u2019re expanding access globally on web and mobile, with new capabilities for the work teams do every day. \n\nSundar Pichai\n\nCEO of Google and Alphabet\n\n- Google and Alphabet CEO Sundar Pichai announced the global expansion of the Gemini agent for businesses.\n- The agent integrates directly into Google Workspace and connects to dat"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-10",
+    "topic": "ai_labs",
+    "title": "Pretraining Data Can Play a Large Role in Misalignment",
+    "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
+    "snippet": "December 9, 2026\n\nTL;DR\n\nWe find several lines of evidence that suggest pretraining data contributes to model misalignment, and argue that AI developers should mitigate this.\n\n## 1) Intro\n\nIn this post we show that models can learn some misaligned behaviors from their pretraining data, and that standard post-training doesn't reliably remove them. We find evidence that pretraining data contributes "
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-10",
+    "topic": "ai_labs",
+    "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm | OpenAI",
+    "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+    "snippet": "December 9, 2026\n# OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm\nPeople use ChatGPT to find information, think through problems, and get things done. We\u2019re continuing to build safeguards that better account for the context of these wide-ranging conversations and help us respond more effectively when they raise concerns about harm. Today, we\u2019re"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-10",
+    "topic": "ai_labs",
+    "title": "How Mazda and OpenAI are rethinking automotive design with Astra | OpenAI",
+    "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+    "snippet": "December 9, 2026\n# How Mazda and OpenAI are rethinking automotive design with Astra\nWe recently shared advances in model capabilities that are accelerating the use of AI in physical engineering. We\u2019re now working with partners to apply these capabilities to real-world problems. Today, we\u2019re sharing what we\u2019ve learned from our collaboration with Mazda.\n## Inside Mazda\u2019s design process\nOur Forward D"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-10",
+    "topic": "ai_labs",
+    "title": "GPT-Rosalind for life sciences research | OpenAI Help Center",
+    "url": "https://help.openai.com/en/articles/20001193-gpt-rosalind-for-life-sciences-research",
+    "snippet": "Updated: 8 hours ago\n\n# Overview\n\nGPT-Rosalind is a family of models for life sciences research. These models help research teams synthesize evidence, reason across biological data, and coordinate workflows across scientific tools, literature, databases, internal systems, and specialist models.\n\nGPT-Rosalind combines specialized biological reasoning with scientific tool use to support target resea"
   }
 ]
