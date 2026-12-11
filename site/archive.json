@@ -36954,5 +36954,223 @@
     "title": "GPT-Rosalind for life sciences research | OpenAI Help Center",
     "url": "https://help.openai.com/en/articles/20001193-gpt-rosalind-for-life-sciences-research",
     "snippet": "Updated: 8 hours ago\n\n# Overview\n\nGPT-Rosalind is a family of models for life sciences research. These models help research teams synthesize evidence, reason across biological data, and coordinate workflows across scientific tools, literature, databases, internal systems, and specialist models.\n\nGPT-Rosalind combines specialized biological reasoning with scientific tool use to support target resea"
+  },
+  {
+    "kind": "digest",
+    "date": "2026-12-11",
+    "headline": "Claude Duet is out of testing. No waitlist, 150+ countries (not the EU, UK or Switzerland yet).",
+    "url": "archive/2026-12-11.html",
+    "posts": {
+      "linkedin": [
+        "The most important button in AI right now says 'approve.'\n\nClaude Duet came out of testing. It can watch your email and calendar, start tasks on its own, and draft the replies. Meta's Muse is doing a version of this for small businesses.\n\nBoth stop and check with you on the big stuff.\n\nThat sounds like a safety feature. It's also a homework assignment.\n\nBecause now you gotta know what you'd say yes to. Does a five star review get an automatic thank you? Probably. Does an upset customer? No way. That one's yours.\n\nMost of us have never written those rules down. They live in our heads, and we decide fresh every single time.\n\nTake ten minutes and make two lists. 'Go ahead' and 'ask me first.'\n\nWhat's the first thing you'd put on the 'ask me first' list?",
+        "Nobody wants your GitHub repo.\n\nCorey Ganim put out a two hour breakdown of 43 free, open source tools you can set up for small businesses. Each one comes with a buyer and a price.\n\nThe tools are free. That's the part people get stuck on. Why would anyone pay for free?\n\nBecause the owner of a busy shop is never gonna install anything. They don't want software. They want the invoices chased. The missed leads called back. The proposal sent before Friday.\n\nThat's not just a service, that's a weight removal product.\n\nSo skip the tool name when you explain it. Say what stops being their problem.\n\n'I set up an open source billing system' gets a blank stare.\n\n'You'll stop chasing people for money' gets a second meeting.\n\nWhat's a thing you already know how to fix that somebody else is still carrying around?",
+        "Planning your day can eat the part of your day you were planning for.\n\nAnna Burgess Yang wrote about this in Fast Company. She's a solopreneur with a project tool, a to-do list and a calendar. Three places to check before she knows what to do first.\n\nSo she has AI check all three early in the morning. It knows roughly how long her tasks take, so it only suggests what fits. She approves it or changes it. Then the time gets blocked.\n\nNo new app to learn. No giant system.\n\nWhat I like is the part she had to do first. She told it how long things take. A 30 minute step and a two hour step are different animals, and the AI can't guess that.\n\nIf it's repeatable, it's a skill. Your morning shuffle is probably repeatable.\n\nWhat do you figure out from scratch every morning that you could explain once?"
+      ],
+      "threads": [
+        "Claude Duet is out and it'll keep working in its own browser while you're gone.\n\nWhich is wild.\n\nBut the thing I keep thinking about is what you do with the time. If an agent takes the inbox shuffle off your plate and you just fill the hole with more inbox, nothing changed.\n\nPick the thing now. The call you keep pushing. The idea in your notes app. Lunch, even.",
+        "Nano Banana 3 lets you grab one object in an image and change it without wrecking everything else.\n\nAnybody who's re-rolled a whole picture 11 times to fix one word just felt that in their soul.\n\nMaking an image was already easy. Fixing the one thing that's off was the pain. That's usually where the good stuff is hiding, in the annoying last step everybody puts up with.",
+        "Meta's Muse can draft your comment replies and plan your posts in your voice.\n\nCool. So what's your voice?\n\nIf you can't describe it, start with texts you've sent customers. The way you say thanks. The way you say sorry. The joke you always make.\n\nThat stuff is the whole reason people picked you over the other guy. Worth writing down before you hand it to anything."
+      ]
+    }
+  },
+  {
+    "kind": "youtube",
+    "date": "2026-12-11",
+    "source": "Corey Ganim",
+    "title": "I investigated 43 open source Github repos that print $$$",
+    "url": "https://www.youtube.com/watch?v=Vp_4em-d7SE",
+    "video_id": "Vp_4em-d7SE"
+  },
+  {
+    "kind": "youtube",
+    "date": "2026-12-11",
+    "source": "AI Daily Brief",
+    "title": "The Nationalization of AI",
+    "url": "https://www.youtube.com/watch?v=-Tc0BbYePl8",
+    "video_id": "-Tc0BbYePl8"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-11",
+    "topic": "model_releases",
+    "title": "Black Forest Labs releases Flung 8B, its first language model built with its Flux image-generation technique",
+    "url": "https://the-decoder.com/black-forest-labs-releases-flung-8b-its-first-language-model-built-with-its-flux-image-generation-technique/",
+    "snippet": "Jonathan Kemper View the LinkedIn Profile of Jonathan Kemper Dec 10, 2026 \n\n# Black Forest Labs releases Flung 8B, its first language model built with its Flux image-generation technique\n\n## Key Points\n\n- Black Forest Labs has released Flung 8B, its first language model. Like an image generator, it builds text step by step from noisy sequences of numbers.\n- It works on multiple positions in a text"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-11",
+    "topic": "model_releases",
+    "title": "ZAYA1.5-8B-Diffusion on vLLM: Drafting and Verifying in One Forward Pass | vLLM Blog",
+    "url": "https://vllm.ai/blog/2026-12-10-zaya1.5-8b-diffusion",
+    "snippet": "# ZAYA1.5-8B-Diffusion on vLLM: Drafting and Verifying in One Forward Pass\n\nDecember 10, 2026 15 min read\n\nZyphra and Inferact\n\nTable of Contents\n\nZyphra released ZAYA1.5-8B-Diffusion today, and vLLM supports it on day 0 across NVIDIA Blackwell (GB200 and GB300, and B200 and B300 on x86_64), NVIDIA H200, NVIDIA DGX Spark and AMD Instinct (MI355X and MI350X). It is a self-speculative diffusion lang"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-11",
+    "topic": "model_releases",
+    "title": "Zyphra Releases ZAYA1.5-8B-Diffusion: A Self-Speculative MoE Diffusion LLM With 1.3B Active Parameters and Up to 2.1x Faster Decoding - MarkTechPost",
+    "url": "https://www.marktechpost.com/2026/12/11/zyphra-zaya1-5-8b-diffusion-release/",
+    "snippet": "By\n\nAsif Razzaq\n\nDecember 11, 2026\n\nZyphra has released ZAYA1.5-8B-Diffusion, an open-weight diffusion language model for coding and agentic work. It is a mixture-of-experts (MoE) model with 8.8B total and 1.3B active parameters. One set of weights drafts tokens with masked diffusion and verifies them autoregressively. Both steps happen in the same forward pass. Zyphra reports up to 2.1x faster de"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-11",
+    "topic": "product_releases",
+    "title": "Anthropic officially launches Claude Duet in more than 150 countries without a waitlist",
+    "url": "https://the-decoder.com/anthropic-officially-launches-claude-duet-in-more-than-150-countries-without-a-waitlist/",
+    "snippet": "Matthias Bastian View the LinkedIn Profile of Matthias Bastian Dec 10, 2026 \n\n# Anthropic officially launches Claude Duet in more than 150 countries without a waitlist\n\nThe next AI race is about agents that just do things. Anthropic is now bringing its version a work agent called Claude Duet, out of testing.\n\nAnthropic has ended the research preview of Claude Duet and dropped the waitlist. The sta"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-11",
+    "topic": "product_releases",
+    "title": "From One Sentence to a 3D-Printed Toy That Moves: Meshy's New Desktop AI Agent Builds Printable Models and Sets Up the Print",
+    "url": "https://www.newsfilecorp.com/release/327349",
+    "snippet": "# From One Sentence to a 3D-Printed Toy That Moves: Meshy's New Desktop AI Agent Builds Printable Models and Sets Up the Print\n\n##### Meshy Agent Desktop App, now in open beta for Mac and Windows, takes no CAD or print-setup experience and asks before anything goes to the printer.\n\nDecember 10, 2026 7:55 AM EST | Source: GRW\n\nSilicon Valley, California--(Newsfile Corp. - December 10, 2026) - Meshy"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-11",
+    "topic": "product_releases",
+    "title": "Clairvoyance AI's AppDocs lets anyone share an AI-built app as a single file",
+    "url": "https://www.prnewswire.com/news-releases/clairvoyance-ais-appdocs-lets-anyone-share-an-ai-built-app-as-a-single-file-302963911.html",
+    "snippet": "# Clairvoyance AI's AppDocs lets anyone share an AI-built app as a single file\n\n## News provided by\n\n Stardock Software \n\nDec 10, 2026, 16:02 ET\n\nOne file holds the app and its data, and every user can customize it to fit how they work\n\nPLYMOUTH, Mich., Dec. 10, 2026 /PRNewswire/ -- Clairvoyance AI today released Clairvoyance 0.92, introducing AppDocs, which lets people share an app the way they s"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-11",
+    "topic": "product_releases",
+    "title": "Sunflower launches AI email app for iPhone, with Gmail-only support | Superpower Daily",
+    "url": "https://superpowerdaily.com/posts/sunflower-launches-ai-email-app-for-iphone-with-gmail-only-support",
+    "snippet": "# Sunflower launches AI email app for iPhone, with Gmail-only support\nThe app replaces a conventional inbox front page with personalized highlights. Its privacy promise still involves sending some data to Gemini.\nBy Superpower Daily Editorial Desk Published Dec 11, 2026, 2:47 AM PST2 min read Sources include prnewswire.com\nSunflower launches AI email app for iPhone, with Gmail-only support## The a"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-11",
+    "topic": "product_releases",
+    "title": "Flora launches Ivy, an AI whiteboard that connects to Photoshop and Figma \u2013 AIDIRECTORY",
+    "url": "https://aidirectory.com/news/flora-launches-ivy-ai-whiteboard-photoshop-figma",
+    "snippet": "# Flora launches Ivy, an AI whiteboard that connects to Photoshop and Figma\n\nFlora introduced Ivy, an AI agent that uses a visual canvas instead of a chat box and can carry out tasks inside tools like Photoshop and Figma.\n\nAbout 21 hours ago\u2022 Product Launches\n\n### Jack Harrison\n\nIn short: Flora has launched Ivy, an AI helper that works from a digital whiteboard and can control creative apps like P"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-11",
+    "topic": "ai_agents",
+    "title": "IBM Product Workbench: AI software delivery you can trust and outcomes you can count on",
+    "url": "https://www.ibm.com/new/announcements/ibm-product-workbench-ai-software-delivery-you-can-trust-and-outcomes-you-can-count-on",
+    "snippet": "Published 10 December 2026\n\n...\n\nWe are launching IBM Product Workbench to lead that shift. It transforms how an organization builds software into something agents execute and people govern, from a business problem to tested, working code. Coding agents raised the ceiling for the individual. Product Workbench raises the floor for the whole product team, giving people and agents one shared workflow"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-11",
+    "topic": "ai_agents",
+    "title": "Alibaba Cloud AgentCore Gets a Major Upgrade: Trusted Agent Operations and Continuous Improvement - Alibaba Cloud Community",
+    "url": "https://www.alibabacloud.com/blog/alibaba-cloud-agentcore-gets-a-major-upgrade-trusted-agent-operations-and-continuous-improvement_603859",
+    "snippet": "At Alibaba Cloud AI Coding Carnival, Li Guoqiang, head of Cloud-Native Application Platform Products at Alibaba Cloud Intelligence Group, announced a major upgrade to Alibaba Cloud AgentCore. The release expands support for open-source harnesses and broadens the range of existing agents that can be onboarded. It also strengthens identity and access management and task tracing, and introduces self-"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-11",
+    "topic": "ai_agents",
+    "title": "LangChain Launches LangSmith Managed Agents: Persistent Agents Without the Runtime Plumbing - DEV Community",
+    "url": "https://dev.to/paullovelace/langchain-launches-langsmith-managed-agents-persistent-agents-without-the-runtime-plumbing-2k05",
+    "snippet": "On December 9, 2026 LangChain launched LangSmith Managed Agents, a managed platform for persistent, always-on agents. One status detail matters before anything else: LangChain's launch post says launching, while its documentation labels Managed Agents beta on LangSmith Cloud and bring-your-own-cloud (BYOC). Read that as a public beta you can build on today, not a finished GA platform with a long p"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-11",
+    "topic": "ai_agents",
+    "title": "What's new with Cortex Framework: Ground Gemini agents faster | Google Cloud Blog",
+    "url": "https://cloud.google.com/blog/products/data-analytics/whats-new-with-cortex-framework-ground-gemini-agents-faster",
+    "snippet": "December 10, 2026\n\n...\n\nEnterprises running core operations on SAP need cross-domain AI agents that can anticipate supply disruptions, optimize working capital, and resolve customer service issues before they escalate. Today, to accelerate this transition, we are announcing Google Cloud Cortex Framework 7.1 and opening applications to join the preview program for our new Operational Data Engine (O"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-11",
+    "topic": "ai_agents",
+    "title": "Declare AI agent workloads once and run them from your laptop to Kubernetes with AX\n            \n            \n            - Google Developers Blog",
+    "url": "https://developers.googleblog.com/en/run-ai-agents-on-kubernetes-with-ax/",
+    "snippet": "An AI agent that runs on your laptop usually needs a second setup before it scales on a Kubernetes cluster. With AX, you declare the agent\u2019s work and environment once, and the same manifest runs on both. In this post, we show how your coding agent runs an example on a local cluster, and then we copy the same task to Google Kubernetes Engine (GKE) using AX.\n\n...\n\nAX (Agent Executor) is an open sour"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-11",
+    "topic": "ai_small_business",
+    "title": "Hancom launches Nomadian in Seattle, betting AI agents can become the first \"digital workforce\" for small businesses - Puget Sound Business Journal",
+    "url": "https://www.bizjournals.com/seattle/news/2026/12/10/hancom-building-ai-teams-businesses-small-hire.html",
+    "snippet": "By Hancom\n\nDec 10, 2026\n\nAs artificial intelligence continues to move from experimentation to practical business use, South Korea-based Yeonsoo Kim, CEO, and the team at Hancom are making a bold bet: that the next frontier isn't just AI assistants helping individuals work faster, but AI teams helping small businesses operate more effectively.\n\nThat vision took center stage last week in Seattle as "
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-11",
+    "topic": "ai_small_business",
+    "title": "How AI can help solopreneurs organize busy days - Fast Company",
+    "url": "https://www.fastcompany.com/91653178/let-ai-plan-your-daily-calendar",
+    "snippet": "As a solopreneur, my week is filled with a combination of client work, meetings, emails, and the admin-type stuff I need to do to keep my business going. \n\nEven though\u2014for many of my projects\u2014the steps are usually the same, I still have to figure out how everything fits together when I have competing priorities. \n\nI have a project management tool and a to-do list and my calendar. To plan my day, I"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-11",
+    "topic": "ai_small_business",
+    "title": "More Ways To Get Work Done And Grow Your Small Business With Muse",
+    "url": "https://business.meta.com/news/more-ways-to-grow-your-small-business-with-muse/",
+    "snippet": "###### December 10, 2026\n\n...\n\nTakeaways\n\n- We\u2019re introducing new connectors for the business apps small businesses already run on, from HubSpot and Adobe to Zendesk and Hootsuite, helping bring more of your day-to-day operations together with your marketing so Muse can work across them in one place.\n- Muse has improved the way it helps small businesses reach new customers and grow sales, from pla"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-11",
+    "topic": "ai_small_business",
+    "title": "Making Dreamforce Partners Count With These Innovative Companies",
+    "url": "https://www.salesforce.com/blog/small-business/dreamforce-partnerships-for-small-business/",
+    "snippet": "## What our Dreamforce partners are doing for small businesses\nA Salesforce partner is an independent company that helps you set up, extend, or run Salesforce. Some are consultancies, some build software that plugs into your org, and some do a bit of both. At Dreamforce, they show up in the hallways, the expo, and the side events \u2014 which makes it the easiest week of the year to compare them in per"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-11",
+    "topic": "ai_small_business",
+    "title": "12 Days Of Startups: Day 11, Aramb - TechRound",
+    "url": "https://techround.co.uk/startups/12-days-of-startups-day-11-aramb/",
+    "snippet": "Startup Name: Aramb\n\nWebsite: https://aramb.ai/\n\n## Tell Us About Aramb\n\nAramb is an AI agent platform for small businesses. You describe a job in plain English, like chasing unpaid invoices or finding new leads, and we build an agent that does it every day.\n\nEach agent gets its own computer, browser and memory, connects to the tools you already use and checks with you before doing anything import"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-11",
+    "topic": "ai_labs",
+    "title": "Reconstructing molecular structures with AI | OpenAI",
+    "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai/",
+    "snippet": "December 10, 2026\n\n# Reconstructing molecular structures with AI\n\nBenchmark suggests GPT\u20116.2 Astra can reconstruct molecular structures from experimental cryo-electron microscopy data, demonstrating results comparable to those of experts.\n\nRead the preprint(opens in a new window)\n\nAccelerating breakthroughs across life sciences will be a defining impact of AGI. If developed and deployed effectivel"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-11",
+    "topic": "ai_labs",
+    "title": "AlphaFold Kinome: Mapping the internal wiring of the cell \u2014 Google DeepMind",
+    "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+    "snippet": "December 10, 2026 Science\n\n# AlphaFold Kinome: Mapping the internal wiring of the cell\n\nAlphaFold Kinome team\n\nOur new model predicts how kinases switch proteins on and off to coordinate cellular decisions, helping deepen our understanding of disease\n\nToday, we are introducing AlphaFold Kinome, our new molecular biology model that reveals life\u2019s cellular messaging networks. One of biology's fundam"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-11",
+    "topic": "ai_labs",
+    "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report \\ Anthropic",
+    "url": "https://www.anthropic.com/news/risk-report-updates",
+    "snippet": "Published\n\nDec 10, 2026\n\nIn August 2026, we published our most recent Risk Report, a regular assessment of the level of catastrophic risk our AI systems pose and what we\u2019re doing to reduce it.\n\nToday, we\u2019re publishing two updates to that report to reflect how our newest internal models have changed our assessment of catastrophic risk from both misalignment and automated AI research and development"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-11",
+    "topic": "ai_labs",
+    "title": "Gemini Transcribe 1: Higher-accuracy AI speech-to-text",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+    "snippet": "# Accurate, robust transcription for real-world audio\n\nDec 10, 2026\n\n Gemini Transcribe Live 1 and Gemini Transcribe 1 bring higher-accuracy speech-to-text to real-time voice agents, long-form audio, and everyday Google products. \n\nParisa Haghani\n\nPrincipal Software Engineer\n\nAnton Beckerman\n\nResearch Product Manager\n\n \n\nWe're launching Gemini Transcribe Live 1 and Gemini Transcribe 1, our latest "
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-11",
+    "topic": "ai_labs",
+    "title": "Search Live adds visual responses to voice conversations",
+    "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+    "snippet": "# Search Live adds new visual responses for your voice conversations.\n\nTejas Mehta\n\nProduct Manager, Search\n\nDec 10, 2026\n\nSearch Live is great for asking questions and talking through ideas out loud \u2014 but sometimes, it\u2019s helpful to see information visually as well. Thanks to our new Gemini 4 Live model, Search Live now delivers glanceable, visual responses on your screen to complement the voice c"
   }
 ]
