@@ -37172,5 +37172,215 @@
     "title": "Search Live adds visual responses to voice conversations",
     "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
     "snippet": "# Search Live adds new visual responses for your voice conversations.\n\nTejas Mehta\n\nProduct Manager, Search\n\nDec 10, 2026\n\nSearch Live is great for asking questions and talking through ideas out loud \u2014 but sometimes, it\u2019s helpful to see information visually as well. Thanks to our new Gemini 4 Live model, Search Live now delivers glanceable, visual responses on your screen to complement the voice c"
+  },
+  {
+    "kind": "digest",
+    "date": "2026-12-12",
+    "headline": "OpenAI shipped GPT-6.3 Astra yesterday, a month after 6.2 landed with a thud.",
+    "url": "archive/2026-12-12.html",
+    "posts": {
+      "linkedin": [
+        "OpenAI shipped a model a month ago and people didn't love it.\n\nSo they fixed it and shipped another one.\n\nGPT-6.3 Astra dropped yesterday. Sam Altman told reporters, \"Clearly, there was stuff people didn't like about 6.2.\" Said it out loud. No spin.\n\nThe complaints were pretty normal stuff. Hard to work with. Writing wasn't clear. It missed what you meant. Brilliant, but spiky.\n\nThat's the part I keep thinking about. Raw smarts wasn't the problem. Being easy to work with was.\n\nSame thing happens with people. The smartest person in the room who can't explain anything gets skipped for the one who just gets what you're asking.\n\nPlus, Pro and Business users also get 3x the usage, so they clearly want this as the daily driver.\n\nWhen something you built flops, how fast do you say so out loud?",
+        "Half of small businesses are using AI agents right now.\n\nAlmost all of the rest expect to within two years.\n\nThat's from a Salesforce survey of 3,100 small business leaders. But here's the number I'd sit with.\n\n54% said setting up agents takes more technical expertise than they have in-house.\n\nUsing AI is easy. Setting it up is where people stall.\n\nSo the gap isn't who has access. Everybody has access. The gap is the person who sits down with a plumber or a dental office and says \"okay, what's eating your Tuesday?\" and then builds the thing.\n\nAlso, 71% of the businesses using AI still plan to grow their teams. It's not replacing people. It's the same crew doing more.\n\nDo more with the same, not the same with less.\n\nWho in your world is stuck at the setup step?",
+        "Dave sold Hot Wheels on eBay 28 years ago.\n\nHe says he's done $174K in classes in the last 12 weeks, about $68K of it net. That's his number on the Koerner Office, not mine.\n\nWhat caught me wasn't the money. It was the playbook.\n\nTake something you already know. Let AI help you turn it into a class. Then borrow someone else's audience to sell it.\n\nHe breaks traffic into three moves: build it, buy it, or borrow it. Most people only try the first two. Building takes forever. Buying needs a big back-end offer to pay for the ads.\n\nBorrowing is just reaching out to someone who already has the people and showing them something that helps those people.\n\nWhat are you already doing for yourself that someone else would find useful?\n\nSomebody out there has the audience and not the thing. Might be worth finding them."
+      ],
+      "threads": [
+        "Claude Duet is out of waitlist for paid users.\n\nIt's a separate app from Claude. Shares memory and skills. The wild part is it messages you first.\n\nMorning summary shows up. Email draft is ready. It asks before anything big.\n\nMost of us still open a chat and type at it. This flips it. The AI knocks.\n\nKinda feels like the difference between a tool and a coworker. Curious which one people actually want.",
+        "Alex Finn ran 100 different tasks on the new GPT-6.3 Astra and says he used about 2% of his usage.\n\nSo the question isn't \"what can I afford to try.\" It's \"what would I try if trying was cheap.\"\n\nRun ten versions of the idea side by side. Pick the best one. Ask how to make it 100 times bigger.\n\nPersistent mode can keep working on one job for hours. Hours.\n\nBaby bird has gotta jump. I'm gonna try ten versions of something this week.",
+        "Axios says labs are shipping new models in weeks now, not months. Anthropic says Claude writes over 90% of the code that gets merged into its core codebase.\n\nAnd they're holding their next training run until January, at least six weeks out.\n\nSo the thing building the next thing is mostly the thing.\n\nI don't know how I feel about that yet. Kinda cool. Kinda a lot.\n\nWe're all just figuring this out as we go."
+      ]
+    }
+  },
+  {
+    "kind": "youtube",
+    "date": "2026-12-12",
+    "source": "The Koerner Office",
+    "title": "The Simplest $63K/Month Online Business Anyone Can Copy",
+    "url": "https://www.youtube.com/watch?v=7vBeRqLSdgE",
+    "video_id": "7vBeRqLSdgE"
+  },
+  {
+    "kind": "youtube",
+    "date": "2026-12-12",
+    "source": "Startup Ideas Podcast",
+    "title": "GPT-6.3 Astra is Unbelievable",
+    "url": "https://www.youtube.com/watch?v=Y5j_E1g_5r8",
+    "video_id": "Y5j_E1g_5r8"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-12",
+    "topic": "model_releases",
+    "title": "OpenAI announces GPT-6.3 Astra, its latest AI model",
+    "url": "https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html",
+    "snippet": "# OpenAI announces GPT-6.3 Astra after lukewarm reception to its previous model\n\nPublished Fri, Dec 11 2026 2:00 PM EST\n\nAshley Capoot@/in/ashley-capoot/\n\nKey Points\n\n- OpenAI announced its latest AI model, GPT-6.3 Astra, which excels at coding, professional work and visual design. \n- The model comes roughly a month after OpenAI launched GPT-6.2 Astra, which was met with lackluster reception from "
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-12",
+    "topic": "model_releases",
+    "title": "IndiaAI Mission-supported Chariot-1 Foundation Models Launched to Boost Indigenous AI Capabilities",
+    "url": "https://ddnews.gov.in/en/indiaai-mission-supported-chariot-1-foundation-models-launched-to-boost-indigenous-ai-capabilities/",
+    "snippet": "26/11/26 | 2:30 pm | AI Development in India | Chariot Artificial Intelligence Pvt Ltd | Chariot-1 Foundation Models | IndiaAI Mission | Indigenous Artificial Intelligence | Meity | Ministry of Electronics and Information Technology | S Krishnan \n\n## IndiaAI Mission-supported Chariot-1 Foundation Models Launched to Boost Indigenous AI Capabilities\n\n \n\nThe Ministry of Electronics and Information Te"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-12",
+    "topic": "model_releases",
+    "title": "Amazon's 1.1T-Parameter Ergo Leads All U.S.-Made Models with Open Weights",
+    "url": "https://www.deeplearning.ai/the-batch/ergo-turbocharges-u-s-open-models",
+    "snippet": "# Ergo Turbocharges U.S. Open Models Amazon's 1.1T-parameter Ergo leads all U.S.-made models with open weights\n\nPublished Dec 11, 2026\n\nAmazon\u2019s latest 1.1 trillion parameter has open weights, which makes it ideal for fine-tuning and other customization for customers who might otherwise need a frontier-class language model. It leads all made-in-U.S. open models on Artificial Analysis\u2019s Intelligenc"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-12",
+    "topic": "model_releases",
+    "title": "Thinking Machines Releases Inkling 2 Mini Base, a 26.4B Open Base Model - MarkTechPost",
+    "url": "https://www.marktechpost.com/2026/12/11/thinking-machines-inkling-2-mini-base/",
+    "snippet": "# Thinking Machines Releases Inkling 2 Mini Base, a 26.4B Open Base Model\n\nBy\n\nAsif Razzaq\n\nDecember 11, 2026\n\nThinking Machines Lab has released Inkling 2 Mini Base, the pretrained checkpoint behind its Inkling 2 Mini model. Inkling 2 Mini Base is a 26.4B-parameter looped Mixture-of-Experts model with open weights under Apache 2.0. It is available on Hugging Face and on Tinker for sampling and Lo"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-12",
+    "topic": "product_releases",
+    "title": "From One Sentence to a 3D-Printed Toy That Moves: Meshy's New Desktop AI Agent Builds Printable Models and Sets Up the Print - TBN",
+    "url": "https://timebusinessnews.com/from-one-sentence-to-a-3d-printed-toy-that-moves-meshys-new-desktop-ai-agent-builds-printable-models-and-sets-up-the-print/",
+    "snippet": "# From One Sentence to a 3D-Printed Toy That Moves: Meshy\u2019s New Desktop AI Agent Builds Printable Models and Sets Up the Print\n\n1 hour ago by: Deny Smith posted in: Technology comments: 0 \n\nMeshy Agent Desktop App, now in open beta for Mac and Windows, takes no CAD or print-setup experience and asks before anything goes to the printer.\n\nMeshy.ai today introduced Meshy Agent Desktop App, an AI agen"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-12",
+    "topic": "product_releases",
+    "title": "Fireflies Launches a Free Scheduling Tool, Giving Everyone an AI Executive Assistant",
+    "url": "https://aithority.com/machine-learning/generative-ai/fireflies-launches-a-free-scheduling-tool-giving-everyone-an-ai-executive-assistant/",
+    "snippet": "# Fireflies Launches a Free Scheduling Tool, Giving Everyone an AI Executive Assistant\n\n By GlobeNewswire On Dec 11, 2026 \n\n#### Fred moves meetings, blocks off time, preps you before every call and can even take the call for you. Free on all plans today\n\nFireflies.ai launched Fireflies Scheduler, a free tool that gives anyone an AI executive assistant to book meetings and manage their calendar. A"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-12",
+    "topic": "product_releases",
+    "title": "JetBrains launches Air on iOS and Android to control its AI agents from your phone",
+    "url": "https://www.the-ai.news/en/jetbrains-air-ios-android-control-ai-agents-phone/",
+    "snippet": "# JetBrains launches Air on iOS and Android to control its AI agents from your phone\n\nDecember 11, 2026\n\nAI / news\n\nJetBrains has announced that its mobile application Air is now available on iOS and Android. Free of charge, it allows users to monitor and control AI agents running in the company\u2019s integrated development environments (IDEs) directly from a phone.\n\nJetBrains is a multinational softw"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-12",
+    "topic": "product_releases",
+    "title": "The self-motivated AI agent 'Claude Duet' has been officially released. It is a separate app from Claude, but they share memory and skills. - GIGAZINE",
+    "url": "https://gigazine.net/gsc_news/en/20261211-claude-duet/",
+    "snippet": "Dec 11, 2026 10:40:00\n\n# The self-motivated AI agent 'Claude Duet' has been officially released. It is a separate app from Claude, but they share memory and skills.\n\n Anthropic has officially released its AI agent, ' Claude Duet '. Claude Duet | Proactive AI agent for work \n\nhttps://claude.com/product/claude-duet Work has a new rhythm with Claude Duet | Claude by Anthropic https://claude.com/ja/re"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-12",
+    "topic": "ai_agents",
+    "title": "Unity: Bring your own harness | Sierra",
+    "url": "https://sierra.ai/blog/unity",
+    "snippet": "Sachi Shah\n\nDecember 11, 2026\n\n...\n\nWe built Unity so teams can work on a Sierra application from the harness of their choice. The agent edits the same configuration files that power the application\u2019s UI and API. So when it changes that returns policy, both reflect the new version.\n\n## Introducing Unity\n\nUnity lets people, software, and agents work with the same Sierra agent, each in the way that "
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-12",
+    "topic": "ai_agents",
+    "title": "Announcing Mastra Workers | Mastra Blog",
+    "url": "https://mastra.ai/blog/announcing-mastra-workers",
+    "snippet": "# Announcing Mastra Workers\n\nWorkflows and tool calls that survive network disruptions and server crashes.\n\nPaul Scanlon\u00b7\n\nDec 11, 2026\n\nOn this page\n\nYour workflows and tools can now use Mastra workers to handle tasks independently of your server's request-response cycle. Workers let you offload long-running jobs to a separate process, ensure in-flight work survives network disruptions and server"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-12",
+    "topic": "ai_agents",
+    "title": "Huawei Cloud launches AgentArts for building, running, and governing AI agents | AI Market Watch",
+    "url": "https://www.ai-market-watch.com/news/huawei-cloud-launches-agentarts-for-building-running-and-governing-ai-agents-5w1we6",
+    "snippet": "December 11, 2026\n\n# Huawei Cloud launches AgentArts for building, running, and governing AI agents\n\n## The AMW Read\n\n> Huawei's regional rollout is an incremental update for an established cloud provider and adds a production agent platform for enterprise and government buyers.\n\nHuawei Cloud launches AgentArts for building, running, and governing AI agents\n\nHuawei Cloud launched AgentArts at GITE"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-12",
+    "topic": "ai_agents",
+    "title": "Introducing Claude Managed Agents for Amazon Bedrock (preview) | Artificial Intelligence",
+    "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/",
+    "snippet": "by Dani Mitchell, Ayan Ray, Alfredo Castillo, Sofian Hamiti, Mike Schrag, and Nirmal Kumar on 11 DEC 2026 in Amazon Bedrock, Announcements, Intermediate (200) Permalink Share\n\n...\n\nOn December 1st we announced the preview of Claude Managed Agents for Amazon Bedrock. Amazon Bedrock customers can now build and run long-running autonomous agents, with AWS operating the service and processing the data"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-12",
+    "topic": "ai_agents",
+    "title": "aziro launches aziron bringing real execution to enterprise ai ag",
+    "url": "https://forpressrelease.com/forpressrelease/676576/21/aziro-launches-aziron-bringing-real-execution-to-enterprise-ai-agents",
+    "snippet": "# Aziro Launches Aziron, Bringing Real Execution to Enterprise AI Agents \n\n 2026-12-12 11:16:27 Technology \n\n Aziron is Aziro\u2019s enterprise agent execution platform for organizations that need AI to move beyond answers and complete governed work. It brings agents, workflows, documents, models, and enterprise tools into a single governed platform, helping teams move from a question to a predicted ou"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-12",
+    "topic": "ai_small_business",
+    "title": "Nomadian Shows Its AI Team at Work, From Gmail Replies to Contract Reviews",
+    "url": "https://www.prnewswire.com/news-releases/nomadian-shows-its-ai-team-at-work-from-gmail-replies-to-contract-reviews-302964956.html",
+    "snippet": "## News provided by\n\n...\n\nDec 11, 2026, 20:42 ET\n\nAhead of Nomadian's Dec. 15 U.S. beta, a new video shows how one instruction sets a 12-member AI team to work. Founders approve outgoing emails and calendar bookings.\n\nSEATTLE, Dec. 11, 2026 /PRNewswire/ -- Nomadian, an AI workforce platform for solopreneurs and small businesses, today released \"How Nomadian Works,\" a video showing how founders can"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-12",
+    "topic": "ai_small_business",
+    "title": "AI Agents for Small Business: 3 Practical Use Cases | TinyFish Blog",
+    "url": "https://www.tinyfish.ai/blog/ai-agents-for-small-business-use-cases",
+    "snippet": "AI agents help small businesses delegate repetitive tasks such as monitoring competitors, researching business opportunities, and finding potential customers without having to complete every step manually.\n\n...\n\n## Key Takeaways\n* AI agents and specialized AI tools help small businesses delegate repetitive online work.\n* TinyMonitor checks websites on a schedule and helps identify relevant changes"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-12",
+    "topic": "ai_small_business",
+    "title": "Hancom Takes on Single-Agent AI with \u2018Nomadian,\u2019 a 12-Member Virtual Workforce for Solopreneurs - Global Economic Times",
+    "url": "https://globaleconomictimes.kr/article/1065586967157733",
+    "snippet": "To prevent unintended external actions, Nomadian requires human ... Users can also customize workflows by approving Ara\u2019s operational notes, creating custom AI roles via text descriptions, and automating recurring schedules through a \"Routine\" feature."
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-12",
+    "topic": "ai_small_business",
+    "title": "SMB Leaders Say AI Helps Them Stay Competitive and Lean - Salesforce",
+    "url": "https://www.salesforce.com/in/news/stories/smb-ai-trends/",
+    "snippet": "## Key Takeaways\n\n- Agent adoption is hitting critical mass: Fifty percent of SMBs use AI agents today, and 94% expect to use them within two years.\n- AI extends lean teams, but SMBs still plan to hire: Ninety-four percent of SMB AI users say the technology extends their teams\u2019 capacity. However, 71% of SMBs with AI still plan to grow their teams.\n- Agent adoption outpaces in-house expertise: Fift"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-12",
+    "topic": "ai_labs",
+    "title": "Introducing GPT\u20116.3 Astra | OpenAI",
+    "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+    "snippet": "# GPT-6.3 Astra\n## Expanding what you can build with AI.\nWe\u2019re introducing GPT\u20116.3 Astra, our new flagship model for your hardest work. It\u2019s smarter, faster, and a better collaborator.\nGPT\u20116.3 Astra sets a new frontier across coding, visual design, and professional work. Together, these advances unlock the ability to build things end to end that no model could before. On Terminal-Bench 4.1, GPT\u20116."
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-12",
+    "topic": "ai_labs",
+    "title": "Easing Power Grid Congestion with CANOS-PST & CANOS-Switch \u2014 Google DeepMind",
+    "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+    "snippet": "December 11, 2026 Research\n\n# Easing power grid congestion\n\nThe Energy Grids Team\n\nIntroducing two new methods that help relieve power grid congestion in milliseconds\n\nToday, we introduce two new machine learning models, CANOS-PST and CANOS-Switch, that could help grid operators relieve power congestion in a fraction of the time traditional tools take. By finding smarter ways to route electricity "
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-12",
+    "topic": "ai_labs",
+    "title": "Lessons from a decade of health AI research",
+    "url": "https://blog.google/innovation-and-ai/technology/health/10-years-health-ai-research/",
+    "snippet": "# 10 years of showing our work in health and AI\n\nDec 11, 2026\n\n Ten years after our landmark JAMA paper on detecting diabetic retinopathy, we look back at a decade of peer-reviewed health AI research \u2014 and why building safe ways to test technology matters even more for the decade ahead. \n\nDr. Michael Howell\n\nChief Health Officer\n\nYossi Matias\n\nVP & GM, Google Research\n\n \n\nWe're marking 10 years of"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-12",
+    "topic": "ai_labs",
+    "title": "Inside Anthropic \\ Episode 2 \\ Anthropic",
+    "url": "https://www.anthropic.com/podcast/what-could-ai-help-us-discover",
+    "snippet": "Episode 02 December 11, 2026\n\n# What could AI help us discover?\n\n## Overview\n\nCould AI compress a century of scientific progress into a decade? Meet the scientists trying to make that happen, and hear the story behind one of their first findings.\n\nWith Alex Albert, Stuart Ritchie, Eric Kauderer-Abrams, Nick Perry, Matt Durrant, Peter Yoon, and Emmanuel Ameisen\n\n...\n\nSo Matt and a few folks on his "
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-12",
+    "topic": "ai_labs",
+    "title": "Anthropic delays Claude training by six weeks | TLDR",
+    "url": "https://tldr.tech/story/b57347ca-6375-41f3-8c18-7fa292bb9757",
+    "snippet": "AI labs are releasing new models in weeks rather than months as automated research speeds up development, Axios reports. Anthropic says Claude now writes more than 90% of the code changes merged into its core codebase. The company also said it would delay training its next model by at least six weeks, until January."
   }
 ]
