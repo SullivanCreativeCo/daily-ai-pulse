@@ -9,9 +9,15 @@ import datetime as dt
 import json
 import os
 import re
+import socket
 import sys
 from pathlib import Path
 from zoneinfo import ZoneInfo
+
+# Global network timeout: the 2026-07-16 run hung for 6 hours on a stalled
+# read after a members-only YouTube probe. yt-dlp also gets an explicit
+# socket_timeout in youtube_lister.py.
+socket.setdefaulttimeout(60)
 
 # Allow `python scripts/harvest.py` from repo root
 sys.path.insert(0, str(Path(__file__).parent))
@@ -31,7 +37,8 @@ SITE = ROOT / "site"
 ARCHIVE_JSON = SITE / "archive.json"
 
 # Sidecar JSON consumed by the KeegsOS Command Center dashboard.
-KEEGSOS_PULSE_JSON = Path.home() / "Desktop/KeegsOS/workspace/command-center/pulse-today.json"
+# The command-center path is a symlink to this.
+KEEGSOS_PULSE_JSON = ROOT / "out" / "pulse-today.json"
 
 # Local timezone. The launchd job fires at 8am ET; we date the pulse by local
 # day so the dashboard's "is this today's pulse?" check lines up with Keegan's day.

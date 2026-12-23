@@ -4,10 +4,11 @@
 
 set -uo pipefail
 
-REPO="/Users/sullivancreativeco./Projects/daily-ai-pulse"
+REPO="/Users/sullivancreativeco./Workspace/code/keegsos/daily-ai-pulse"
 LOG="$HOME/Library/Logs/daily-ai-pulse.log"
-HEALTH="$HOME/Desktop/KeegsOS/workspace/command-center/pulse-health.json"
-PULSE="$HOME/Desktop/KeegsOS/workspace/command-center/pulse-today.json"
+# The KeegsOS command-center paths are symlinks to these files.
+HEALTH="$HOME/Workspace/code/keegsos/daily-ai-pulse/out/pulse-health.json"
+PULSE="$HOME/Workspace/code/keegsos/daily-ai-pulse/out/pulse-today.json"
 
 mkdir -p "$(dirname "$LOG")"
 
@@ -40,10 +41,10 @@ EOF
   # Pull latest in case GH Actions or another machine pushed
   git pull --ff-only origin main || echo "warn: git pull failed (continuing)"
 
-  # Activate venv, then run harvest
-  source .venv/bin/activate
+  # Call the project's own python by path. Activating the venv breaks when the folder moves.
+  PY="$REPO/.venv/bin/python"
 
-  if ! python scripts/harvest.py; then
+  if ! "$PY" scripts/harvest.py; then
     echo "FATAL: harvest.py exited non-zero"
     write_health "false" "error" "harvest.py exited non-zero"
     notify "Harvest failed this morning. Pulse not refreshed."
@@ -53,7 +54,7 @@ EOF
   # Harvest succeeded at the process level. Read the status it recorded in the
   # sidecar: "tombstone" (no fresh inputs) or "error" (synthesis failed) both mean
   # the pulse is degraded even though the script didn't crash, so flag them.
-  PULSE_STATUS="$(python -c "import json,sys; print(json.load(open('$PULSE')).get('status','ok'))" 2>/dev/null || echo "unknown")"
+  PULSE_STATUS="$("$PY" -c "import json,sys; print(json.load(open('$PULSE')).get('status','ok'))" 2>/dev/null || echo "unknown")"
   case "$PULSE_STATUS" in
     ok)
       write_health "true" "ok" "pulse refreshed" ;;

@@ -25,6 +25,7 @@ def published_within_days(video_id: str, days: int) -> bool:
     opts = {
         "skip_download": True,
         "quiet": True,
+        "socket_timeout": 30,
         "no_warnings": True,
         "nocheckcertificate": True,
     }
@@ -75,6 +76,7 @@ def list_recent(url: str, max: int = 5, exclude_ids: Iterable[str] | None = None
         "extract_flat": True,
         "skip_download": True,
         "quiet": True,
+        "socket_timeout": 30,
         "no_warnings": True,
         "nocheckcertificate": True,
         "playlistend": max * 3,  # over-fetch in case some are filtered
