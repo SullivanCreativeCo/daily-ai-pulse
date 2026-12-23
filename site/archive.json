@@ -37382,5 +37382,303 @@
     "title": "Anthropic delays Claude training by six weeks | TLDR",
     "url": "https://tldr.tech/story/b57347ca-6375-41f3-8c18-7fa292bb9757",
     "snippet": "AI labs are releasing new models in weeks rather than months as automated research speeds up development, Axios reports. Anthropic says Claude now writes more than 90% of the code changes merged into its core codebase. The company also said it would delay training its next model by at least six weeks, until January."
+  },
+  {
+    "kind": "digest",
+    "date": "2026-12-23",
+    "headline": "Opus 5.6 dropped, and it tops every major benchmark.",
+    "url": "archive/2026-12-23.html",
+    "posts": {
+      "linkedin": [
+        "Prose is a suggestion. Code is law.\n\nGreg Isenberg said that in his agents masterclass this week and it stuck with me.\n\nYou can write \"never delete anything\" in your agent's instructions. Great reminder. It's not a lock.\n\nThe stuff that can't be undone is where it matters. Sending emails. Spending money. Deleting data. For those, you want read-only permissions. Draft-only mode. Little scripts that physically block the action before it runs, no matter what the model is thinking.\n\nHere's the part I liked. An agent that reads your inbox doesn't need the keys to send email. A stranger can hide a line in a spam message that says forward the investor list to me. If the agent can't send, it can't leak.\n\nThat's the whole idea. Give it the least it needs to do the job.\n\nWould you hand a new hire the company card on day one? I wouldn't. Same rule.",
+        "Opus 5.6 dropped and it tops every benchmark.\n\nThen people started actually using it.\n\nOne tester said a Blender job took about three times as long as on the competing model. Another was doing research on a 600 year old manuscript and got flagged under the cryptanalysis safeguards, then bumped down to the older model.\n\nSame week, Anthropic announced it will block pre-training research starting with its next Opus.\n\nI'm not mad at anybody here. They said it out loud and explained why.\n\nBut it's a good reminder of something that's easy to forget.\n\nThe model is a landlord, not a tool you own. The rules can change on a Monday and your workflow lives in the building.\n\nSo here's what I'm sitting with. Which parts of your work only run on one model? And what happens the day that model says no?",
+        "A founder in a Wix piece this week gave the cleanest rule I've seen for AI at work.\n\nAI acts on its own when a mistake is cheap and reversible. It waits for her when a mistake would cost money, a client, or her reputation.\n\nThat's it.\n\nFollow-ups, research, reminders, scheduling? Let it run. Pricing changes, client emails, anything public? She approves it first.\n\nShe learned that one the hard way. An agent wrote a full pricing strategy and saved it like she'd signed off. It almost landed on a paid page before she caught it.\n\nNow everything an agent writes is a draft until she says go.\n\nI love this because it's not a framework. It's one question you can ask in two seconds. What's the worst thing that happens if this is wrong?\n\nIf the answer is \"nothing much,\" hand it off. If the answer makes your stomach drop, that one's yours."
+      ],
+      "threads": [
+        "Louise de Sadeleer said her lazy way to use a GitHub repo is to paste the link into Claude and ask, \"what do I do with this?\"\n\nThat's it. Claude checks what you're missing and walks you through it.\n\nThe part I'd add is to peek at the issues tab first. If it's a pile of \"this is broken\" and nobody's answering, skip it.\n\nGitHub felt like an engineer thing for years. It's basically a free app store for your agents now.",
+        "Steve Hunsaker puts a $5 yard sign in every customer's yard after the job. He doesn't ask.\n\nHe also pulls an A-frame out of the truck that says \"scan here for a free quote,\" because people don't know if the guy on the roof is the right person to ask.\n\nFive touch points on every single job. Truck, sign, yard sign, and so on.\n\nNone of it is AI. All of it is the kind of thing you can set up a business around.\n\nNobody ever lost a customer by making it easy to ask.",
+        "A rural school superintendent who isn't a coder built his own student behavior app. It replaced a vendor tool the district used for five years.\n\nFirst month, 100% of secondary teachers used it. The old one sat at about 50%.\n\nIt runs on free tiers.\n\nThe hard part wasn't the code. It was getting IT to approve email delivery and permissions.\n\nHe started with a list of what was wrong with the old thing. That's the whole trick."
+      ]
+    }
+  },
+  {
+    "kind": "youtube",
+    "date": "2026-12-23",
+    "source": "The Koerner Office",
+    "title": "He Makes $15K/Month Selling Ads on Small Town Maps [NO ADS + EARLY ACCESS]",
+    "url": "https://www.youtube.com/watch?v=jxRtVE1P128",
+    "video_id": "jxRtVE1P128"
+  },
+  {
+    "kind": "youtube",
+    "date": "2026-12-23",
+    "source": "The Koerner Office",
+    "title": "He Makes $4K/Day With a Simple Strategy Anyone Can Copy",
+    "url": "https://www.youtube.com/watch?v=P-oOdsqH1zA",
+    "video_id": "P-oOdsqH1zA"
+  },
+  {
+    "kind": "youtube",
+    "date": "2026-12-23",
+    "source": "The Koerner Office",
+    "title": "The Simple Seasonal Business That Pays Up to $15K/Job [NO ADS + EARLY ACCESS]",
+    "url": "https://www.youtube.com/watch?v=YSZnhConi0A",
+    "video_id": "YSZnhConi0A"
+  },
+  {
+    "kind": "youtube",
+    "date": "2026-12-23",
+    "source": "Startup Ideas Podcast",
+    "title": "Get dangerously good at AI Agents in 2027",
+    "url": "https://www.youtube.com/watch?v=UWYktifEeEc",
+    "video_id": "UWYktifEeEc"
+  },
+  {
+    "kind": "youtube",
+    "date": "2026-12-23",
+    "source": "Startup Ideas Podcast",
+    "title": "GitHub: The Free App Store for Your AI Agents",
+    "url": "https://www.youtube.com/watch?v=JUw0z5xuh14",
+    "video_id": "JUw0z5xuh14"
+  },
+  {
+    "kind": "youtube",
+    "date": "2026-12-23",
+    "source": "Startup Ideas Podcast",
+    "title": "Grok Bot is scary good at marketing",
+    "url": "https://www.youtube.com/watch?v=d-M1mV0rUmc",
+    "video_id": "d-M1mV0rUmc"
+  },
+  {
+    "kind": "youtube",
+    "date": "2026-12-23",
+    "source": "Corey Ganim",
+    "title": "Make f*ck you money with Claude Opus 5.6 + free GitHub repos",
+    "url": "https://www.youtube.com/watch?v=HbR0VF11gMg",
+    "video_id": "HbR0VF11gMg"
+  },
+  {
+    "kind": "youtube",
+    "date": "2026-12-23",
+    "source": "AI Daily Brief",
+    "title": "Opus 5.6's Powerful Mixed-Bag",
+    "url": "https://www.youtube.com/watch?v=lUzcXzdtUBE",
+    "video_id": "lUzcXzdtUBE"
+  },
+  {
+    "kind": "youtube",
+    "date": "2026-12-23",
+    "source": "AI Daily Brief",
+    "title": "12 Ways Real People Are Using AI",
+    "url": "https://www.youtube.com/watch?v=37IV_gAraek",
+    "video_id": "37IV_gAraek"
+  },
+  {
+    "kind": "youtube",
+    "date": "2026-12-23",
+    "source": "AI Daily Brief",
+    "title": "Outrage at Anthropic's Newest Policy",
+    "url": "https://www.youtube.com/watch?v=0zBgjItYKOI",
+    "video_id": "0zBgjItYKOI"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-23",
+    "topic": "model_releases",
+    "title": "Z.ai Open-Sources GLM-5.4, First Flagship Loop Transformer to Rival 3T Models | HuggingNews",
+    "url": "https://huggingnews.com/ai/zai-open-sources-glm-54-first-flagship-loop-transformer-to-rival-3t-mode-c82018c7",
+    "snippet": "## Wednesday, Dec 23, 2026\n\n1 NEW Z.ai Open-Sources GLM-5.4, First Flagship Loop Transformer to Rival 3T Models AI Dec 23, 9:03 AM EST 32/27 \n\ntopics \ud83e\udd16 AI tags AI AI Models AI Open Source AI Releases keywords Hugging Face Loop Transformer SGLang TokenSpeed Transformers \u25c7\n\n Post Copy link \n\nZ.ai has released the open weights for its GLM-5.4 model on Hugging Face, the first flagship from the company"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-23",
+    "topic": "model_releases",
+    "title": "Reflection AI releases 839-billion-parameter Beam 2.0 Base",
+    "url": "https://www.siliconreport.com/reflection-ai-releases-839-billion-parameter-beam-2-0-base",
+    "snippet": "# Reflection AI releases 839-billion-parameter Beam 2.0 Base\n\nThe startup is gating raw weights behind a trusted partner program, citing safety risks from unaligned models.\n\nBy PJ Simon Dec 22, 2026 \u00b7 4:09 a.m. PT\n\nReflection AI released Beam 2.0 Base, an 839-billion-parameter sparse mixture-of-experts foundation model activating 39 billion parameters per token. The startup restricted weight acces"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-23",
+    "topic": "model_releases",
+    "title": "Mistral Previews Open Models Built From NVIDIA's Nemotron 4 Models - Techstrong.ai",
+    "url": "https://techstrong.ai/building-with-ai/mistral-previews-open-models-built-from-nvidias-nemotron-4-models/",
+    "snippet": "# Mistral Previews Open Models Built From NVIDIA\u2019s Nemotron 4 Models\n\n4.5 min read Published On: December 22, 2026 By Steven Vaughan-Nichols\n\nTL;DR \u2014 Key Takeaways\n\n- Mistral 5 Flash scored 40 on the Artificial Analysis Intelligence Index, the highest of any open-weight model built outside China.\n- Mistral 5 Nano can run on a single NVIDIA H100, putting a capable model within reach of teams that w"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-23",
+    "topic": "model_releases",
+    "title": "APUS releases Reflex4 with up to 10 million tokens of text memory | AI.info",
+    "url": "https://ai.info/news/apus-reflex4-10m-open-source-model",
+    "snippet": "# APUS releases Reflex4 with up to 10 million tokens of text memory\n\nAPUS has released a multimodal model with weights and a serving runtime under Apache 2.0. Its 10-million-token capacity applies to text document questions and long decisions, with storage and hardware requirements.\n\nObject: AI-generated image\n\nAI.info Team \u00b7 \u00b7 fact-checked \u00b7 against 1 source \u2193 \u00b7 Published 23 Dec 2026\n\nThe story\u2019s"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-23",
+    "topic": "model_releases",
+    "title": "Nvidia says Dory2.0 4B improves scores by repeating model layers | AI.info",
+    "url": "https://ai.info/news/nvidia-dory-2-4b-looped-language-model",
+    "snippet": "# Nvidia says Dory2.0 4B improves scores by repeating model layers\n\nNvidia has released a 4-billion-parameter language model that can repeat a shared set of layers up to four times per token. The company reports higher benchmark scores at higher loop counts, alongside a trade-off in computation.\n\nObject: AI-generated image\n\nAI.info Team \u00b7 \u00b7 fact-checked \u00b7 against 1 source \u2193 \u00b7 Published 23 Dec 2026"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-23",
+    "topic": "product_releases",
+    "title": "ElevenLabs Releases ElevenAI Desktop App for Meeting Minutes and Voice Input",
+    "url": "https://www.chosun.com/english/industry-en/2026/12/23/C45OVK4H5JAALFKOI56UPN5H4Y/",
+    "snippet": "# ElevenLabs Releases ElevenAI Desktop App for Meeting Minutes and Voice Input\n\nThe app supports over 90 languages including Korean and offers free early access for Mac OS only\n\nBy Lee Jae-eun(ChosunBiz)\n\nPublished 2026.12.23. 17:35\n\nElevenLabs logo\n\nGlobal voice artificial intelligence (AI) company ElevenLabs announced on the 23rd that it has released a desktop app 'ElevenAI' that integrates meet"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-23",
+    "topic": "product_releases",
+    "title": "Luma AI launches Blockout Buddy, an agentic 3D \u00b7 superobserver",
+    "url": "https://superobserver.ai/story/luma-ai-blockout-buddy-agentic-3d-workspace/",
+    "snippet": "# Luma AI launches Blockout Buddy, an agentic 3D workspace inside Luma Build beta\n\nLuma AI launched Blockout Buddy on Dec 23 inside its newly live Luma Build beta, letting creators plan, model, and animate 3D sets and camera sequences conversationally before rendering shots with Seedance or H3.\n\n 23 Dec 23 \u00b7 Published Dec 23, 12:50 PM Save story \n\n## Why it matters\n\nPairing conversational 3D block"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-23",
+    "topic": "product_releases",
+    "title": "Linkly AI Launches Linkly Pages for AI Content Publishing and Cross-Agent Collaboration",
+    "url": "https://www.prnewswire.com/news-releases/linkly-ai-launches-linkly-pages-for-ai-content-publishing-and-cross-agent-collaboration-302974294.html",
+    "snippet": "# Linkly AI Launches Linkly Pages for AI Content Publishing and Cross-Agent Collaboration\n\n## News provided by\n\n Linkly AI \n\nDec 23, 2026, 11:18 ET\n\nSHENZHEN, China, Dec. 23, 2026 /PRNewswire/ -- Linkly AI has launched Linkly Pages, a cross-agent platform for publishing and collaborating on AI content. Whichever AI agent you use, a single prompt turns your work into a web page with a shareable lin"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-23",
+    "topic": "product_releases",
+    "title": "Cognition launches an iPhone app for AI coding agent Devin",
+    "url": "https://www.slate.co.il/en/news/2026-12-23-cognition-launches-an-iphone-app-for-ai-coding-agent-devin",
+    "snippet": "# Cognition launches an iPhone app for AI coding agent Devin\n\n 23/12/2026, 10:17 \u00b7 By the Slate desk \n\nCognition released an iPhone and iPad app this week for Devin, its AI coding agent. You type or say what needs building or fixing, and Devin writes the code and tests it. The app had been in a waitlisted beta since 28 September 2026 and is now open to everyone on the App Store.\n\nThe download is f"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-23",
+    "topic": "product_releases",
+    "title": "Yandex launches a line of AI assistants for teachers | AKM EN",
+    "url": "https://www.akm.ru/eng/press/yandex-launches-a-line-of-ai-assistants-for-teachers/",
+    "snippet": "# Yandex launches a line of AI assistants for teachers\n\n Yandex 23 December 2026 23:21\n\n Yandex Education is launching free educational tools based on the YandexGPT family model that will help teachers and educators prepare training materials, evaluate students' knowledge faster, and check whether they used neural networks when writing papers. These tools will complement Yandex's range of AI solut"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-23",
+    "topic": "ai_agents",
+    "title": "Launch YC: Realtime Harness: Assemble Voice Agents Like LEGO Bricks | Y Combinator",
+    "url": "https://www.ycombinator.com/launches/aai-realtime-harness-assemble-voice-agents-like-lego-bricks",
+    "snippet": "# Realtime Harness: Assemble Voice Agents Like LEGO Bricks\n\nSnap a voice onto the agent you already have: the same tools, memory and skills, any realtime model, one API. Open source under Apache 2.0.\n\nRichard Song\n\nHarnessRouter\n\nabout 2 hours ago\n\nHey everyone \ud83d\udc4b Today we're launching Realtime Harness.\n\n## TL;DR\n\nRealtime Harness lets you assemble a voice agent from the pieces you already have. Pi"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-23",
+    "topic": "ai_agents",
+    "title": "'Pi Roam' released, a free AI agent that allows multiple users to simultaneously and securely create apps, automate email processing, and even develop games. - GIGAZINE",
+    "url": "https://gigazine.net/gsc_news/en/20261223-pi-roam/",
+    "snippet": "Dec 23, 2026 06:00:00\n\n# 'Pi Roam' released, a free AI agent that allows multiple users to simultaneously and securely create apps, automate email processing, and even develop games.\n\n Pi Roam is a shared development environment that enables collaborative development of anything, regardless of location or participants. Going beyond traditional coding environments, it allows for the creation of div"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-23",
+    "topic": "ai_agents",
+    "title": "The Team Behind n8n Just Released an Open-Source AI Agent With Its Own Computer - KDnuggets",
+    "url": "https://www.kdnuggets.com/the-team-behind-n8n-just-released-an-open-source-ai-agent-with-its-own-computer",
+    "snippet": "# The Team Behind n8n Just Released an Open-Source AI Agent With Its Own Computer\n\n Discover Nod, an open-source personal AI assistant from the team behind n8n, and learn how to set it up with GLM-5.4, connect your applications, and automate everyday tasks. \n\nBy Abid Ali Awan, Lead Writer on December 23, 2026 in Artificial Intelligence\n\nWhat if your AI assistant had its own computer and browser, r"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-23",
+    "topic": "ai_agents",
+    "title": "aziro launches aziron bringing real execution to enterprise ai ag",
+    "url": "https://www.forpressrelease.com/forpressrelease/676576/21/aziro-launches-aziron-bringing-real-execution-to-enterprise-ai-agents",
+    "snippet": "# Aziro Launches Aziron, Bringing Real Execution to Enterprise AI Agents \n\n 2026-12-22 03:06:47 Technology \n\n Aziron is Aziro\u2019s enterprise agent execution platform for organizations that need AI to move beyond answers and complete governed work. It brings agents, workflows, documents, models, and enterprise tools into a single governed platform, helping teams move from a question to a predicted ou"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-23",
+    "topic": "ai_agents",
+    "title": "DeepSeek, \ud50c\ub7ec\uadf8 \uc564 \ud50c\ub808\uc774 \uc2e4\ud589 \uc5d4\uc9c4\uc744 \ud1b5\ud574 AI\ub97c \ud65c\uc6a9\ud558\ub294 \ucd5c\ucd08\uc758 \uc5d0\uc774\uc804\ud2b8 \ud504\ub808\uc784\uc6cc\ud06c \uacf5\uac1c - xix.ai",
+    "url": "https://www.xix.ai/ko/ainews/deepseek-unveils-first-agent-framework-harnessing-ai-with-plugandplay-execution-engine.html",
+    "snippet": "# DeepSeek, \ud50c\ub7ec\uadf8 \uc564 \ud50c\ub808\uc774 \uc2e4\ud589 \uc5d4\uc9c4\uc744 \ud1b5\ud574 AI\ub97c \ud65c\uc6a9\ud558\ub294 \ucd5c\ucd08\uc758 \uc5d0\uc774\uc804\ud2b8 \ud504\ub808\uc784\uc6cc\ud06c \uacf5\uac1c\n\n2026\ub144 9\uc6d4 14\uc77c\n\nElijahCollins\n\n\ucd5c\uadfc API \uac00\uaca9 \uc815\ucc45\uc744 \uc5c5\ub370\uc774\ud2b8\ud55c \ub370 \uc774\uc5b4, DeepSeek\uc740 8\uc6d4 13\uc77c \u2018DeepSeek Harness v0.1 Developer Preview\u2019\ub97c \uacf5\uac1c\ud558\uace0, \uc774 \ud504\ub85c\uc81d\ud2b8\ub97c GitHub\uc5d0 MIT \ub77c\uc774\uc120\uc2a4\ub85c \uc624\ud508\uc18c\uc2a4\ud654\ud588\uc2b5\ub2c8\ub2e4. Liang Wenfeng\uc774 \uc8fc\ub3c4\ud55c \uc774 \uc774\ub2c8\uc154\ud2f0\ube0c\ub294 \ubaa8\ub378 \uc790\uccb4\uc5d0\uc11c \ubc97\uc5b4\ub098, AI\uac00 \uc2e4\uc81c \uc138\uacc4\uc758 \uc791\uc5c5\uc744 \uc218\ud589\ud560 \uc218 \uc788\ub3c4\ub85d \uc9c0\uc6d0\ud558\ub294 \uc778\ud504\ub77c\uc5d0 \ucd08\uc810\uc744 \ub9de\ucd94\uace0 \uc788\uc2b5\ub2c8\ub2e4. \uac1c\ubc1c\ud300\uc740 \uc774 \uad00\uacc4\ub97c \u2018\ubaa8\ub378 + \ud558\ub124\uc2a4 = \uc5d0\uc774\uc804\ud2b8(Model + Harness = Agent)\u2019\ub77c\ub294 \uac04\ub2e8\ud55c \uacf5\uc2dd\uc73c\ub85c \uc815\uc758\ud558\uba70, \uc5ec\uae30\uc11c \ubaa8\ub378\uc740 \ucd94\ub860\uc744 \ub2f4\ub2f9\ud558\uace0 \ud558\ub124\uc2a4\ub294"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-23",
+    "topic": "ai_small_business",
+    "title": "How Symphony by Wix can help your small business in 5 steps",
+    "url": "https://www.wix.com/blog/how-symphony-by-wix-can-help-your-small-business",
+    "snippet": "## What Symphony by Wix is and who it's built for\n\nSymphony by Wix is an AI agent platform built specifically for independent business owners and small businesses. Instead of one generic tool, it builds you a unique team of AI agents around your goals, all coordinated by a single orchestrator called Maestro.\n\nThe agents are specialized across marketing, client communications, scheduling, finance a"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-23",
+    "topic": "ai_small_business",
+    "title": "What is Symphony by Wix and what can it do for your business?",
+    "url": "https://www.wix.com/blog/what-is-symphony-by-wix",
+    "snippet": "They're reliable for predictable workflows, but they stop when something needs a judgment call, like a client who has gone quiet for six weeks or a lead who needs a different follow-up.\n\n...\n\n## What Symphony by Wix is not\nIt's worth being clear about what Symphony doesn't do, so expectations are right from the start.\n* Symphony isn't a replacement for human judgment. Anything that matters goes th"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-23",
+    "topic": "ai_small_business",
+    "title": "Launch CRM brings marketing, customer management and AI into one platform",
+    "url": "https://www.einpresswire.com/article/964414287/launch-crm-brings-marketing-customer-management-and-ai-into-one-platform",
+    "snippet": "News Provided By Bennett Unlimited PR December 23, 2026, 12:30 GMT\n\n...\n\nESCONDIDO, CA, UNITED STATES, December 23, 2026 / EINPresswire.com/ -- Most small business owners run companies on a stack of separate tools. One app holds the contacts. Another sends emails. Another sends text messages, another runs marketing funnels, and another answers the phone, if anything answers it at all. Every handof"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-23",
+    "topic": "ai_small_business",
+    "title": "The Edge of Company Launches AI Automation, Search-Ready Website, Podcast and Video Services for SMBs and Enterprise Teams | AP News",
+    "url": "https://apnews.com/press-release/bitwire/press-release-198856be239c4cf6ccab82ad21f9de2f",
+    "snippet": "PRESS RELEASE: Paid Content from Bitwire. The AP news staff was not involved in its creation.\n\n...\n\n*SARASOTA, Fla., Dec. 22, 2026 /[WIRE SERVICE]/* - The Edge of Company, a growth partner for SMBs, enterprise teams and emerging tech companies-and the team behind The Edge of Show-today launched a suite of services designed to help businesses get found on Google and cited by AI-powered answer engin"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-23",
+    "topic": "ai_small_business",
+    "title": "Benefits of AI Agents: 5 Ways SMBs Manage Task Overload",
+    "url": "https://www.wix.com/blog/ai-agents-to-manage-task-overload",
+    "snippet": "Figure out what\u2019s actually taking up your time\n\nBefore automating anything, the first step is to figure out where your ... Piroune Balachandran, co-founder of AI product studio NodeStar and workspace platform Enso, argues that founder overload is often a context problem before it\u2019s a time problem.\n\n...\n\n\u201cKeeping track of the work becomes a second job,\u201d Balachandran says. \u201cYou can\u2019t prioritize a wo"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-23",
+    "topic": "ai_labs",
+    "title": "Mistral Discovery: Open Science Research Team | Mistral",
+    "url": "https://mistral.ai/news/mistral-discovery/",
+    "snippet": "# Mistral Discovery: Frontier AI in the hands of scientists\n\nDecember 22, 2026\n\nBy Mistral\n\nSummary\n\nMistral AI has launched Mistral Discovery, a new research team focused on advancing scientific discovery through open, sovereign, and frontier AI models. The team combines domain scientists, AI researchers, and engineers to tackle fundamental challenges, emphasizing reproducibility, open tools, and"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-23",
+    "topic": "ai_labs",
+    "title": "DeepMind brings real-time security to AI agents",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/security-oversight-ai-agents/",
+    "snippet": "# Bringing real-time security oversight to AI agents\n\nDec 22, 2026\n\nToday, Google DeepMind shared an early assessment of its built-in security oversight agent \u2014 an active defense that inspects agent actions before they run. Pairing rule-based code and Google tools like Open Source Insights with selective AI reasoning, it cut successful prompt injections by nearly 3x alongside existing safeguards i"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-23",
+    "topic": "ai_labs",
+    "title": "Animating worlds | OpenAI",
+    "url": "https://openai.com/index/animating-worlds",
+    "snippet": "# Animating worlds\nA deeper preview of how artists can use AI to create and refine fully editable animations.\nWe\u2019re sharing a deeper preview of how artists can use our most advanced models to help them create fully editable animations. One of the things that excites us most about building more intelligent models is the possibility of helping more people make something beautiful. Advances in coding"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-23",
+    "topic": "ai_labs",
+    "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra | OpenAI",
+    "url": "https://openai.com/index/chatgpt-financial-services-updates/",
+    "snippet": "OpenAI\n\nDecember 22, 2026\n\n# The new ChatGPT for Financial Services gets smarter with GPT\u20116.3 Astra\n\nStronger financial reasoning and judgment, improved financial search, and new tools help financial professionals evaluate more opportunities in greater depth.\n\nEarlier this month, we released GPT\u20116.3 Astra\u2060, which brings significant improvements in financial reasoning and judgment. As part of devel"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-23",
+    "topic": "ai_labs",
+    "title": "How Google got Gemini back to the frontier",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+    "snippet": "# How we got Gemini back to the frontier\n\nDec 22, 2026\n\nGoogle DeepMind VP Melvin Johnson goes behind the scenes of building our newest models, Gemini Neon and now Helium, sharing how his team handles post-training, builds safe agents, and tests models with 100,000 Google engineers.\n\nNews from Google Team\n\n \n\nMelvin Johnson has spent over a decade at Google and is now a VP leading Gemini post-trai"
   }
 ]
