@@ -37680,5 +37680,175 @@
     "title": "How Google got Gemini back to the frontier",
     "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
     "snippet": "# How we got Gemini back to the frontier\n\nDec 22, 2026\n\nGoogle DeepMind VP Melvin Johnson goes behind the scenes of building our newest models, Gemini Neon and now Helium, sharing how his team handles post-training, builds safe agents, and tests models with 100,000 Google engineers.\n\nNews from Google Team\n\n \n\nMelvin Johnson has spent over a decade at Google and is now a VP leading Gemini post-trai"
+  },
+  {
+    "kind": "digest",
+    "date": "2026-12-24",
+    "headline": "Anthropic pointed a swarm of Claude agents at raw DNA and got tens of thousands of research ideas back.",
+    "url": "archive/2026-12-24.html",
+    "posts": {
+      "linkedin": [
+        "Anthropic pointed a swarm of agents at raw DNA and got tens of thousands of research ideas back.\n\nThey narrowed it to 270 conjectures. Four have early lab support.\n\nSkeptics call that a 99.99% noise machine.\n\nI see something else. Ideas aren't the scarce thing anymore. Checking them is.\n\nThat's true outside biology too. Anybody can ask AI for 50 business ideas before lunch. Almost nobody tests one.\n\nThe person who builds the checking step wins. A cheap way to find out if the idea is true.\n\nWould someone pay for this? I think someone would pay for that.\n\nWhere's the checking step in your work?",
+        "A guy makes about $15K a month selling ads on a cartoon map of small towns.\n\nLocal shops pay around $500 to be on it. About 120 say yes. They pay before he prints a thing.\n\nThe move that makes it work is the chamber of commerce. He brands the map with their logo and gives them $50 for every member who signs up.\n\nEveryone's incentives line up. That's it.\n\nNow think about what AI does for a business like that. Map art, ad copy, shop follow-ups. All the stuff that eats his time.\n\nThe idea isn't new. The weight coming off it is.\n\nWhat's a boring business near you that AI could make lighter?",
+        "Pi Roam just shipped as a public alpha. It's a multiplayer agent harness. Cool idea.\n\nThen the fine print. No sandboxing. Shell commands run with your full user permissions.\n\nSo don't connect it to production secrets. Yet.\n\nI keep seeing this. The tool is exciting, the access is huge, and the guardrails come later.\n\nThat's fine for an alpha. It's not fine if you skip reading the warning.\n\nBaby bird has gotta jump, sure. But maybe check how high the nest is first.\n\nWhat's the most access you've given an agent?"
+      ],
+      "threads": [
+        "Anthropic got tens of thousands of research ideas out of agents reading raw DNA.\n\nFour have early lab support.\n\nSkeptics call it noise. I call it a new problem.\n\nIdeas are cheap now. Checking them is the work.\n\nYour ideas aren't bad ideas. They're just not finished ideas.",
+        "Two new tools just learned to use your screen like a person.\n\nHover on Mac. Agentlas on your phone. They click, type, tap.\n\nNo API needed. That's the part I like.\n\nA lot of small businesses run on old software with zero integrations. An agent that just looks at the screen gets around that.\n\nBoth hand control back before payments. Good.",
+        "Spot checks on AI-generated math libraries found roughly 1% with a critical or major error.\n\nThat's math. The stuff that's supposed to be provable.\n\nSo when someone says \"the AI checked it,\" ask who checked the AI.\n\nWe're all just figuring this out as we go."
+      ]
+    }
+  },
+  {
+    "kind": "youtube",
+    "date": "2026-12-24",
+    "source": "The Koerner Office",
+    "title": "Local Shops Pay Him to Be on This Map ($15K/Month)",
+    "url": "https://www.youtube.com/watch?v=f7C91HHCaWg",
+    "video_id": "f7C91HHCaWg"
+  },
+  {
+    "kind": "youtube",
+    "date": "2026-12-24",
+    "source": "AI Daily Brief",
+    "title": "How AI Acceleration Heals the World",
+    "url": "https://www.youtube.com/watch?v=36pzvQzuV1k",
+    "video_id": "36pzvQzuV1k"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-24",
+    "topic": "model_releases",
+    "title": "Reflection AI Releases Beam 2.0 Base For Vetted Enterprise Access - Dataconomy",
+    "url": "https://dataconomy.com/2026/12/23/reflection-ai-releases-beam-20-base-for-vetted-enterprise/",
+    "snippet": "# Reflection AI releases Beam 2.0 Base for vetted enterprise access\n\n by Editorial Team December 23, 2026 in Artificial Intelligence, News \n\nReflection AI released Beam 2.0 Base, an 839-billion-parameter foundation model available to vetted organizations through its Trusted Access Program.\n\nThe sparse mixture-of-experts model activates 39 billion parameters per token and delivers twice the pretrai"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-24",
+    "topic": "model_releases",
+    "title": "Z.ai Releases 750B Open-Weight GLM-5.4 Foundation Model | AIFOD",
+    "url": "https://af.net/realtime/z-ai-releases-750b-open-weight-glm-5-4-foundation-model/",
+    "snippet": "Dec 24, 2026 No. 14708 \n\nChina United States Japan\n\n# Z.ai Releases 750B Open-Weight GLM-5.4 Foundation Model \n\n GIGAZINE Published Dec 24, 2026 \n\n Chinese artificial intelligence company Z.ai has released the open weights for its flagship foundation model, GLM-5.4, making it available on platforms including Hugging Face. The 750-billion-parameter model uses a novel 'Loop Transformer' architecture"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-24",
+    "topic": "model_releases",
+    "title": "Tencent Releases Hy4.1 Flash Weights With vLLM Support | Frontier",
+    "url": "https://thedefiant.io/frontier/ai/tencent-releases-hy4-1-flash-weights-with-vllm-support",
+    "snippet": "Tencent Releases Hy4.1 Flash Weights With vLLM Support | Frontier\n\n# Tencent Releases Hy4.1 Flash Weights With vLLM Support\n\nTencent says the new model is better at editing slides and handling spreadsheets. Its license keeps the same thresholds for large model-service operators.\n\nBy: The Defiant \u2022 \n\nTencent says the new model is better at editing slides and handling spreadsheets. Its license keeps"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-24",
+    "topic": "product_releases",
+    "title": "Appbridge adds app control to Agentlas Mobile AI agent",
+    "url": "https://itbrief.asia/story/appbridge-adds-app-control-to-agentlas-mobile-ai-agent",
+    "snippet": "# Appbridge adds app control to Agentlas Mobile AI agent \n\n Thu, 24th Dec 2026 (Today) \n\n JOSEPH GABRIEL LAGONSIN News Editor \n\nAppbridge has added app control to its Agentlas Mobile AI agent, allowing the software to operate other apps on a user's phone.\n\nThe update lets the agent open apps, enter text into search boxes and tap buttons to complete tasks. Users can ask it to save a location in a m"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-24",
+    "topic": "product_releases",
+    "title": "Hover, an AI tool that allows you to automatically control your Mac with voice commands, has been released, enabling it to perform mouse operations and text input in place of a human. - GIGAZINE",
+    "url": "https://gigazine.net/gsc_news/en/20261224-hover-holo-4-pc-using/",
+    "snippet": "Dec 24, 2026 12:24:00\n\n# Hover, an AI tool that allows you to automatically control your Mac with voice commands, has been released, enabling it to perform mouse operations and text input in place of a human.\n\n H Company, an AI development company based in France, has announced ' Hover, ' a Mac automation tool. Meet (Holo) Hover: our latest open source project that reminds us that humans are not m"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-24",
+    "topic": "ai_agents",
+    "title": "AI-Native Production Platform Cascade Opens Up for Connected Storytelling",
+    "url": "https://digitalmediaworld.com.au/disrupt/ai-native-production-platform-cascade-opens-up-for-connected-storytelling",
+    "snippet": "# AI-Native Production Platform Cascade Opens Up for Connected Storytelling \n\nCascade Studio launched the Open Beta of Cascade, an AI-native production platform built as scalable storytelling infrastructure for filmmakers working at all stages and levels, in any genre.\n\nCascade Studio has launched the Open Beta of Cascade, an AI-native production platform built to serve as scalable storytelling in"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-24",
+    "topic": "ai_agents",
+    "title": "AZPower\u3001\u4f01\u696d\u5c02\u7528\u30de\u30eb\u30c1AI\u30a8\u30fc\u30b8\u30a7\u30f3\u30c8\u57fa\u76e4\u300cazIQ\u300d\u3092\u63d0\u4f9b\u958b\u59cb | AZPower\u682a\u5f0f\u4f1a\u793e\u306e\u30d7\u30ec\u30b9\u30ea\u30ea\u30fc\u30b9",
+    "url": "https://prtimes.com/main/html/rd/p/000000030.000031528.html",
+    "snippet": "# AZPower\u3001\u4f01\u696d\u5c02\u7528\u30de\u30eb\u30c1AI\u30a8\u30fc\u30b8\u30a7\u30f3\u30c8\u57fa\u76e4\u300cazIQ\u300d\u3092\u63d0\u4f9b\u958b\u59cb\n\n## Microsoft Azure\u4e0a\u306e\u5c02\u6709\u74b0\u5883\u3067\u3001\u8907\u6570\u306eAI\u30a8\u30fc\u30b8\u30a7\u30f3\u30c8\u304c\u9023\u643a\u3059\u308b\u696d\u52d9\u30d7\u30ed\u30bb\u30b9\u3092\u69cb\u7bc9\n\nAZPower Inc.\n\n2026\u5e7412\u670824\u65e5 14\u664200\u5206\n\nAZPower\u682a\u5f0f\u4f1a\u793e\uff08\u672c\u793e\uff1a\u6771\u4eac\u90fd\u5343\u4ee3\u7530\u533a\u3001\u4ee3\u8868\u53d6\u7de0\u5f79\u793e\u9577\uff1a\u4e2d\u5ddd \u8aa0\u4e00\u3001\u4ee5\u4e0b\u300cAZPower\u300d\uff09\u306f\u3001Microsoft Azure\u4e0a\u3067\u4f01\u696d\u5c02\u7528\u306eAI\u74b0\u5883\u3092\u69cb\u7bc9\u3057\u3001\u8907\u6570\u306eAI\u30a8\u30fc\u30b8\u30a7\u30f3\u30c8\u3092\u9023\u643a\u3055\u305b\u3066\u4f01\u696d\u56fa\u6709\u306e\u696d\u52d9\u30d7\u30ed\u30bb\u30b9\u3092\u652f\u63f4\u3059\u308bAI\u30b5\u30fc\u30d3\u30b9\u300cazIQ\uff08\u30a8\u30fc\u30b8\u30fc\u30a2\u30a4\u30ad\u30e5\u30fc\uff09\u300d\u306e\u63d0\u4f9b\u3092\u958b\u59cb\u3057\u307e\u3059\u3002\n\nazIQ\u306f\u3001AI\u30a8\u30fc\u30b8\u30a7\u30f3\u30c8\u306e\u4f5c\u6210\u30fb\u7ba1\u7406\u3001\u8907\u6570\u306eAI\u30a8\u30fc\u30b8\u30a7\u30f3\u30c8\u3092\u7d44\u307f\u5408\u308f\u305b\u305f\u30ef\u30fc\u30af\u30d5\u30ed\u30fc\u306e\u69cb\u7bc9\u30fb\u5b9f\u884c\u306a\u3069\u3092\u901a\u3058\u3001\u4f01\u696d\u56fa\u6709\u306e\u696d\u52d9\u306bAI\u3092\u7d44\u307f\u8fbc\u3080\u305f\u3081\u306e\u30b5\u30fc\u30d3\u30b9\u3067\u3059\u3002\u539f\u5247\u3068\u3057\u3066\u304a\u5ba2\u69d8\u3054\u3068\u306eMicrosoft Azure\u74b0\u5883\u3067\u7a3c\u50cd\u3055\u305b\u307e\u3059\u3002\n\n\u60c5\u5831\u53ce"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-24",
+    "topic": "ai_agents",
+    "title": "Earendil announces Pi Roam public alpha and a seed round",
+    "url": "https://daily.dev/posts/earendil-announces-pi-roam-public-alpha-and-a-seed-round-xlq9exv1m",
+    "snippet": "Earendil announces Pi Roam public alpha and a seed round\n\n# Earendil announces Pi Roam public alpha and a seed round\n\nLast updated 18h ago\u2022 5 sources\n\nEarendil has released Pi Roam as a public alpha and announced its seed round. Pi Roam takes the Pi CLI out of the terminal and into a desktop app and browser, where you can build agentic apps with other people. Snapshot\n\n## What you can do with it\n\n"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-24",
+    "topic": "ai_small_business",
+    "title": "AI Agents for Small Business: What They Can Do",
+    "url": "https://www.wix.com/blog/ai-agents-for-small-business",
+    "snippet": "## What is an AI agent (and how it differs from a chatbot)\nAn AI agent is a software system that can take actions, not just generate text. Where a chatbot waits for a question and returns an answer, an AI agent receives a goal, breaks it into steps, uses connected tools and executes the work, often without any human input in between. That difference matters a lot for small businesses, where the sa"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-24",
+    "topic": "ai_small_business",
+    "title": "How to run an SMB better with agentic AI in 5 steps",
+    "url": "https://www.wix.com/blog/how-to-run-an-smb-better-with-agentic-ai",
+    "snippet": "## How to start using agentic AI in your SMB: 5 steps\nYou don't need a big project to get value from agentic AI. These five steps keep your first workflow small, safe and easy to measure.\n### 1. Pick one task that takes up your week\nList the jobs you repeat every week, like answering the same questions, sending booking reminders or chasing invoices. Choose the one that takes the most hours and fol"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-24",
+    "topic": "ai_small_business",
+    "title": "Luxembourg's DigiRag lets SMEs build AI agents for $0.16 a test | Dealroom News",
+    "url": "https://dealroom.co/news/184344-luxembourg-s-digirag-lets-smes-build-ai-agents-for-0-16-a-test/",
+    "snippet": "Product Dec 23, 2026, 07:49 UTC\n\n# Luxembourg's DigiRag lets SMEs build AI agents for $0.16 a test\n\nWhat's the deal? Luxembourg startup Digital Transformation Luxembourg on December 22, 2026 launched DigiRag, a no-code platform that lets small and midsize businesses build AI agents without engineering teams. Employees describe a workflow in plain language \u2014 invoice processing, document sorting or "
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-24",
+    "topic": "ai_small_business",
+    "title": "Markeltree launches MVP, chatbot and custom software services | Smart's Business Wire",
+    "url": "https://www.smartsbusinesswire.com/agp-article/964481929-markeltree-adds-mvp-chatbot-and-custom-software-services",
+    "snippet": "Dec. 23, 2026 \n\n By AI, Created 05:00 UTC, Dec 23, 2026, AGP - \n\nMiami-based Markeltree LLC says it is expanding from early-stage prototyping into AI chatbots and custom software for startups and established businesses. The move targets companies that need help turning AI-assisted ideas into secure, scalable products.\n\nWhy it matters: - Markeltree is positioning itself as a one-stop shop for compa"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-24",
+    "topic": "ai_small_business",
+    "title": "7 ways AI actually changed work for the better in 2026 - Fast Company",
+    "url": "https://www.fastcompany.com/91659330/7-ways-ai-actually-changed-work-for-the-better-in-2026",
+    "snippet": "## It\u2019s boon times for solopreneurs\n\nBuilding a business solo means getting good at wearing multiple hats. Now, solopreneurs no longer need to act as accountant-plus-sales exec-plus-marketer-plus-customer service agent. There\u2019s an AI agent for all that.\n\nAccording to research at cloud-based accounting software company Freshbooks, 86% of solopreneurs and micro-business owners will turn to AI before"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-24",
+    "topic": "ai_labs",
+    "title": "Tools for building a golden library for all of mathematics \\ Anthropic",
+    "url": "https://www.anthropic.com/research/tools-for-a-golden-library",
+    "snippet": "# Tools for building a golden library for all of mathematics\n\nPublished\n\nDec 23, 2026\n\nTeam\n\nScience\n\n> In this guest post, David Jordan, a math professor and quantum topologist, describes an effort to formalize the current state of his field in Lean. The work, done in collaboration with Anthropic engineers, produced a toolkit for building, testing, and auditing high-quality formal mathematics at "
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-24",
+    "topic": "ai_labs",
+    "title": "\uad6c\uae00\uc774 \uc81c\ubbf8\ub098\uc774\ub97c \ub2e4\uc2dc \ud504\ub7f0\ud2f0\uc5b4\ub85c \uc774\ub048 \ubc29\ubc95",
+    "url": "https://blog.google/intl/ko-kr/company-news/gemini-post-training-qa-melvin-johnson-kr/",
+    "snippet": "2026\ub144 12\uc6d4 24\uc77c\n\n\uad6c\uae00 \ub525\ub9c8\uc778\ub4dc \uba5c\ube48 \uc874\uc2a8(Melvin Johnson) \ubd80\uc0ac\uc7a5\uc774 \ucd5c\uc2e0 \ubaa8\ub378\uc778 \uc81c\ubbf8\ub098\uc774 \ub124\uc628\uacfc \ud5ec\ub968\uc758 \uac1c\ubc1c \ube44\ud558\uc778\ub4dc \uc2a4\ud1a0\ub9ac\ub97c \uacf5\uac1c\ud569\ub2c8\ub2e4. \uc0ac\ud6c4 \ud559\uc2b5(post-training) \uacfc\uc815\ubd80\ud130 \uc548\uc804\ud55c \uc5d0\uc774\uc804\ud2b8 \uad6c\ucd95, \uadf8\ub9ac\uace0 10\ub9cc \uba85\uc758 \uad6c\uae00 \uc5d4\uc9c0\ub2c8\uc5b4\uac00 \ucc38\uc5ec\ud558\ub294 \ubaa8\ub378 \ud14c\uc2a4\ud2b8\uae4c\uc9c0 \uc790\uc138\ud788 \uc804\ud569\ub2c8\ub2e4.\n\nNews from Google Team\n\n \n\n\uba5c\ube48 \uc874\uc2a8\uc740 \uad6c\uae00\uc5d0\uc11c 10\ub144 \ub118\uac8c \uadfc\ubb34\ud588\uc73c\uba70, \ud604\uc7ac \uad6c\uae00 \ub525\ub9c8\uc778\ub4dc\uc5d0\uc11c \uc81c\ubbf8\ub098\uc774\uc758 \uc0ac\ud6c4 \ud559\uc2b5(post-training)\uc744 \ucd1d\uad04\ud558\ub294 \ubd80\uc0ac\uc7a5\uc73c\ub85c \uc7ac\uc9c1\ud558\uace0 \uc788\uc2b5\ub2c8\ub2e4. \uad6c\uae00\uc740 \uc9c0\ub09c 10\uc6d4\ubd80\ud130 \ube60\ub978 \uc18d\ub3c4\ub85c \uc2e0\uaddc \ubaa8\ub378\uc744 \uc787\ub2ec\uc544 \ucd9c\uc2dc\ud574 \uc654\uc2b5\ub2c8\ub2e4. \uc81c\ubbf8\ub098\uc774 \uc544\ub974\uace4, \uce74\ubcf8, \ud558\uc774\ub4dc\ub85c\uc820, \ub124\uc628\uc744 \ucc28\ub840\ub85c \uc120\ubcf4\uc778 \uc774\ud6c4 \uad6c\uae00 AI \uc6b8\ud2b8\ub77c(Google AI Ultra) \uc720\ub8cc \uad6c\ub3c5\uc790 "
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-24",
+    "topic": "ai_labs",
+    "title": "Sound generation in ChatGPT and Codex - Announcements - OpenAI Developer Community",
+    "url": "https://community.openai.com/t/sound-generation-in-chatgpt-and-codex/1447015",
+    "snippet": "# Sound generation in ChatGPT and Codex \n\n VeitB December 24, 2026, 3:31am 1 \n\nGenerate and layer realistic audio effects, ambience, instrumental music, and speech in high-fidelity stereo for your games, videos, and worlds.\n\nHeadphones on \n\nChatGPT and Codex can now tap into a model built specifically for sound generation. Add sound to an existing project or build something new with audio in mind "
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-24",
+    "topic": "ai_labs",
+    "title": "\uad6c\uae00\uc758 2026\ub144 \ub3cc\uc544\ubcf4\uae30: \uc5d0\uc774\uc804\ud2b8 \uc2dc\ub300\ub97c \uc5ec\ub294 \uc5f0\uad6c \ud601\uc2e0",
+    "url": "https://blog.google/intl/ko-kr/company-news/2026-google-year-in-review-kr/",
+    "snippet": "2026\ub144 12\uc6d4 24\uc77c\n\n\uc62c\ud574 \ucd5c\ucca8\ub2e8 AI \uae30\uc220\uc758 \ubc1c\uc804\uc740 \uc0ac\ub78c\ub4e4\uc774 \uc77c\ud558\uace0, \ucc3d\uc791\ud558\uba70, \ubb38\uc81c\ub97c \ud574\uacb0\ud558\ub294 \ubc29\uc2dd\uc744 \uadfc\ubcf8\uc801\uc73c\ub85c \ubcc0\ud654\uc2dc\ucf30\uc2b5\ub2c8\ub2e4.\n\n...\n\n\ucf54\ub77c\uc774 \uce74\ubc14\ucfe8\ub8e8(Koray Kavukcuoglu)\n\nSVP, Google DeepMind and Chief AI Architect,\n\n...\n\n## \ucd5c\ucca8\ub2e8 \uae30\uc220\uc758 \uc9c0\ud3c9\uc744 \uc0c8\ub86d\uac8c \uc5f4\ub2e4\n\n\uc62c \ud55c \ud574 \uad6c\uae00\uc740 \ud30c\uc6b4\ub370\uc774\uc158 \ubaa8\ub378\uc744 \ube60\ub974\uac8c \uace0\ub3c4\ud654\ud558\uba70 \ucd5c\uc2e0 \uc81c\ubbf8\ub098\uc774 \ubaa8\ub378\uc744 \uc120\ubcf4\uc600\uc2b5\ub2c8\ub2e4. \ucd5c\ucca8\ub2e8 \uc9c0\ub2a5\uc744 \uad6c\ud604\ud558\ub294 \ubaa8\ub378\ubd80\ud130 \ube60\ub974\uace0 \ud6a8\uc728\uc801\uc73c\ub85c \uc791\uc5c5\uc744 \uc218\ud589\ud558\ub294 \ubaa8\ub378\uc5d0 \uc774\ub974\uae30\uae4c\uc9c0 \ub2e4\uc591\ud55c \ub77c\uc778\uc5c5\uc744 \uac16\ucdb0 \uc774\uc6a9\uc790\ub294 \uac01 \uc791\uc5c5\uc5d0 \uac00\uc7a5 \uc801\ud569\ud55c AI \ub3c4\uad6c\ub97c \uc120\ud0dd\ud560 \uc218 \uc788\uc2b5\ub2c8\ub2e4. \ub610\ud55c \ub2e4\uc591\ud55c \ubaa8\ub378\uc744 \ud1b5\ud574 \uc131\ub2a5\uacfc \ube44\uc6a9, \uc18d\ub3c4, \uc548\uc804\uc131 \uac04\uc758 \uade0\ud615\ub3c4 \ub9de\ucd9c \uc218 \uc788\uc2b5\ub2c8\ub2e4. \uc774\ub7ec\ud55c \ubc1c\uc804\uc740 \uc81c\ubbf8\ub098\uc774\uc5d0 \uad6d\ud55c\ub418\uc9c0 \uc54a"
   }
 ]
