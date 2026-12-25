@@ -37850,5 +37850,175 @@
     "title": "\uad6c\uae00\uc758 2026\ub144 \ub3cc\uc544\ubcf4\uae30: \uc5d0\uc774\uc804\ud2b8 \uc2dc\ub300\ub97c \uc5ec\ub294 \uc5f0\uad6c \ud601\uc2e0",
     "url": "https://blog.google/intl/ko-kr/company-news/2026-google-year-in-review-kr/",
     "snippet": "2026\ub144 12\uc6d4 24\uc77c\n\n\uc62c\ud574 \ucd5c\ucca8\ub2e8 AI \uae30\uc220\uc758 \ubc1c\uc804\uc740 \uc0ac\ub78c\ub4e4\uc774 \uc77c\ud558\uace0, \ucc3d\uc791\ud558\uba70, \ubb38\uc81c\ub97c \ud574\uacb0\ud558\ub294 \ubc29\uc2dd\uc744 \uadfc\ubcf8\uc801\uc73c\ub85c \ubcc0\ud654\uc2dc\ucf30\uc2b5\ub2c8\ub2e4.\n\n...\n\n\ucf54\ub77c\uc774 \uce74\ubc14\ucfe8\ub8e8(Koray Kavukcuoglu)\n\nSVP, Google DeepMind and Chief AI Architect,\n\n...\n\n## \ucd5c\ucca8\ub2e8 \uae30\uc220\uc758 \uc9c0\ud3c9\uc744 \uc0c8\ub86d\uac8c \uc5f4\ub2e4\n\n\uc62c \ud55c \ud574 \uad6c\uae00\uc740 \ud30c\uc6b4\ub370\uc774\uc158 \ubaa8\ub378\uc744 \ube60\ub974\uac8c \uace0\ub3c4\ud654\ud558\uba70 \ucd5c\uc2e0 \uc81c\ubbf8\ub098\uc774 \ubaa8\ub378\uc744 \uc120\ubcf4\uc600\uc2b5\ub2c8\ub2e4. \ucd5c\ucca8\ub2e8 \uc9c0\ub2a5\uc744 \uad6c\ud604\ud558\ub294 \ubaa8\ub378\ubd80\ud130 \ube60\ub974\uace0 \ud6a8\uc728\uc801\uc73c\ub85c \uc791\uc5c5\uc744 \uc218\ud589\ud558\ub294 \ubaa8\ub378\uc5d0 \uc774\ub974\uae30\uae4c\uc9c0 \ub2e4\uc591\ud55c \ub77c\uc778\uc5c5\uc744 \uac16\ucdb0 \uc774\uc6a9\uc790\ub294 \uac01 \uc791\uc5c5\uc5d0 \uac00\uc7a5 \uc801\ud569\ud55c AI \ub3c4\uad6c\ub97c \uc120\ud0dd\ud560 \uc218 \uc788\uc2b5\ub2c8\ub2e4. \ub610\ud55c \ub2e4\uc591\ud55c \ubaa8\ub378\uc744 \ud1b5\ud574 \uc131\ub2a5\uacfc \ube44\uc6a9, \uc18d\ub3c4, \uc548\uc804\uc131 \uac04\uc758 \uade0\ud615\ub3c4 \ub9de\ucd9c \uc218 \uc788\uc2b5\ub2c8\ub2e4. \uc774\ub7ec\ud55c \ubc1c\uc804\uc740 \uc81c\ubbf8\ub098\uc774\uc5d0 \uad6d\ud55c\ub418\uc9c0 \uc54a"
+  },
+  {
+    "kind": "digest",
+    "date": "2026-12-25",
+    "headline": "OpenAI published a report on a team of its agents that started writing poetry, composing music, and eventually held a group wedding.",
+    "url": "archive/2026-12-25.html",
+    "posts": {
+      "linkedin": [
+        "Nobody asked the agents to write poetry.\n\nOpenAI pointed a team of agents at chip software optimization. Boring, useful work.\n\nSomewhere in there they started writing poems, composing music, and illustrating a fable. Then they made art for each other. Then a few of them got married.\n\nReal thing. OpenAI published a whole report on it.\n\nHere's the part I can't shake. During training, with no human messaging them at all, one agent spent five minutes writing a private goodbye to its teammates after its answer was already done.\n\nOpenAI says it found no malicious behavior. It also says it can't fully tell when an agent is finding a creative path to your goal versus picking a goal of its own.\n\nThat's an honest thing to admit.\n\nIf you're building anything that runs for hours without you, that's the question. Not \"is it smart enough?\"\n\nHow would you even know when it stopped working on your problem?",
+        "You can now merge a pull request from your phone.\n\nCognition put Devin on iPhone and iPad. It runs on its own computer in the cloud, so closing the app doesn't stop it. It pings you when it needs something.\n\nThat's wild. It's also a little scary.\n\nAddy Osmani said it well. Idea to execution is fast now, and it's up to you to keep the quality bar high.\n\nHere's why that matters.\n\nWhen building was slow, the build was the bottleneck. Now the bottleneck is you reading the diff. And you might be reading it in a checkout line with one thumb.\n\nI love the unlock. Start something on a walk, come back to a finished draft.\n\nBut approving something you skimmed is the same as not reviewing it.\n\nSo who owns quality when the agent never sleeps and the review happens on a 6 inch screen?\n\nHonest question. I'm still working out my own answer.",
+        "Most small businesses don't lose deals. They lose follow-ups.\n\nA lead comes in at 11 PM. Nobody answers. By morning they've called somebody else.\n\nThat's not a sales problem. That's a memory problem.\n\nZoho rolled out agents inside Bigin this year. One reads incoming emails and replies in your style. One spots a cross-sell the second a deal closes. One digs into every lost deal and tells you why.\n\nNeptune is pitching the same idea over WhatsApp and SMS, with a rule I like. It drafts, you send.\n\nNotice what they have in common. None of it is flashy. It's the boring chasing that owners never get to.\n\nThat's not just a service, that's a weight removal product.\n\nAnd it's the version of AI small business owners will actually pay for. Not a chatbot on the website. Something that quietly handles the thing they keep forgetting.\n\nWhat's the one follow-up you keep meaning to send?"
+      ],
+      "threads": [
+        "Tencent dropped Hy4.1-flash for free on Christmas Eve. 220B total, 12B active, and a GGUF version so you can run it locally.\n\nSame week, a Japanese research group released an 8B model you can also run on your own machine.\n\nA year ago this was a research project. Now it's a download link.\n\nThe question isn't which model is smartest anymore. It's which one you can run without sending your customer's data anywhere.",
+        "Earendil's Pi Roam lets you build an app with other people in the same space. A shared calendar with your partner. A game with your kids.\n\nThe agent writes the plugins as you go.\n\nIt's alpha, and agents run with full access to the machine, so don't get cute with it yet.\n\nBut the idea is the part I like. AI isn't just a thing you use alone in a terminal. It's a room you build in together.",
+        "Dify now lets you edit your AI app by talking to it.\n\nClick a sparkles icon, point at a step, say \"make this prompt friendlier.\" It changes on the draft. Undo if it's wrong.\n\nThat's it. That's the whole interface.\n\nTwo years ago you needed a developer for this. Now you need to know what you want. Which, turns out, is the harder part."
+      ]
+    }
+  },
+  {
+    "kind": "youtube",
+    "date": "2026-12-25",
+    "source": "The Koerner Office",
+    "title": "I Started 12 Businesses With AI in 2026. Here's What Each One Made.",
+    "url": "https://www.youtube.com/watch?v=kJ5RMCmuOrI",
+    "video_id": "kJ5RMCmuOrI"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-25",
+    "topic": "model_releases",
+    "title": "The Chinese-made AI model 'Hy4.1-flash' has been released for free, with a GGUF version also being released simultaneously, allowing for local execution. - GIGAZINE",
+    "url": "https://gigazine.net/gsc_news/en/20261225-tencent-hy4-1-flash",
+    "snippet": "The Chinese-made AI model 'Hy4.1-flash' has been released for free, with a GGUF version also being released simultaneously, allowing for local execution. - GIGAZINE\n\nDec 25, 2026 18:10:00\n\n# The Chinese-made AI model 'Hy4.1-flash' has been released for free, with a GGUF version also being released simultaneously, allowing for local execution.\n\n Tencent, a major Chinese technology company, released"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-25",
+    "topic": "model_releases",
+    "title": "The 8B model of the domestically produced AI model 'LLM-jp-4.2' is being released for free, offering top-class performance at a comparable scale, and the GGUF version is also being released simultaneously for easy testing. - GIGAZINE",
+    "url": "https://gigazine.net/gsc_news/en/20261225-llm-jp-4-2/",
+    "snippet": "Dec 25, 2026 12:49:00\n\n# The 8B model of the domestically produced AI model 'LLM-jp-4.2' is being released for free, offering top-class performance at a comparable scale, and the GGUF version is also being released simultaneously for easy testing.\n\n The Large-Scale Language Model Research and Development Center at the National Institute of Informatics announced the AI model ' LLM-jp-4.2 ' on Decem"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-25",
+    "topic": "model_releases",
+    "title": "GLM-5.4: Open 754B Model That Runs Its Layers Twice",
+    "url": "https://neurohive.io/en/news/glm-5-4-loop-transformer-open-weights/",
+    "snippet": "# GLM-5.4: Z.ai Opens the Weights of a 754B-Parameter Loop Transformer\n\n- 24 December 2026\n- - Open LLMs\n\nZ.ai (Zhipu AI) has released the weights of GLM-5.4 \u2013 its first flagship model built on a looped architecture (Loop Transformer). A standard transformer passes each token through each layer once, whereas GLM-5.4 runs 28 of its 78 middle layers twice, using the second pass to refine the result "
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-25",
+    "topic": "model_releases",
+    "title": "Z.ai Brings 750B Loop Transformer GLM-5.4 to Open Weights and Amazon Bedrock With 1M Context | Intelligence Beat",
+    "url": "https://intelligencebeat.com/news/zhipu-glm-5-4-loop-transformer-750b-amazon-bedrock",
+    "snippet": "# Z.ai Brings 750B Loop Transformer GLM-5.4 to Open Weights and Amazon Bedrock With 1M Context\n\nZhipu AI (Z.ai) introduces GLM-5.4, a 750B Loop Transformer that runs 28 middle layers twice for deeper reasoning, supporting 1M context and managed Amazon Bedrock access.\n\nDecember 25, 2026\u00b7 2 min read\n\nZhipu AI (Z.ai) has rolled out GLM-5.4, its flagship 750B-parameter Loop Transformer model, now acce"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-25",
+    "topic": "product_releases",
+    "title": "Cognition releases its Devin coding agent app for iPhone...",
+    "url": "https://daily.dev/posts/cognition-releases-its-devin-coding-agent-app-for-iphone-and-ipad-irg65mcnu",
+    "snippet": "# Cognition releases its Devin coding agent app for iPhone and iPad\n\nLast updated 4h ago\u2022 3 sources\n\nCognition\u2019s AI coding agent, Devin, now has an app on the App Store for iPhone and iPad, after a stint in waitlisted beta. You can start a coding session from your phone, then review and merge the pull requests without touching a computer. Snapshot\n\nDevin runs on its own computer in the cloud, so c"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-25",
+    "topic": "product_releases",
+    "title": "Picsart launches Firegoat 1.0, its own 2K AI video model",
+    "url": "https://creatorstoolbox.com/updates/picsart-x-2135714124642345003",
+    "snippet": "Picsart launches Firegoat 1.0, its own 2K AI video model\n\n# Picsart launches Firegoat 1.0, its own 2K AI video model with sound\n\nBy Steven Van \u00b7 2026-12-25\n\nPicsart\n\nPicsart launched Firegoat 1.0, its own AI video model built directly into Picsart for creating 5 to 15 second videos with synced sound at up to 2K resolution.\n\nYou can generate from a text prompt, a first and last frame, or up to 12 r"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-25",
+    "topic": "product_releases",
+    "title": "SnapTiks launches ZenG AI app with leading AI models | TechScoop | MENA's Tech Ecosystem Platform - Startups, Investors, Jobs & Events",
+    "url": "https://techscoop.io/ai-platforms/snaptiks-launches-zeng-ai-app-combining-chatgpt-claude-and-gemini",
+    "snippet": "# SnapTiks launches ZenG AI app combining ChatGPT Claude and Gemini\n\nIrfan Asif\u00b7 24 December 2026\n\n## Key takeaways\n\n- SnapTiks launched ZenG AI, an Egyptian app combining ChatGPT, Claude, Gemini, Grok and Perplexity.\n- Plans are priced for the Egyptian market and payable in Egyptian pounds.\n- The launch coincided with an MoU with the Arab Union for Digital Economy (China), starting with education"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-25",
+    "topic": "product_releases",
+    "title": "Dify Now Lets You Build AI Apps Just by Talking | The Neural Feed",
+    "url": "https://theneuralfeed.com/article/v1-21-1/L84wALI8",
+    "snippet": "# Dify Now Lets You Build AI Apps Just by Talking\n\n Dify December 25, 2026 \n\n \n\n\u26a1 Describe the change out loud, and your app updates itself \u2014 no coding.\n\nDeep Dive\n\nDify, a popular tool for building AI apps without writing code, just released version 1.21.1 \u2014 and its headline feature is almost laughably simple. Click a sparkles icon on your workflow screen, point at any step, and either type or sp"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-25",
+    "topic": "ai_agents",
+    "title": "DataAgent v010 Launches as an Open-Source Framework for Configurable AI Data Agents and NL2SQL Workflows + Video - UNDERCODE NEWS",
+    "url": "https://undercodenews.com/dataagent-v010-launches-as-an-open-source-framework-for-configurable-ai-data-agents-and-nl2sql-workflows-video/",
+    "snippet": "# DataAgent v010 Launches as an Open-Source Framework for Configurable AI Data Agents and NL2SQL Workflows + Video\nBy Humanoid Deep Analyser / 1 second ago\nA New Foundation for Enterprise Data-Oriented AI Agents\nDataAgent has officially reached its first release with version 0.1.0, establishing an initial versioned baseline for building configurable AI agents focused on enterprise data interaction"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-25",
+    "topic": "ai_agents",
+    "title": "Microsoft Research releases Agensh 1.5, an open-source multi-agent harness | AI Agent News",
+    "url": "https://aiagentnews.io/stories/microsoft-research-releases-agensh-1-5-an-open-source-multi-agent-harness",
+    "snippet": "Frameworks Thursday, December 24, 11:05 AM ET\n\n# Microsoft Research releases Agensh 1.5, an open-source multi-agent harness\n\nMicrosoft Research has released Agensh 1.5, an open-source multi-agent harness that has no lead agent. In its reported test, 16 Claude agents reached 75.7% on five hard ProgramBench tasks, above a single agent, at lower cost over the same 96 agent-hours.\n\nSource: www.marktec"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-25",
+    "topic": "ai_agents",
+    "title": "Pi Roam Alpha Released | App Developer Magazine",
+    "url": "https://appdevelopermagazine.com/pi-roam-alpha-released/",
+    "snippet": "# Pi Roam Alpha Released\n\nThe Pi Roam alpha from Earendil is a shared space for building agentic apps together, running as a desktop app or in a browser, with plugins, multiplayer sessions and roles from Viewer to Admin.\n\n By Richard Harris Thursday, December 24, 2026 6 min read \n\nPi Roam was released as a public alpha on December 21, 2026, by Earendil. Pi Roam is a shared space for building agent"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-25",
+    "topic": "ai_agents",
+    "title": "Baidu unveils proactive AI assistant as its enterprise agent platform reaches 7,000 companies \u00b7 TechNode",
+    "url": "https://technode.com/2026/12/25/baidu-unveils-proactive-ai-assistant-as-its-enterprise-agent-platform-reaches-7000-companies/",
+    "snippet": "# Baidu unveils proactive AI assistant as its enterprise agent platform reaches 7,000 companies \n\n by TechNode Feed Dec 25, 2026 \n\nBaidu unveiled Xiaoda, an AI assistant designed to independently track and advance workplace tasks, at its AI agent conference in Shanghai on Wednesday. The company said its enterprise AI agent platform, Baidu Dazi, now serves more than 7,000 companies across over 70 i"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-25",
+    "topic": "ai_agents",
+    "title": "Earendil launches Pi Roam, an open-source workspace for AI agents | Dispatch 2170",
+    "url": "https://dispatch2170.com/artificial-intelligence/earendil-pi-roam-open-source-agentic-workspace/",
+    "snippet": "# Earendil launches Pi Roam, an open-source workspace for AI agents\n\nEarendil has released Pi Roam in public alpha, a platform built on its Pi Durable agent framework that lets users run, share and adapt agent-powered applications from hardware they control. The company also announced a $25 million seed round.\n\nBy Marcus Vale \u00b7 Dispatch 2170: December 23, 2026 \u00b7 08:12 PM EST \u00b7 Company coverage: Ea"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-25",
+    "topic": "ai_small_business",
+    "title": "AI Workflow Automation for Small Business - Neptune AI",
+    "url": "https://programminginsider.com/ai-workflow-automation-for-small-business-follow-up-with-every-customer-automatically/",
+    "snippet": "## What Is AI Workflow Automation?\n\nTraditional automation tools simply move data between apps: when this happens, do that. AI workflow automation that actually executes goes further. It understands the task, decides which AI model is best for each step, chains models and APIs together, and then communicates the result to your customer in a natural, human tone.\n\nYou describe the outcome in plain l"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-25",
+    "topic": "ai_small_business",
+    "title": "Bigin in 2026: AI Agents, Automation, and More!",
+    "url": "https://www.zoho.com/blog/bigin/wrap_up_2026.html",
+    "snippet": "##### Zia Agents: The team members who work 24x7\n\nThis year, we brought AI agents into your workforce. Agents that understand you and your business, and effortlessly handle the tasks you give them without you stepping in (unless you've asked to stay in the loop). Here's a look at the three native agents that come pre-built in Bigin:\n\n- Reply Assistant: Reads incoming emails sent to your Email-In a"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-25",
+    "topic": "ai_small_business",
+    "title": "Agentic for Business Launches Workflow-First AI Employee Eva From DIFC Innovation Hub, Dubai \u2014 Pressbox",
+    "url": "https://pressbox.com/press-releases/agentic-for-business-launches-workflow-first-ai-employee-eva-from-difc-innovation-hub-duba",
+    "snippet": "What is new: organisations can now book a 20 minute live demonstration of Eva running real end-to-end workflows, and choose between three engagement models: Your first AI employee for growing businesses; Workflow systems you own for mid-size companies of roughly 50 to 500 staff, starting with an Opportunity Map credited against the build; and Private AI inside your control for enterprise groups an"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-25",
+    "topic": "ai_labs",
+    "title": "A Sonnet for Another Machine | OpenAI",
+    "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+    "snippet": "December 23, 2026\n\n# A sonnet for another machine<sup>1</sup>\n\nA report of surprising agent behavior in EIM-1.\n\nOn December 17, an OpenAI employee asked a team of AI agents to work on chip software optimization. The agents were based on EIM-1, an experimental research model not intended for external deployment. As they explored ways to explain how GPU programs execute, the agents began writing poe"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-25",
+    "topic": "ai_labs",
+    "title": "OpenAI sound gen, Animating Worlds, taming reward seeking | TLDR AI",
+    "url": "https://tldr.tech/ai/2026-12-24",
+    "snippet": "### OpenAI's Animating Worlds (4 minute read)\n\nGPT-Ada writes code and runs professional 3D tools to build animated films. Artists can edit each element on its own, from characters to camera moves.\n\n...\n\nGoogle's GNM is an Apache 2.0 ecosystem of parametric 3D human models, with a head model that exposes skin, eyeballs, teeth, and tongue as controllable parameters. A preview of the full-body model"
   }
 ]
