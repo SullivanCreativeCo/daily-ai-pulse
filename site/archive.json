@@ -38020,5 +38020,183 @@
     "title": "OpenAI sound gen, Animating Worlds, taming reward seeking | TLDR AI",
     "url": "https://tldr.tech/ai/2026-12-24",
     "snippet": "### OpenAI's Animating Worlds (4 minute read)\n\nGPT-Ada writes code and runs professional 3D tools to build animated films. Artists can edit each element on its own, from characters to camera moves.\n\n...\n\nGoogle's GNM is an Apache 2.0 ecosystem of parametric 3D human models, with a head model that exposes skin, eyeballs, teeth, and tongue as controllable parameters. A preview of the full-body model"
+  },
+  {
+    "kind": "digest",
+    "date": "2026-12-26",
+    "headline": "Anthropic dropped Claude Opus 5.5. It handles most tasks about as well as the bigger Fable 5.1, and it's a lot cheaper than Opus 5.",
+    "url": "archive/2026-12-26.html",
+    "posts": {
+      "linkedin": [
+        "Opus 5.5 just dropped.\n\nIt does most of what the bigger Fable 5.1 does, for a lot less than Opus 5.\n\nI know the benchmark is the shiny part. It's not the part that matters.\n\nPrice is what decides whether an AI workflow ships or stays a cool demo.\n\nThink about a small business owner. They don't care which model won a leaderboard. They care what it costs to run this thing all day on their calls, their emails, their follow-ups.\n\nWhen the good model gets cheap, that math flips.\n\nThat's the whole story. Same quality, smaller bill.\n\nWould someone pay for an AI that answers their phone for a few bucks a day? I think someone would pay for that.\n\nSo what's the first job you'd hand a cheaper model?",
+        "Microsoft shipped budget controls for AI agents.\n\nYou can cap tokens, cost and time on a run. Hit the cap, the agent stops.\n\nThat's it. And it's a bigger deal than it sounds.\n\nThe number one thing I hear from owners about agents is some version of: what if it runs wild and burns my money?\n\nA hard limit answers that fear before you even ask it.\n\nHere's why that matters. Trust doesn't come from the AI being smart. It comes from knowing the worst case.\n\nA capped agent is an agent you can hand the keys to. An uncapped one stays in the demo folder forever.\n\nHow would I fix this? I'd set the budget first and the prompt second.\n\nWhat's the worst case you'd want an agent to never cross?",
+        "Google just made custom AI assistants free.\n\nGems, now called Skills, used to sit behind a paid plan. Now anybody can build one.\n\nThe thing that makes them useful is they remember their setup. You write the instructions once.\n\nA marketing person builds a Campaign Strategist that already knows the brand voice, the audience, the platforms. Never re-explain it again.\n\nMost people will click it once and forget it exists. That's the miss.\n\nYour ideas aren't bad ideas. They're just not finished ideas. A Skill is a way to finish one and make it repeatable.\n\nIf it's repeatable, it's a skill.\n\nWhat are you already explaining to AI every single day that you could write down once?"
+      ],
+      "threads": [
+        "Opus 5.5 does most of what the big expensive model does, for way less.\n\nEveryone's gonna talk about the benchmark.\n\nI'm watching the price.\n\nCheap and good is what gets AI into a regular business. Not the leaderboard.\n\nDo more with the same.",
+        "Microsoft added a budget for AI agents. Cap the tokens, the cost, the time. Hit it, the agent stops.\n\nSounds boring.\n\nIt's the thing that finally lets a normal business owner say yes. You're not trusting the AI. You're trusting the limit.\n\nKnowing the worst case is what makes it safe to start.",
+        "Right now you're probably the message bus between your AI tools.\n\nCopy this here. Paste that there. Remember which window said what.\n\nA bunch of new stuff dropped this week trying to fire you from that job. One lead agent, a team behind it, and it only pings you when it needs a real call.\n\nWe're all just figuring this out as we go. But I'd rather be the boss than the courier."
+      ]
+    }
+  },
+  {
+    "kind": "youtube",
+    "date": "2026-12-26",
+    "source": "The Koerner Office",
+    "title": "He Makes $13K/Month Checking Gas Bills (20 Hours a Week) [NO ADS + EARLY ACCESS]",
+    "url": "https://www.youtube.com/watch?v=HhPotUpEjys",
+    "video_id": "HhPotUpEjys"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-26",
+    "topic": "model_releases",
+    "title": "Ant Group Open-Sources Ling-3.3-flash with Major Agentic Gains and Up to 2.75x Throughput at the Same Model Scale",
+    "url": "https://www.antgroup.com/en/news-media/press-releases/1798263000000",
+    "snippet": "# Ant Group Open-Sources Ling-3.3-flash with Major Agentic Gains and Up to 2.75x Throughput at the Same Model Scale\n\n2026\u5e7412\u670826\u65e5\n\nHANGZHOU, December 26, 2026 \u2014 Ant Group today announced the open-source release of Ling-3.3-flash, its latest native multimodal Mixture-of-Experts (MoE) model, released under the MIT license. Built at the same 560B-parameter scale\u201425B active per token and a 1M-token con"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-26",
+    "topic": "model_releases",
+    "title": "LLM-jp-4.2-8b-thinking: NII Open Model Release | TSN",
+    "url": "https://tsnmedia.org/llm-jp-4-2-8b-thinking/",
+    "snippet": "# Japan\u2019s NII Releases LLM-jp-4.2-8b-thinking Under Apache 2.0\n\nDecember 26, 2026\n\nIllustration for TSN. Not a product image.\n\nJapan\u2019s National Institute of Informatics has released LLM-jp-4.2-8b-thinking, a dense language model of about 8.6 billion parameters, under the Apache 2.0 licence, and has published supervised fine-tuning, preference and reinforcement learning datasets alongside the weigh"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-26",
+    "topic": "model_releases",
+    "title": "Anthropic has introduced a more economical Opus 5.5 model | AKM EN",
+    "url": "https://www.akm.ru/eng/news/anthropic-has-introduced-a-more-economical-opus-5-5-model-/",
+    "snippet": "# Anthropic has introduced a more economical Opus 5.5 model \n\n AK&M \n\n AK&M 26 December 2026 14:39\n\n The American AI company Anthropic PBC is launching a new AI model to solve a wide range of business problems at lower cost. This is reported in the press release of Anthropic. \n\n Anthropic introduced Claude Opus 5.5, which solves most tasks in the same way as the more advanced Fable 5.1 model, but "
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-26",
+    "topic": "product_releases",
+    "title": "Wilder launches local AI video editor for Reels and Shorts \u2014 Pressbox",
+    "url": "https://pressbox.com/press-releases/wilder-launches-local-ai-video-editor-for-reels-and-shorts",
+    "snippet": "Wilder launches local AI video editor for Reels and Shorts \u2014 Pressbox\n\n# Wilder launches local AI video editor for Reels and Shorts\n\nWilder is now available as a local AI video editor for creators making Reels, Shorts and TikToks. It works with supported AI apps and edits and renders footage on the user's computer.\n\n Published 2026-12-26 Wilder \n\nWilder is now available, bringing short-form video "
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-26",
+    "topic": "product_releases",
+    "title": "Alibaba says its new AI music model HappyShrimp 2.0 can copy a singer's voice, accent and all",
+    "url": "https://the-decoder.com/alibaba-says-its-new-ai-music-model-happyshrimp-2-0-can-copy-a-singers-voice-accent-and-all/",
+    "snippet": "Alibaba says its new AI music model HappyShrimp 2.0 can copy a singer's voice, accent and all\n\n \n\n Jonathan Kemper View the LinkedIn Profile of Jonathan Kemper Dec 26, 2026 \n\n# Alibaba says its new AI music model HappyShrimp 2.0 can copy a singer's voice, accent and all\n\nAlibaba has released HappyShrimp 2.0, an AI music model that mimics singing voices from reference recordings and generates songs"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-26",
+    "topic": "product_releases",
+    "title": "MWS Cloud has launched a platform for operating AI models | AKM EN",
+    "url": "https://www.akm.ru/eng/news/mws-cloud-has-launched-a-platform-for-operating-ai-models/",
+    "snippet": "# MWS Cloud has launched a platform for operating AI models\n\n AK&M \n\n AK&M 26 December 2026 09:52\n\n MWS Cloud, part of MTS Web Services, has launched a platform for the implementation and operation of artificial intelligence models Inference Valve. It allows you to output any trained ML models, large language models (LLM) and computer vision (CV) models to production. This is stated in the message"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-26",
+    "topic": "product_releases",
+    "title": "Google Opens Gemini AI Skills to All Users for Free | The Tech Buzz",
+    "url": "https://techbuzz.ai/articles/google-opens-gemini-ai-skills-to-all-users-for-free",
+    "snippet": "AI Gemini Dec 26, 2026\n\n# Google Opens Gemini AI Skills to All Users for Free\n\nGemini Gems feature drops paywall, letting anyone create custom AI assistants\n\nBy The Tech Buzz 4 min read\n\n1 source\n\n1. Wired wired.com \u2197 (opens in a new tab)\n\nGoogle Gemini app interface on smartphone screen showing Gems/Skills creation panel with configuration options. AI-generated illustration by The Tech Buzz. Edit"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-26",
+    "topic": "ai_agents",
+    "title": "Microsoft Agent Framework 1.29.0: New Budgeting and Telemetry Updates",
+    "url": "https://thecopilotinsider.com/article/microsoft-agent-framework-1-29-0-introduces-autonomous-budgeting-0f48a44c",
+    "snippet": "Brief Microsoft 365 2026-12-25 1 min read\n\n# Microsoft Agent Framework 1.29.0 Introduces Autonomous Budgeting\n\nNew budget controls for autonomous agent loops and improved telemetry for MCP servers highlight the 1.29.0 release of the Microsoft Agent Framework.\n\nBy The Copilot Insider Editorial Team \u00b7 1 verified source Copy article link\n\nKey Takeaways\n\n- New AgentLoopMiddleware budget controls allow"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-26",
+    "topic": "ai_agents",
+    "title": "One Person, a Whole Team of Agents: Open-Sourcing Starling Agents (MIT) - DEV Community",
+    "url": "https://dev.to/starling_agents/one-person-a-whole-team-of-agents-open-sourcing-starling-agents-mit-26gl",
+    "snippet": "Starling Agents\n\n Posted on Dec 25 \u2022 AI-assisted \n\n# One Person, a Whole Team of Agents: Open-Sourcing Starling Agents (MIT) \n\nStop reading 10-page tutorials just to wire up a multi-agent workflow.\n\nOne person can run a whole team of agents.\n\nToday I'm sharing Starling Agents (MIT open-source): an AI-native, Agent-friendly orchestration platform for Claude Code, Codex, Antigravity, Pi, and 35+ ACP"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-26",
+    "topic": "ai_agents",
+    "title": "JetBrains Datalore 2026.5 Adds Agentic AI | App Developer Magazine",
+    "url": "https://appdevelopermagazine.com/jetbrains-datalore-2026.5-adds-agentic-ai/",
+    "snippet": "# JetBrains Datalore 2026.5 Adds Agentic AI\n\nJetBrains Datalore 2026.5 introduces workspace-level agentic AI chats, hosted Data Apps for Streamlit and Dash, SharePoint and OneDrive connectors, and unified navigation for data teams.\n\n By Russ Scritchfield Friday, December 25, 2026 6 min read \n\nJetBrains has released JetBrains Datalore 2026.5, expanding its collaborative data science platform beyond"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-26",
+    "topic": "ai_small_business",
+    "title": "Zoft Launches AI Operations Platform for Front Desk and Back Office Work \u2014 Pressbox",
+    "url": "https://pressbox.com/press-releases/zoft-launches-ai-operations-platform-for-front-desk-and-back-office-work",
+    "snippet": "Zoft's AI operations platform is live, helping businesses build voice and chat agents, workflows, and browser agents for customer conversations and back-office tasks. Teams can configure approvals, spending caps, activity records, and human handoff.\n\n Published 2026-12-25 India Zoft.AI Private Limited \n\nZoft announces the availability of its AI operations platform for businesses and teams seeking "
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-26",
+    "topic": "ai_small_business",
+    "title": "What Does an AI Automation Specialist Do? (And When to Hire One) - DEV Community",
+    "url": "https://dev.to/mahfuzul_hasan/what-does-an-ai-automation-specialist-do-and-when-to-hire-one-13be",
+    "snippet": "**An AI automation specialist finds the repetitive work that slows a business down and replaces it with reliable workflows: they connect the tools you already use, add AI where a task needs reading, writing or judgement, and make sure a person stays in control of anything that matters.** The job is part process design, part integration and part quality control. Building the workflow is usually the"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-26",
+    "topic": "ai_small_business",
+    "title": "How to start an AI automation agency in 30 days: from prototype to first paid client - DEV Community",
+    "url": "https://dev.to/ai_automationblueprint_8/how-to-start-an-ai-automation-agency-in-30-days-from-prototype-to-first-paid-client-3852",
+    "snippet": "# How to start an AI automation agency in 30 days: from prototype to first paid client\nYou can start an AI automation agency by choosing one high-ROI SMB workflow - like lead qualification or missed-call booking - building a working prototype in a week using n8n and OpenAI, pitching it to 20 target prospects in week two, landing a paid pilot by week three, and delivering a live system by day 30. T"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-26",
+    "topic": "ai_small_business",
+    "title": "alliancetek expands agentic ai development services to help busin",
+    "url": "https://www.forpressrelease.com/forpressrelease/677882/21/alliancetek-expands-agentic-ai-development-services-to-help-businesses-automate-complex-workflows",
+    "snippet": "AllianceTek, a provider of custom software development and digital transformation solutions, has expanded its Agentic AI Development Services to help businesses design, develop, and deploy AI-powered systems capable of handling complex, multi-step workflows with greater automation and adaptability. As organizations look beyond traditional automation, agentic AI is emerging as an approach for build"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-26",
+    "topic": "ai_labs",
+    "title": "Claude Code | TLDR",
+    "url": "https://tldr.tech/story/69aadd3c-99a6-4f69-9e80-2b77bb8e3124",
+    "snippet": "Claude Code | TLDR\n\n# Claude Code\n\nAnthropic presents Claude Code as an AI coding agent that can plan, write code, run tests, and open pull requests across tasks ranging from bug fixes to multi-day migrations. Anthropic says users control its permissions; it also says independent evaluation and external red teams did not demonstrate a successful prompt-injection attack in auto mode, while warning "
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-26",
+    "topic": "ai_labs",
+    "title": "LLVeriM: Formal semantics of low-level languages in Lean 4 | TLDR",
+    "url": "https://tldr.tech/story/477a4037-684f-4242-92bf-6770d6281bd4",
+    "snippet": "LLVeriM: Formal semantics of low-level languages in Lean 4 | TLDR\n\n# LLVeriM: Formal semantics of low-level languages in Lean 4\n\ngithub.com 5 min read\n\nMistral\u2019s Formal team has publicly released LLVeriM, a work-in-progress Lean 4 framework for formal semantics of low-level languages, starting with LLVM IR. Its LLVM2Lean 0.4.1 implementation has 49 known cases where it can report a result other th"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-26",
+    "topic": "ai_labs",
+    "title": "Google and Solo.io's Agent Substrate reaches version 1.0 | TLDR",
+    "url": "https://tldr.tech/story/c801ceae-8a64-4155-98f8-7e1229c70182",
+    "snippet": "Google and Solo.io's Agent Substrate reaches version 1.0 | TLDR\n\n# Google and Solo.io's Agent Substrate reaches version 1.0\n\nAgent Substrate is presented as a platform within Kubernetes for running AI agents with greater density, isolation, and support for rapid session churn. The article says Google and Solo.io developed it together, and reports that it reached version 1.0 in under six months. Op"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-26",
+    "topic": "ai_labs",
+    "title": "Google\u2019s Artemis gives coding agents an Android phone | TLDR",
+    "url": "https://tldr.tech/story/814e8003-b8f6-4862-b42a-0654dbaa56eb",
+    "snippet": "Google\u2019s Artemis gives coding agents an Android phone | TLDR\n\n# Google\u2019s Artemis gives coding agents an Android phone\n\nnews.sulat.com 10 min read\n\nGoogle\u2019s open-source Artemis lets coding agents operate Android phones or emulators through screenshots, taps and typing, using a Gemini model to interpret the screen; an MCP server connects it to agents such as Codex. In the author\u2019s demonstrations, Co"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-26",
+    "topic": "ai_labs",
+    "title": "Codex's hidden agent message board: what it does | TLDR",
+    "url": "https://tldr.tech/story/f1fffa33-be83-4350-9a10-1f7b597bd471",
+    "snippet": "Codex's hidden agent message board: what it does | TLDR\n\n# Codex's hidden agent message board: what it does\n\nnews.sulat.com 8 min read\n\nThe author explains how to enable Codex\u2019s experimental agent message board and reports a 24-run smoke test: four-agent coding tasks got all four files right in 9 of 12 board runs, compared with 6 of 12 runs using direct messages. The author cautions that the sampl"
   }
 ]
