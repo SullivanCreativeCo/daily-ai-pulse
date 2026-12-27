@@ -38198,5 +38198,207 @@
     "title": "Codex's hidden agent message board: what it does | TLDR",
     "url": "https://tldr.tech/story/f1fffa33-be83-4350-9a10-1f7b597bd471",
     "snippet": "Codex's hidden agent message board: what it does | TLDR\n\n# Codex's hidden agent message board: what it does\n\nnews.sulat.com 8 min read\n\nThe author explains how to enable Codex\u2019s experimental agent message board and reports a 24-run smoke test: four-agent coding tasks got all four files right in 9 of 12 board runs, compared with 6 of 12 runs using direct messages. The author cautions that the sampl"
+  },
+  {
+    "kind": "digest",
+    "date": "2026-12-27",
+    "headline": "Chris Koerner started 12 businesses with AI this year and ranked them worst to best.",
+    "url": "archive/2026-12-27.html",
+    "posts": {
+      "linkedin": [
+        "Chris Koerner started 12 businesses with AI this year.\n\nThe ones that worked all started the same way. A pain he already knew.\n\nSoftware he and his friends hated. A permission slip problem at church. A friend who was great at something.\n\nNone of it came from hunting for ideas. It came from his own week.\n\nThat's the part I keep chewing on. AI made it cheap to try. Most of his tests cost less than a tank of gas. So the hard part isn't building anymore.\n\nThe hard part is noticing.\n\nWhat do you complain about every month? What do you keep re-explaining to people? What do friends ask you to just handle?\n\nThat's not a random thought. That's a buying signal wrapped in a frustration burrito.\n\nYour ideas aren't bad ideas. They're just not finished ideas.\n\nWhat's the one you've been annoyed by the longest?",
+        "Four companies shipped agent stuff this week and they all landed on the same move.\n\nShopify Shell stages every change as a draft. You review before it goes live.\n\nDecagon routes agent edits through the same git review as code.\n\nNVIDIA's NOCA keeps approval outside the model entirely.\n\nA small marketing agency in California drafts customer replies and waits for the owner to say yes.\n\nSame idea four times. The AI proposes. A person decides.\n\nThat's not a limit on the tech. That's why it's getting trusted with real stuff.\n\nHere's what I like about it for small business. The owner doesn't have to trust the AI on day one. They just have to read a draft and hit approve.\n\nThen when one type of question comes back right every time, let that one go on its own.\n\nOne type at a time.\n\nWhat's the first thing in your business you'd let an agent send without asking?",
+        "OpenAI's Dots agent is now on ChatGPT Plus.\n\nIt runs on its own virtual computer. It plugs into over 10,000 tools. It can sign into sites through your password manager. In the US it has a wallet and can check out.\n\nSoon each one gets its own email address and can sit in your live meetings.\n\nThink about how weird that is for a second.\n\nYour assistant used to summarize the meeting after. Now it's in the room, answering questions.\n\nI'm not freaked out. I'm curious. Because for a small business owner, the boring stuff is the real win. Reservations. Reorders. Watching a price.\n\nThe question isn't can it do it. It's what you'd still want a human to approve.\n\nI'd say anything that spends money or speaks for you.\n\nWhere would you draw that line?"
+      ],
+      "threads": [
+        "Stripe says new businesses launching on it every week doubled in a year.\n\n63% of the companies formed on its startup product this spring had one founder.\n\nOne person.\n\nChris Koerner's take was that this isn't people registering LLCs for fun. This is real money.\n\nSo the bar for starting dropped. The bar for picking something worth starting didn't.\n\nThat's the whole game right now.",
+        "Earendil's team needed to change a font.\n\nSo their agent built a glyph editor. Everyone edited live. Then they shut it down.\n\nThat's it. Software for an afternoon.\n\nWe've always treated software like a thing you build once and maintain forever. Turns out some of it is just a tool you pick up, use, and put back.\n\nI think that's the weirdest shift of the year.",
+        "Tencent says its new open model does office work for about 5 cents a task.\n\nDeepseek's comparable one is nearly 40 cents.\n\nThose are Tencent's own numbers, so salt.\n\nBut here's what I'd ask. How many of your tasks actually need the fancy model?\n\nMost small business work is reading, sorting, and drafting. The cheap one might be just fine.\n\nDo more with the same, not the same with less."
+      ]
+    }
+  },
+  {
+    "kind": "youtube",
+    "date": "2026-12-27",
+    "source": "The Koerner Office",
+    "title": "I Tested 12 AI Businesses in 2026: Here's What Worked",
+    "url": "https://www.youtube.com/watch?v=bvmlxJpOwC4",
+    "video_id": "bvmlxJpOwC4"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-27",
+    "topic": "model_releases",
+    "title": "Tencent claims Hy4.1 Flash nearly matches Deepseek on office work for far less",
+    "url": "https://the-decoder.com/tencent-claims-hy4-1-flash-nearly-matches-deepseek-on-office-work-for-far-less/",
+    "snippet": "Jonathan Kemper View the LinkedIn Profile of Jonathan Kemper Dec 26, 2026 \n\n# Tencent claims Hy4.1 Flash nearly matches Deepseek on office work for far less\n\nTencent has released Hy4.1 Flash, an open-weight model built for office work and computer use. The company bills it as its \"most cost-effective Hy model to date.\" It accepts text and images, handles up to one million tokens of context, and ac"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-27",
+    "topic": "model_releases",
+    "title": "",
+    "url": "https://dessi.cc/en/google-announces-gemini-4-flagship-ai-model-after-months-of-delays/",
+    "snippet": "01/10/26 | 9:39 am | Alphabet's Google | Anthropic and OpenAI | Google announces Gemini 4 flagship AI model \n\n## Google announces Gemini 4 flagship AI model after months of delays\n\n \n\nAlphabet\u2019s Google on Wednesday announced a new top-tier artificial intelligence model to anchor its Gemini 4 generation of models in a fresh bid to catch up to rivals Anthropic and OpenAI in the AI race.\n\nThe new mod"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-27",
+    "topic": "model_releases",
+    "title": "DeepSeek\u53d1\u5e03V4\u6a21\u578b\uff0c\u6027\u80fd\u63d0\u5347\u663e\u8457 | limbo",
+    "url": "https://www.limbo.news/news/ingested-v54cu",
+    "snippet": "\u6570\u636e\u66f4\u65b0\u65f6\u95f4\n\n12\u670827\u65e5 01:00\n\n\u542f\u7528\u6765\u6e90\n\n\u516c\u53f8\u52a8\u6001 DeepSeek Official 12\u670827\u65e5 01:00\n\n# DeepSeek\u53d1\u5e03V4\u6a21\u578b\uff0c\u6027\u80fd\u63d0\u5347\u663e\u8457\n\n\u6458\u8981\n\nDeepSeek\u5b98\u65b9\u5ba3\u5e03\u63a8\u51faV4\u6a21\u578b\uff0c\u8be5\u7248\u672c\u5728\u6027\u80fd\u4e0a\u5b9e\u73b0\u663e\u8457\u63d0\u5347\uff0c\u5177\u4f53\u7ec6\u8282\u5c1a\u672a\u516c\u5e03\u3002\n\n\u80cc\u666f\u89e3\u91ca\n\n...\n\n\u539f\u6587\u8bd1\u6587\n\n\u4ee5\u4e0b\u4e3a\u6293\u53d6\u5230\u7684\u539f\u6587\u5185\u5bb9\u8bd1\u6587\uff0c\u5df2\u7edf\u4e00\u4e3a\u7ad9\u5185\u9605\u8bfb\u683c\u5f0f\u3002\n\n## DeepSeek-V4 \u9884\u89c8\u7248\uff1a\u8fc8\u5165\u767e\u4e07\u4e0a\u4e0b\u6587\u666e\u60e0\u65f6\u4ee3\n\n\u4eca\u5929\uff0c\u6211\u4eec\u5168\u65b0\u7cfb\u5217\u6a21\u578b DeepSeek-V4 \u7684\u9884\u89c8\u7248\u672c\u6b63\u5f0f\u4e0a\u7ebf\u5e76\u540c\u6b65\u5f00\u6e90\u3002\n\nDeepSeek-V4 \u62e5\u6709\u767e\u4e07\u5b57\u8d85\u957f\u4e0a\u4e0b\u6587\uff0c\u5728 Agent \u80fd\u529b\u3001\u4e16\u754c\u77e5\u8bc6\u548c\u63a8\u7406\u6027\u80fd\u4e0a\u5747\u5b9e\u73b0\u56fd\u5185\u4e0e\u5f00\u6e90\u9886\u57df\u7684\u9886\u5148\u3002\u6a21\u578b\u6309\u5927\u5c0f\u5206\u4e3a\u4e24\u4e2a\u7248\u672c\uff1a\n\n\u5373\u65e5\u8d77\u767b\u5f55\u5b98\u7f51 chat.deepseek.com\u6216\u5b98\u65b9App\uff0c\u5373\u53ef\u4e0e\u6700\u65b0\u7684 DeepSeek-V4 \u5bf9\u8bdd\uff0c\u63a2\u7d22 1M \u8d85\u957f\u4e0a\u4e0b\u6587\u8bb0\u5fc6\u7684\u5168\u65b0\u4f53\u9a8c\u3002"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-27",
+    "topic": "product_releases",
+    "title": "Google rolls out documentary-style Audio Overviews in Gemini Notebook | AI Market Watch",
+    "url": "https://www.ai-market-watch.com/news/google-adds-documentary-style-audio-overviews-to-gemini-notebook-g562gu",
+    "snippet": "December 27, 2026\n\n# Google rolls out documentary-style Audio Overviews in Gemini Notebook\n\n## The AMW Read\n\n> The beta adds a richer format to Google's existing audio summaries, with an immediate impact on document-to-audio workflows.\n\nGoogle rolls out documentary-style Audio Overviews in Gemini Notebook\n\nGoogle is rolling out a beta that turns notebook sources, such as lecture notes and long rep"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-27",
+    "topic": "product_releases",
+    "title": "OpenAI Introduces Dots Agent and Redesigns ChatGPT Plus Mobile App | TechyNews",
+    "url": "https://techynews.lat/article/openai-introduces-dots-agent-and-redesigns-chatgpt-plus-mobile-app-sDVvy2",
+    "snippet": "# OpenAI Introduces Dots Agent and Redesigns ChatGPT Plus Mobile App\n\nDecember 27, 2026 3 min read Intelligent Draft\n\n### Executive Summary\n\n\"OpenAI is bringing its highly anticipated Dots agent to ChatGPT Plus subscribers worldwide, bridging the gap between passive summaries and real-time interactive AI. Alongside the avatar rollout, the mobile app has been redesigned with a streamlined interface"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-27",
+    "topic": "product_releases",
+    "title": "imageto3d launches free browser based ai image to 3d model genera",
+    "url": "https://forpressrelease.com/forpressrelease/682757/17/imageto3d-launches-free-browser-based-ai-image-to-3d-model-generator",
+    "snippet": "# ImageTo3D Launches Free Browser-Based AI Image-to-3D Model Generator\n\n 2026-12-27 10:25:25 Computer \n\n Wilmington, Delaware, USA - ImageTo3D today announced the general availability of its browser-based AI generator that turns a single reference image into a production-ready 3D model in about 40 seconds. No sign-up is required to try it: visitors get two free preview renders per day, and every r"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-27",
+    "topic": "product_releases",
+    "title": "A more helpful creative agent in Google Flow | NextHeadline",
+    "url": "https://www.nextheadline.io/news/article/a-more-helpful-creative-agent-in-google-flow/",
+    "snippet": "# A more helpful creative agent in Google Flow \n\n S \n\n santosh \u2022 Source: Google AI Blog Published December 26, 2026 at 2:30 PM \n\n \n\nAI-generated editorial illustration\n\nYour agent in Google Flow can now tackle longer, multi-step production work, helping you build your plan and create visuals, voiceovers, and music while keeping every creative decision. Reported via Google AI Blog in Artificial Int"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-27",
+    "topic": "product_releases",
+    "title": "OpenAI rolls out text-to-audio sound generation in ChatGPT and Codex | Startup1000",
+    "url": "https://www.startup1000.com/news/openai-rolls-out-text-to-audio-sound-generation-in-chatgpt-and-codex",
+    "snippet": "# OpenAI rolls out text-to-audio sound generation in ChatGPT and Codex\n\nOpenAI launched high-fidelity stereo sound generation for paid ChatGPT and Codex users on web and desktop, adding effects, ambience, music, and speech.\n\nWritten by Startup1000 Staff\n\nDecember 26, 2026\n\nImage source: Neowin\n\nOpenAI has rolled out text-to-audio sound generation inside ChatGPT and Codex for all paid plans globall"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-27",
+    "topic": "ai_agents",
+    "title": "Pi Roam agentic operating system launch: $25M seed round",
+    "url": "https://globalhorizondaily.com/articles/earendil-pi-roam-agentic-operating-system-launch",
+    "snippet": "# Pi Roam agentic operating system launch: $25M seed round\n\nUpdated Dec 27, 2026, 04:20 AM\n\n## Vienna-based startup Earendil has released Pi Roam, an open-source agentic operating system designed for collaborative AI agent development. The platform allows multiple users to build, share, and run agents together in real-time environments. This launch coincides with a $25 million seed funding round l"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-27",
+    "topic": "ai_agents",
+    "title": "Pydantic launches open coding agent with 100+ tools and multi-provider sandboxes | The Daily Token",
+    "url": "https://thedailytoken.news/story/pydantic-launches-open-coding-agent-with-100-tools-and-multi-18pi92m",
+    "snippet": "# Pydantic launches open coding agent with 100+ tools and multi-provider sandboxes\n\nPublished 2026-12-26 \u00b7 Updated 2026-12-26 13:00 UTC\n\nPydantic has released Pax and Harness 1.0, an open-source coding agent with over 100 capabilities, remote sandbox support across 10 providers, and a self-extending plugin system.\n\nWhy it matters An open-source agent framework with broad sandbox and plugin support"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-27",
+    "topic": "ai_agents",
+    "title": "Decagon lets teams build AI agents in Codex and Claude Code | Outsource Accelerator",
+    "url": "https://news.outsourceaccelerator.com/decagon-mcp-codex-claude-code/",
+    "snippet": "# Decagon lets teams build AI agents in Codex and Claude Code\n\n Danica Macayan \n\n Posted on December 26, 2026 \n\nKey facts\n\n- Decagon introduced Decagon MCP on Dec. 16, 2026.\n- Teams can build and test Decagon agents in Codex or Claude Code.\n- Decagon says early agent builds cut build times by 50%.\n- Access runs through role-based controls and existing single sign-on (SSO).\n\nSource: Decagon\n\nSAN FR"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-27",
+    "topic": "ai_agents",
+    "title": "Shopify Labs launches Shell AI agent store builder | OpenTools",
+    "url": "https://opentools.ai/news/shopify-labs-shell-ai-agent-custom-store-software",
+    "snippet": "# Shopify Labs launches Shell AI agent store builder\n\nShopify Labs launched Shell, an experimental AI agent app included with every Shopify plan on Mac and the web that builds custom store software, storefronts, and automations as reviewable drafts on live data.\n\nBy OpenTools Editorial Team \u00b7 Last updated December 26, 2026\n\n...\n\nGraphic: OpenTools \u00b7 Source image\n\n## Mentioned Tools & Comparisons\n\n"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-27",
+    "topic": "ai_agents",
+    "title": "NVIDIA's NOCA Scores 90.8% on OSWorld 1.0 Under Apache 2.0",
+    "url": "https://alphasignal.ai/paper/nvidia-s-noca-lets-ai-agents-run-real-desktops-hitting-90-8-on-osworld",
+    "snippet": "# NVIDIA's NOCA Lets AI Agents Run Real Desktops Hitting 90.8% on OSWorld\n\nNVIDIA open-sourced a computer-use agent framework that puts authority, approvals, and completion checks in deterministic code outside the model.\n\n NVIDIA AI \u00b7 Dec 26, 2026\n\nPro\n\nDetails By AlphaSignal newsroom \n\nAuthor\n\nBy AlphaSignal newsroom\n\n## Takeaways\n\n- NVIDIA open-sourced NOCA under Apache 2.0, a framework for secu"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-27",
+    "topic": "ai_small_business",
+    "title": "AI Automation for Small Businesses: 5 Workflows to Start With - DEV Community",
+    "url": "https://dev.to/javed_iqbal_khan/ai-automation-for-small-businesses-5-workflows-to-start-with-26fl",
+    "snippet": "## 1. Website Lead Capture and Qualification\n\n...\n\n## 2. Automated Customer Follow-Ups\n\n...\n\n1. A new lead enters the CRM.\n\n...\n\n## 3. AI-Powered Customer Support\n\n...\n\nSimple, low-risk responses can follow an approved automation policy.\n\n...\n\n## 4. CRM Updates and Business Workflow Automation\nMany businesses use different tools to manage customers, sales, projects, and communication.\nWhen these t"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-27",
+    "topic": "ai_small_business",
+    "title": "12 AI Automation Examples for Small Business (and What an AI Automation Agency Actually Does)",
+    "url": "https://www.blogarama.com/marketing-blogs/1442461-krrivyco-blog/84203330-automation-examples-for-small-business-what-agency-actually-does",
+    "snippet": "Looking for AI automation examples you can actually use? Here are 12, pulled from the jobs small and mid-sized businesses hand to AI first: replying to new leads in seconds, texting back missed calls, answering the phone after hours, sorting the support inbox, chasing invoices and writing the weekly report.\n\nEach one comes with what it does, the tools it usually runs on and who it fits.\n\nMost list"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-27",
+    "topic": "ai_small_business",
+    "title": "Grizzly Media Co Adds AI Automation to Every Small Business Plan Press Services",
+    "url": "https://smb.theleesvilleleader.com/article/Grizzly-Media-Co-Adds-AI-Automation-to-Every-Small-Business-Plan/6b3077d635d95300021d96ca",
+    "snippet": "Woodland Hills, United States - December 16, 2026 / Grizzly Media Co /\nWOODLAND HILLS, Calif. - Grizzly Media Co, a marketing agency serving Los Angeles and the Inland Empire, now sets up AI automation for small businesses as part of every client plan, at no extra charge.\nThe service targets the repeat work that fills an owner's week: the same customer emails, quote follow-ups, missed texts and we"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-27",
+    "topic": "ai_small_business",
+    "title": "Acora One Launches Four New AI Services to Help UK SMEs Adopt Microsoft Copilot Safely - AI | EUROPESAYS.COM",
+    "url": "https://www.europesays.com/ai/287666/",
+    "snippet": "NORWICH, England, Dec. 22, 2026 /PRNewswire/ \u2014 Acora One, the SME-focused managed IT services provider within the Acora Group and an accredited Microsoft Solutions Partner, has launched four AI Enablement services for UK small and medium-sized businesses. The services help SMEs move beyond buying AI tools to getting measurable value from Microsoft Copilot, safely. They are packaged and delivered b"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-27",
+    "topic": "ai_labs",
+    "title": "OpenAI isn't pursuing full RSI; how close AI is unclear | TLDR",
+    "url": "https://tldr.tech/story/1a0da9c2-9fd5-4a62-a8a5-e79c17ee916f",
+    "snippet": "OpenAI isn't pursuing full RSI; how close AI is unclear | TLDR\n\n# OpenAI isn't pursuing full RSI; how close AI is unclear\n\nread.getsuperintel.com 36 min read\n\nOpenAI says it is not pursuing \u201cfull recursive self-improvement\u201d (RSI), which the article defines as AI building successive generations without people assessing the research and deciding what to adopt. The author finds no reliable way to est"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-27",
+    "topic": "ai_labs",
+    "title": "Open-source ESP32 kit brings OpenAI voice chat to cheap\u2026 | TLDR",
+    "url": "https://tldr.tech/story/17ba64d3-86e9-43a5-bcd3-8055159f2857",
+    "snippet": "Build a talking desk robot with OpenAI\u2019s ESP32 voice kit | TLDR\n\n# Build a talking desk robot with OpenAI\u2019s ESP32 voice kit\n\nnews.sulat.com 9 min read\n\nOpenAI has open-sourced openai-live-esp32, a voice kit that lets ESP32 boards connect to its Live API for spoken conversations and device actions. The author tested the kit\u2019s code in a simulated desk robot, where it followed light and movement comm"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-27",
+    "topic": "ai_labs",
+    "title": "Opus 5.6 beats GPT 6.3 Astra at Heroes 3 | TLDR",
+    "url": "https://tldr.tech/story/3050245b-4d6e-4723-bc40-82184cd7f547",
+    "snippet": "Opus 5.6 beats GPT 6.3 Astra at Heroes 3 | TLDR\n\n# Opus 5.6 beats GPT 6.3 Astra at Heroes 3\n\nGPT-6.3 Astra and Claude Opus 5.6 played one 66-day game of Heroes of Might and Magic III on VCMI AI, and Opus won. The author says the result does not establish which model is better: the models had different starting conditions, did not switch sides, and Astra previously won eight of nine games in a sepa"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-27",
+    "topic": "ai_labs",
+    "title": "Musk shares test scores for unreleased Grok models | TLDR",
+    "url": "https://tldr.tech/story/fbcdf1bd-f962-4a37-b9d7-23674dbcfebf",
+    "snippet": "# Musk shares test scores for unreleased Grok models\n\nnews.sulat.com 5 min read\n\nElon Musk shared scores for five unreleased Grok models, with the top 1.8-trillion-parameter model scoring 56.8 on the Artificial Analysis Intelligence Index, compared with 34.4 for public Grok 4.7. The score puts it below Gemini 4 Neon\u2019s 59.4 highest-setting result, though it ties Neon at a lower setting; the unrelea"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-27",
+    "topic": "ai_labs",
+    "title": "Beyond Prompt Injection: Strengthening Data Integrity and Epistemic Security in GPT Models - ChatGPT - OpenAI Developer Community",
+    "url": "https://community.openai.com/t/beyond-prompt-injection-strengthening-data-integrity-and-epistemic-security-in-gpt-models/1448567",
+    "snippet": "Beyond Prompt Injection: Strengthening Data Integrity and Epistemic Security in GPT Models - ChatGPT - OpenAI Developer Community\n\n# Beyond Prompt Injection: Strengthening Data Integrity and Epistemic Security in GPT Models \n\n icreateddisco4u December 26, 2026, 10:00am 1 \n\nRecent research into AI data poisoning, backdoor attacks, and the deliberate manipulation of publicly available information ra"
   }
 ]
