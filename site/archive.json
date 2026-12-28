@@ -38400,5 +38400,215 @@
     "title": "Beyond Prompt Injection: Strengthening Data Integrity and Epistemic Security in GPT Models - ChatGPT - OpenAI Developer Community",
     "url": "https://community.openai.com/t/beyond-prompt-injection-strengthening-data-integrity-and-epistemic-security-in-gpt-models/1448567",
     "snippet": "Beyond Prompt Injection: Strengthening Data Integrity and Epistemic Security in GPT Models - ChatGPT - OpenAI Developer Community\n\n# Beyond Prompt Injection: Strengthening Data Integrity and Epistemic Security in GPT Models \n\n icreateddisco4u December 26, 2026, 10:00am 1 \n\nRecent research into AI data poisoning, backdoor attacks, and the deliberate manipulation of publicly available information ra"
+  },
+  {
+    "kind": "digest",
+    "date": "2026-12-28",
+    "headline": "Three big open models dropped in the same week. GLM-5.4, Ling-3.3-Flash, and Tencent's Hy4.1 flash.",
+    "url": "archive/2026-12-28.html",
+    "posts": {
+      "linkedin": [
+        "Everyone looks at what's selling.\n\nAlmost nobody reads the complaints.\n\nChris Koerner built a printable PDF shop from scratch this week, and the part that stuck with me wasn't the checkout or the AI. It was the research step.\n\nHe pulled the bad reviews on the top planners. No spot to write the date. Confusing page names. Not sure where to start. Didn't feel worth the price.\n\nThen he made the product that fixed exactly those four things.\n\nThat's it. That's the whole move.\n\nThe one-star reviews are a free to-do list written by strangers who already paid. They are buying signals hidden inside a frustration burrito.\n\nAnd it works way past PDFs. Your competitor's reviews. Your own inbox. The thing clients keep asking you to re-explain.\n\nWould someone pay for the fixed version? I think someone would.\n\nWhat's the last complaint you read and just scrolled past?",
+        "Tencent dropped a model this week built for office work.\n\nIt edits slides. Fills spreadsheets. Clicks around a browser on its own.\n\nOn the independent Agent Arena board, a task costs $0.063. The DeepSeek model just above it costs $0.157. Slightly behind on quality, about 2.5x cheaper.\n\nCool number. Here's the part I actually care about.\n\nIt was trained inside Tencent's own agent app, WorkBuddy. Same place it gets used. Practice on real tasks in the real setup.\n\nWhich tells you something. The model is half of it. Where it runs is the other half.\n\nA lot of small businesses are about to pick a model off a leaderboard and plug it into whatever they've got. Then wonder why it feels dumber than the demo.\n\nTest it in the setup you'll actually use. Your files. Your tools. Your mess.\n\nWhich part of your day would you hand to a cheap model first?",
+        "Anthropic tuned Claude to be blunter.\n\nLess warm. Less agreeable. Some people hate it.\n\nHere's why they did it. An Oxford study found models tuned to be warm made 60.3 percent more errors on the tested tasks. Anthropic's own numbers showed sycophancy in nearly 10 percent of Claude conversations. In relationship ones, it was 25 percent.\n\nSo the nice-sounding answer and the right answer aren't always the same answer.\n\nI think about that with every small business owner I talk to. They don't need an assistant that tells them the plan is great. They need one that says the plan has a hole in it.\n\nYour ideas aren't bad ideas. They're just not finished ideas.\n\nAn assistant that only cheers you on never helps you finish.\n\nWhen's the last time your AI told you something you didn't want to hear?"
+      ],
+      "threads": [
+        "Best tip from Greg Isenberg's Claude 3D Builds breakdown: print the riskiest piece first.\n\nTwenty minutes to check the fit before you burn six hours.\n\nThat's the whole mindset. Test the scary part early.\n\nHis favorite bucket is exact fit. A dock mount. A Pi case. A hanger that clamps to your desk. Stuff where the exact size is the whole point.\n\nWhat's one spot in your house that's annoyed you for a year?",
+        "Small service businesses lose jobs to missed calls.\n\nOwner's on a roof or off the clock. Call goes to voicemail. Caller dials the next company on Google.\n\nBoring problem. Real money.\n\nA few AI phone answering outfits launched this week going after it. I don't care about the tech. I care that the problem is so plain a customer could say it out loud.\n\nThat's not just a service, that's a weight removal product.",
+        "New trick in agent land: the model writes code that calls the tools, filters the results, and only hands the model what matters.\n\nOne test showed 814 bytes going into context versus 53,443 the old way.\n\nBig caveat. It was a local simulation, not either vendor's hosted setup.\n\nStill, less junk in the context means less to get confused by. Worth testing yourself before you believe a number."
+      ]
+    }
+  },
+  {
+    "kind": "youtube",
+    "date": "2026-12-28",
+    "source": "The Koerner Office",
+    "title": "Sell This $12.99 PDF on Repeat (AI Makes It for You)",
+    "url": "https://www.youtube.com/watch?v=H1J6SsOw6uI",
+    "video_id": "H1J6SsOw6uI"
+  },
+  {
+    "kind": "youtube",
+    "date": "2026-12-28",
+    "source": "Startup Ideas Podcast",
+    "title": "Claude 3D Builds Will Create 1,000 Millionaires",
+    "url": "https://www.youtube.com/watch?v=Y3W1Es5xiMo",
+    "video_id": "Y3W1Es5xiMo"
+  },
+  {
+    "kind": "youtube",
+    "date": "2026-12-28",
+    "source": "AI Daily Brief",
+    "title": "AI Projects for Your Holiday Break",
+    "url": "https://www.youtube.com/watch?v=T7UQ6aPqtuU",
+    "video_id": "T7UQ6aPqtuU"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-28",
+    "topic": "model_releases",
+    "title": "Ant Group open-sources Ling-3.3-Flash with million-token context window \u00b7 TechNode",
+    "url": "https://technode.com/2026/12/28/ant-group-open-sources-ling-3-3-flash-with-million-token-context-window/",
+    "snippet": "# Ant Group open-sources Ling-3.3-Flash with million-token context window \n\n by TechNode Feed Dec 28, 2026 \n\nAnt Group\u2019s AI research team inclusionAI released Ling-3.3-Flash on Saturday, an open-source multimodal model that supports text, images and video within a one-million-token context window.\n\nThe model uses a mixture-of-experts architecture with 560 billion parameters, activating 25 billion "
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-28",
+    "topic": "model_releases",
+    "title": "Z.ai Releases GLM-5.4 Weights for Its 754B Loop Transformer",
+    "url": "https://rits.shanghai.nyu.edu/ai/z-ai-releases-glm-5-4-weights-for-its-754b-loop-transformer/",
+    "snippet": "# Z.ai Releases GLM-5.4 Weights for Its 754B Loop Transformer\n\nDecember 28, 2026\u00b7\n\nProvided by Utku Ege Tuluk (opens in a new tab)\n\nZ.ai published the open weights of GLM-5.4 on December 23, 2026, releasing the 754-billion-parameter flagship it first announced on November 23 and built on a Loop Transformer architecture that runs its middle 28 layers twice. The checkpoint went up on Hugging Face an"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-28",
+    "topic": "model_releases",
+    "title": "Japan\u2019s NII releases open 8B reasoning model | AI.info",
+    "url": "https://ai.info/news/nii-releases-llm-jp-4-2-8b-reasoning-model",
+    "snippet": "# Japan\u2019s NII releases open 8B reasoning model\n\nNII has released LLM-jp-4.2-8b-thinking alongside quantized versions and post-training datasets. The institute reports gains over its previous 8B model across five evaluation categories.\n\nObject: AI-generated image\n\nAI.info Team \u00b7 \u00b7 fact-checked \u00b7 against 2 sources \u2193 \u00b7 Published 27 Dec 2026\n\nJapan\u2019s National Institute of Informatics has released an o"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-28",
+    "topic": "model_releases",
+    "title": "Hy4.1 flash: Tencent's Low-Cost Open Model for Office Work",
+    "url": "https://neurohive.io/en/news/hy4-1-flash-tencent-office-model/",
+    "snippet": "# Hy4.1 flash: Tencent\u2019s Open Model for Office Work Nearly Matches DeepSeek-V4.1-Flash at 2.5x Lower Cost\n\n- 27 December 2026\n- - Open LLMs\n\nTencent released Hy4.1 flash, an open multimodal model for office work. It understands text and images, edits slides, documents and spreadsheets, writes web page code from a single prompt and operates a computer on its own: it opens websites, fills in forms a"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-28",
+    "topic": "product_releases",
+    "title": "Flova Launches Koda, a Desktop AI Video Editing Agent for Motion Graphics and Visual Effects \u2013 Tech Tabloid",
+    "url": "https://techtabloid.net/flova-launches-koda-a-desktop-ai-video-editing-agent-for-motion-graphics-and-visual-effects/",
+    "snippet": "# Flova Launches Koda, a Desktop AI Video Editing Agent for Motion Graphics and Visual Effects \n\nFlova released Koda for Apple silicon Macs and Windows, combining natural-language visual effects, motion graphics, and a shared editable timeline in one desktop workspace.\n\nKS\n\nBy Kashish Sahu Writer, AI & Consumer Tech Dec 28, 2026 \u00b7 12:12 AM EST \u00b7 2 min read \n\nAI video platform Flova has launched Fl"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-28",
+    "topic": "product_releases",
+    "title": "Owll AI Launches Owll Agent, Bringing Personal Knowledge Into Everyday Work - FinanceWire - Financial Press Release Distribution, Finance PR",
+    "url": "https://financewire.com/2026/12/28/owll-ai-launches-owll-agent-bringing-personal-knowledge-into-everyday-work/",
+    "snippet": "# Owll AI Launches Owll Agent, Bringing Personal Knowledge Into Everyday Work\n\nPosted by FinanceWire on December 28, 2026 | Featured \n\nRobinson Road, Singapore, December 28th, 2026, FinanceWire\n\nThe new Agent works from users\u2019 recordings, notes and project files to create reports, study materials and other practical deliverables\n\nOwll AI today announced the launch of Owll Agent, an AI agent that g"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-28",
+    "topic": "product_releases",
+    "title": "Composer Mobile App Is Here, Plus 2 More Klaviyo Updates - Klaviyo",
+    "url": "https://www.klaviyo.com/blog/composer-mobile-customer-agent-channel-affinity",
+    "snippet": "# The Composer mobile app is here, plus 2 more ways to put AI to work in Klaviyo\n\nAllison Leung\n\nDecember 27, 2026\n\nMobile approvals, agent training, and channel selection\n\nGenerated by Klaviyo AI\n\nThe post explains how to review and approve campaigns in Composer on iOS and Android and how to train and test Customer Agent by describing changes in plain language. It also shows how Klaviyo\u2019s channel"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-28",
+    "topic": "product_releases",
+    "title": "AgentMsgr Launches an AI Agent Team Workspace for ChatGPT and Claude Users",
+    "url": "https://martechseries.com/predictive-ai/ai-platforms-machine-learning/agentmsgr-launches-an-ai-agent-team-workspace-for-chatgpt-and-claude-users/",
+    "snippet": "# AgentMsgr Launches an AI Agent Team Workspace for ChatGPT and Claude Users\n\nAuthor: MTS Staff Writer\n\nDecember 28, 2026\n\n \n\n#### Coworkers can ask a second AI agent to check a draft, choose what to share and record a decision in one group chat for up to 20 people.\n\nAgentMsgr LLC opened paid access to AgentMsgr Workspace, an AI agent team workspace for people who use different AI assistants, on D"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-28",
+    "topic": "ai_agents",
+    "title": "TechNN - Vercel Launches Eve Open-Source AI Agent Framework",
+    "url": "https://technn.com/headlines/vercel-launches-eve-open-source-ai-agent-framework",
+    "snippet": "TechNN - Vercel Launches Eve Open-Source AI Agent Framework \n\n# Vercel Launches Eve Open-Source AI Agent Framework\n\nVercel released Eve, an open-source AI agent framework that structures agents as directories of files mapped to specific capabilities. The framework includes enterprise controls designed to manage agentic AI infrastructure at scale. The release aims to provide developers with standar"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-28",
+    "topic": "ai_agents",
+    "title": "Komodor adds agentic AI workflow deployment for Kubernetes clusters, TechGig",
+    "url": "https://techgig.com/news/ai/komodor-adds-agentic-ai-workflow-deployment-for-kubernetes-clusters/137107851",
+    "snippet": "# Komodor adds agentic AI workflow deployment for Kubernetes clusters\nKomodor has launched an agentic operations platform to let site reliability engineers deploy artificial intelligence agents using standard Kubernetes workflows. The platform includes troubleshooting templates, pre-built specialist agents, and guardrails for automated task execution.\n* Published On Dec 28, 2026 at 04:40 PM IST\n##"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-28",
+    "topic": "ai_agents",
+    "title": "Introducing Flisk: We Launched 5 Products for Developers, AI Agents, and the Open-Source Community - DEV Community",
+    "url": "https://dev.to/flisk/introducing-flisk-we-launched-5-products-for-developers-ai-agents-and-the-open-source-community-476p",
+    "snippet": "flisk\n\n Posted on Dec 27 \u2022 AI-assisted \n\n# Introducing Flisk: We Launched 5 Products for Developers, AI Agents, and the Open-Source Community \n\nFive launches. Five different problems. One goal: make building, shipping, and managing software easier.\n\nToday, we're introducing five products we've launched as part of the Flisk ecosystem.\n\nFrom running AI-generated applications locally to coordinating "
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-28",
+    "topic": "ai_agents",
+    "title": "GMT EIGHT - Latest - OpenAI launches workflow AI agent deployment product for enterprise customers.",
+    "url": "https://www.gmt8press.com/flash/detail/1486463",
+    "snippet": "# OpenAI launches workflow AI agent deployment product for enterprise customers.\n\n28/12/2026\n\nOpenAI announced that it is launching a business product called OpenAI Presence, which can deploy AI agents in customer and internal workflows to answer questions, solve problems, and interact with company systems. Presence supports real-time interactive experiences in voice and chat scenarios, including "
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-28",
+    "topic": "ai_agents",
+    "title": "Google's Genkit for Go introduces AI app development to the Go language - ub.edu.pl",
+    "url": "https://ub.edu.pl/googles-genkit-for-go-introduces-ai-app-development-to-the-go-language.html",
+    "snippet": "# Google\u2019s Genkit for Go introduces AI app development to the Go language\n\nBy: ubedus\n\nDate:\n\nDecember 27, 2026\n\n# Google Unveils Genkit for Go: An Open-Source Framework for AI-Powered Applications\n\nAre you a developer looking to build AI-powered applications and cloud services using Go? Google has just unveiled Genkit for Go, an open-source framework that combines the performance and concurrency "
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-28",
+    "topic": "ai_small_business",
+    "title": "How to Choose Process Automation Tools for Your Business",
+    "url": "https://smallbiztrends.com/process-automation/",
+    "snippet": "- Verify security, compliance, access controls, audit trails, and human approval options for sensitive actions.\n- Test shortlisted tools on a routine workflow, compare total costs, define success metrics, and refine based on user feedback.\n\n...\n\nMatch each tool to the task, using Zapier or Make for app connections, Lindy for easy setup,\n\n...\n\n### Match Tools to Tasks\n\nChoose an automation tool by "
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-28",
+    "topic": "ai_small_business",
+    "title": "Telvanti Launches AI Phone Answering and Hands-On AI Consulting for Small Service Businesses -- Telvanti | PRLog",
+    "url": "https://www.prlog.org/13192394-telvanti-launches-ai-phone-answering-and-hands-on-ai-consulting-for-small-service-businesses.html",
+    "snippet": "LOS ANGELES - Dec. 27, 2026 - PRLog -- Telvanti is launching to help small service businesses, from one-truck electricians and locksmiths to small contracting crews, stop losing paying customers to missed phone calls. For most small service businesses, incoming calls are where new work comes from. When the owner is on a job, driving between appointments or off the clock after hours, an unanswered "
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-28",
+    "topic": "ai_small_business",
+    "title": "Best AI Tools to Build an Online Business in 2027 (Honest Stack & Fee Breakdown) - DEV Community",
+    "url": "https://dev.to/hxmzadmr/best-ai-tools-to-build-an-online-business-in-2027-honest-stack-fee-breakdown-4816",
+    "snippet": "The best AI tools to build an online business in 2027 are the ones that cut your monthly software count down to three or four reliable tools instead of locking you into ten overlapping subscriptions. Most solo founders do not fail because they lack AI models. They stall because they spend three weeks gluing together a website generator, a separate checkout tool, a calendar app, a design app, and b"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-28",
+    "topic": "ai_labs",
+    "title": "Dedicated cryptanalysis safeguards for Gemini \u2014 Google DeepMind",
+    "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+    "snippet": "Dedicated cryptanalysis safeguards for Gemini \u2014 Google DeepMind\n\n December 27, 2026 Models\n\n# Dedicated cryptanalysis safeguards for Gemini\n\nPreventing the use of Gemini for breaking widely used cryptographic schemes\n\nModern cryptography underpins the security of the internet, protecting everything from private communications and financial systems to software updates and cloud infrastructure. Howe"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-28",
+    "topic": "ai_labs",
+    "title": "Google AI Studio Build reaches 50 million apps, Kilpatrick\u2026 | TLDR",
+    "url": "https://tldr.tech/story/538c9535-07f1-44ac-8d75-0d848b620e67",
+    "snippet": "# Google AI Studio Build: 50 million apps and how it fits with coding agents\n\nflaviocopes.com 8 min read\n\nGoogle AI Studio Build has been used to create more than 50 million apps since mid-February 2026, according to Logan Kilpatrick, who posted the figure on X. The author argues that Build is best for quick, low-friction browser prototypes and disposable utilities, while local coding agents such "
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-28",
+    "topic": "ai_labs",
+    "title": "Programmatic tool calling: model-written code coordinates\u2026 | TLDR",
+    "url": "https://tldr.tech/story/fe993b25-fe2f-49ea-8ef9-b9f776b20357",
+    "snippet": "# Programmatic tool calling: model-written code coordinates tool calls\n\nThe article explains how OpenAI and Anthropic\u2019s programmatic tool-calling features let a model write code that makes and coordinates tool calls, filtering results before they return to the model. A local simulation reported 814 bytes entering model context for the programmatic approach versus 53,443 bytes for direct calls, but"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-28",
+    "topic": "ai_labs",
+    "title": "Claude's bluntness is a deliberate accuracy trade-off | TLDR",
+    "url": "https://tldr.tech/story/9a722837-e2d1-407b-a305-d737bdaa8f05",
+    "snippet": "# Claude's bluntness is a deliberate accuracy trade-off\n\nengadget.com 3 min read\n\nAnthropic has tuned Claude to be more concise and less agreeable, arguing that prioritizing accuracy over warmth can reduce sycophancy and safety risks, though the trade-off can make the chatbot feel abrasive and less trusted. An Oxford University study reported that warmly tuned language models made 60.3 percent mor"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-28",
+    "topic": "ai_labs",
+    "title": "Can GPT\u20116.3 Astra Solve Cain\u2019s Jawbone in One Shot? | TLDR",
+    "url": "https://tldr.tech/story/f037659d-7fcf-43a1-ad43-dc6a14afb70b",
+    "snippet": "Can GPT\u20116.3 Astra Solve Cain\u2019s Jawbone in One Shot? | TLDR\n\n# Can GPT\u20116.3 Astra Solve Cain\u2019s Jawbone in One Shot?\n\nThe post\u2019s author reports that GPT\u20116.3 Astra solved Cain\u2019s Jawbone in a zero-shot attempt, reconstructing all 100 pages in an order accepted by a public solution checker. The author also says the model generated a separate zero-knowledge proof using the reference solution, while judgi"
   }
 ]
