@@ -38610,5 +38610,223 @@
     "title": "Can GPT\u20116.3 Astra Solve Cain\u2019s Jawbone in One Shot? | TLDR",
     "url": "https://tldr.tech/story/f037659d-7fcf-43a1-ad43-dc6a14afb70b",
     "snippet": "Can GPT\u20116.3 Astra Solve Cain\u2019s Jawbone in One Shot? | TLDR\n\n# Can GPT\u20116.3 Astra Solve Cain\u2019s Jawbone in One Shot?\n\nThe post\u2019s author reports that GPT\u20116.3 Astra solved Cain\u2019s Jawbone in a zero-shot attempt, reconstructing all 100 pages in an order accepted by a public solution checker. The author also says the model generated a separate zero-knowledge proof using the reference solution, while judgi"
+  },
+  {
+    "kind": "digest",
+    "date": "2026-12-29",
+    "headline": "The best models are starting to go to a select few before anyone else gets them.",
+    "url": "archive/2026-12-29.html",
+    "posts": {
+      "linkedin": [
+        "The best AI models are starting to go to a select few first.\n\nOpenAI just launched Voyager. Select companies get GPT Ada before anyone else. It already squeezed more speed out of old GPUs and helped Mazda cut drag on a car body by over 9%.\n\nHere's the part I keep reading twice.\n\nOpenAI says it'll bring \"many of these capabilities\" to public models. That's not the same as releasing the model.\n\nSo for the first time there's a real gap between what exists and what you can use.\n\nIf you build for small businesses, that matters. Your clients will keep asking for what they read about. Sometimes the honest answer is that it's not available to anyone yet.\n\nSo how do you plan around a tool you can't get?",
+        "Same Claude. Two totally different answers.\n\nJames Dickerson asked how to get 1,000 newsletter subscribers a month. With no context, it said spend $1,000 on Meta ads. With his folder, it said give away something free and ask for an email, because that got him 780 subscribers in four weeks.\n\nThe only difference was a folder.\n\nIt holds his goal, what he's tried, and what worked.\n\nThat's it. That's the whole thing.\n\nThe smart part is the judge. A small program checks whether a result was real or just a lucky month. His 88,000 view post got filed as a maybe, because he's had other big ones.\n\nYour AI isn't dumb. Its desk is just empty.\n\nWhat would yours need to know to do this better?",
+        "AWS now runs the agent loop for you.\n\nAmazon Bedrock Managed Agents runs OpenAI's Codex harness as a service. Durable sessions. Your tools stay on compute you control. Free during preview beyond model costs.\n\nSo the plumbing is no longer the hard part.\n\nWhich means the hard part is the stuff that was always the hard part. Knowing the job. Writing the instructions. Deciding what the agent can touch.\n\nA small business owner doesn't care which harness you used.\n\nThey care that the invoice went out right.\n\nSo what's the part only you can do?"
+      ],
+      "threads": [
+        "New thing in AI.\n\nThe best models might not reach you first.\n\nOpenAI's Voyager gives GPT Ada to chosen partners before the public. They say the capabilities will come later. They didn't say the model would.\n\nThat's a real gap between what exists and what you can use.\n\nHow do you plan around that?",
+        "Same Claude. Two answers.\n\nOne told James to spend $1,000 on Meta ads. The other said give away a freebie for an email, because that got him 780 subscribers in four weeks.\n\nThe difference was a folder on his computer with his goal and what he'd tried.\n\nYour AI isn't dumb. Its desk is just empty.\n\nWhat's missing from yours?",
+        "AutoGPT added Xero, Gusto, Square and a few more small business apps.\n\nXero invoices start as drafts.\n\nThat's the right call. Nobody wants AI emailing their customers on its own. They want it to get everything ready, then they hit send.\n\nPrep, then a human. That's the whole model."
+      ]
+    }
+  },
+  {
+    "kind": "youtube",
+    "date": "2026-12-29",
+    "source": "The Koerner Office",
+    "title": "The Laziest Business You Can Start for Under $500 [NO ADS + EARLY ACCESS]",
+    "url": "https://www.youtube.com/watch?v=1g9x6a0by_E",
+    "video_id": "1g9x6a0by_E"
+  },
+  {
+    "kind": "youtube",
+    "date": "2026-12-29",
+    "source": "Startup Ideas Podcast",
+    "title": "AI Agents for Marketing FULL COURSE (2027)",
+    "url": "https://www.youtube.com/watch?v=ITJs0RaRNEc",
+    "video_id": "ITJs0RaRNEc"
+  },
+  {
+    "kind": "youtube",
+    "date": "2026-12-29",
+    "source": "AI Daily Brief",
+    "title": "The Most Important AI Stories of 2026",
+    "url": "https://www.youtube.com/watch?v=zVrcMZuhml0",
+    "video_id": "zVrcMZuhml0"
+  },
+  {
+    "kind": "youtube",
+    "date": "2026-12-29",
+    "source": "AI Daily Brief",
+    "title": "The New Age of AI Models We Can t Use",
+    "url": "https://www.youtube.com/watch?v=1UDYWmmcplE",
+    "video_id": "1UDYWmmcplE"
+  },
+  {
+    "kind": "youtube",
+    "date": "2026-12-29",
+    "source": "The Boring Marketer",
+    "title": "All My Marketing Runs on This AI Brain (Copy It Free)",
+    "url": "https://www.youtube.com/watch?v=azCr5vISa5Y",
+    "video_id": "azCr5vISa5Y"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-29",
+    "topic": "model_releases",
+    "title": "Basil 1B: Block Diffusion Model Matches 8B Reasoning at 1,419 tok/s \u2014 Chip Dispatch",
+    "url": "https://chipdispatch.com/articles/rhine-ai-basil-1b-matches-8b-reasoning-at-1-419-tok-s",
+    "snippet": "# Rhine AI Basil 1B matches 8B reasoning at 1,419 tok/s\n\nRhine AI Lab and the University of Basel trained Basil 1B from scratch on 89.0B tokens and about 1,900 H200 GPU-hours. The 1B diffusion model scores 50.9% on reasoning benchmarks and hits 1,419 tok/s in FP8.\n\nBy Nathan Brooks December 29, 2026 623 words\n\n## Key takeaways\n\n1. 1 Basil 1B-TSD scores 50.9% average accuracy across four reasoning "
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-29",
+    "topic": "model_releases",
+    "title": "Fortytwo's First AI Model, Laser Blue, Outperforms Frontier Models in ML Research",
+    "url": "https://www.eznewswire.com/newsroom/fortytwo-laser-blue-outperforms-frontier-models-ml-research",
+    "snippet": "# Fortytwo's First AI Model, Laser Blue, Outperforms Frontier Models in ML Research\n\nLaser Blue shows substantial gains in inference optimization as well as LLM pretraining and post-training research. In tests covering more than 100 software development tasks, it achieved up to 10x the token efficiency of DeepSeek V4.1 Flash 1214.\n\nNews provided by\n\nFortytwo\n\nDecember 28, 2026\n\n8:42 am EDT\n\nFortyt"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-29",
+    "topic": "product_releases",
+    "title": "Tencent's Personal AI Assistant \"Xiaoyuan\" Launches on App Stores | PANews English",
+    "url": "https://www.panews.io/articles/01a2c12d-9e89-7357-81ad-82bc8f4ea696",
+    "snippet": "# Tencent's Personal AI Assistant \"Xiaoyuan\" Launches on App Stores\n\nPA\u4e00\u7ebf\u00b7 1 min read Follow\n\nPANews, December 29: The personal AI assistant \"Xiaoyuan\" launched by Tencent's Yuanbao team has been listed on the Apple App Store and Tencent MyApp. According to the app description, \"Xiaoyuan\" is an AI companion that can help you handle practical tasks\u2014it can not only chat and offer suggestions, but al"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-29",
+    "topic": "product_releases",
+    "title": "Dubai AI app builder Myndlab launches multi-agent V2",
+    "url": "https://www.techinasia.com/news/dubai-ai-app-builder-myndlab-launches-multiagent-v2",
+    "snippet": "10h ago\n\n# Dubai AI app builder Myndlab launches multi-agent V2\n\nMyndlab, a Dubai-based AI app builder developed by Permus Software House, launched V2 on December 28. The update first plans an app, shows the design for user approval, and then uses multiple AI agents to build different parts at the same time.\n\nMyndlab said it has passed 20,000 users since its global launch in October. The company a"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-29",
+    "topic": "product_releases",
+    "title": "MindlyFlow Launches Browser-Based AI Studio for Photos, Video, Music and Voice \u2014 Pressbox",
+    "url": "https://pressbox.com/press-releases/mindlyflow-launches-browser-based-ai-studio-for-photos-video-music-and-voice",
+    "snippet": "# MindlyFlow Launches Browser-Based AI Studio for Photos, Video, Music and Voice\n\nMindlyFlow is a browser-based AI studio that brings photo, video, music, voice and face-swap tools into one workspace with no app installs. New users receive 35 tokens free, and the studio ships with 2,033 photo templates and 25 video templates.\n\n Published 2026-12-29 MindlyFlow \n\nMindlyFlow has launched a browser-ba"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-29",
+    "topic": "product_releases",
+    "title": "Ask-Chat integrates video, music, and image AI tools into one platform \u2014 Morningbeat",
+    "url": "https://morningbeat.net/article/technology/4872377/ask-chat-adds-ai-video-image-and-music-studios-uniting-creative-ai-tools-under-one-roof-corporate",
+    "snippet": "# Ask-Chat Adds AI Video, Image and Music Studios, Uniting Creative AI Tools Under One Roof | Corporate\n\n December 29, 2026 \u00b7 via EQS News \u00b7 1h ago \n\nAsk-Chat.ai launched its AI video and music studios along with a redesigned image studio on December 29, 2026, to consolidate various creative AI tools into a single platform. The expansion moves the platform beyond its original focus on conversation"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-29",
+    "topic": "product_releases",
+    "title": "ChatGPT can now build iPhone apps from a text prompt and show you a live preview - The Times of India",
+    "url": "https://timesofindia.indiatimes.com/technology/tech-news/chatgpt-can-now-build-iphone-apps-from-a-text-prompt-and-show-you-a-live-preview/articleshow/137137481.cms",
+    "snippet": "# ChatGPT can now build iPhone apps from a text prompt and show you a live preview\n\nTOI Tech Desk / TIMESOFINDIA.COM / Dec 29, 2026, 16:25 IST\n\nOpenAI brings iPhone app previews to ChatGPT, and you don't need to set up Xcode\n\nOpenAI has launched live iPhone app previews in Codex Cloud, so you can now build an iPhone app from your iPhone itself. Describe the app you want in ChatGPT and Codex writes"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-29",
+    "topic": "ai_agents",
+    "title": "Introducing Amazon Bedrock Managed Agents for OpenAI (preview) | Artificial Intelligence",
+    "url": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/",
+    "snippet": "# Introducing Amazon Bedrock Managed Agents for OpenAI (preview)\n\nby Fahad Ahmed and Henry Ipince on 28 DEC 2026 in Amazon Bedrock, Intermediate (200), Technical How-to Permalink Share\n\n- https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/\n\nWith Amazon Bedrock Managed Agents for OpenAI (BMA), you can build and run stateful, long-running agent"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-29",
+    "topic": "ai_agents",
+    "title": "Alibaba Cloud Kafka Launches Streaming Agent: AI Gets to Work as Soon as Messages Arrive - Alibaba Cloud Community",
+    "url": "https://www.alibabacloud.com/blog/alibaba-cloud-kafka-launches-streaming-agent-ai-gets-to-work-as-soon-as-messages-arrive_603938",
+    "snippet": "# Alibaba Cloud Kafka Launches Streaming Agent: AI Gets to Work as Soon as Messages Arrive \n\n Alibaba Cloud Native Community December 29, 2026 478 0 \n\nThis article introduces Alibaba Cloud Kafka's Streaming Agent, which enables real-time, event-driven AI processing of business messages via SQL.\n\nAn alert fires, an order changes status, or a new ticket comes in. Can AI start working the moment a bu"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-29",
+    "topic": "ai_agents",
+    "title": "Force Equals Releases Cross-Framework Control and Operations Software for Enterprise AI Agents - PressCenter.com - Press Release Distribution",
+    "url": "https://presscenter.com/force-equals-releases-cross-framework-control-and-operations-software-for-enterprise-ai-agents/",
+    "snippet": "# Force Equals Releases Cross-Framework Control and Operations Software for Enterprise AI Agents\n\n by Press Center Editor December 28, 2026 in Technology & Science \n\nForce Equals Inc. today announced the general availability of its enterprise AI agent governance and operations platform, built to help engineering, IT, and operations teams oversee automated agents running across disparate software e"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-29",
+    "topic": "ai_small_business",
+    "title": "AutoGPT adds Outlook, Xero and five more business app integrations",
+    "url": "https://ulsa.ai/en/story/autogpt-adds-outlook-xero-and-five-more-business-app-integrations-Ib9uft6jWV",
+    "snippet": "# AutoGPT adds Outlook, Xero and five more business app integrations\n\nSmall businesses could automate email, invoicing, payroll visibility and scheduling tasks, though the release remains a beta with read-only limits in places.\n\nMonday 28 December 1 min read Bookmark 1 source\n\n## 1 source\n\nThis story was written from these articles.\n\nIllustration: Ulsa\n\n- AutoGPT released platform beta v0.12.26 wi"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-29",
+    "topic": "ai_small_business",
+    "title": "Can One Person With AI Compete With A Larger Company?",
+    "url": "https://www.forbes.com/councils/forbesbusinesscouncil/2026/12/28/can-one-person-with-ai-compete-with-a-larger-company/",
+    "snippet": "# Can One Person With AI Compete With A Larger Company?\n\nBy Alex Osmichenko,\n\nForbes Councils Member.\n\nfor Forbes Business Council\n\nCOUNCIL POST\n\nExpertise from Forbes Councils members, operated under license. Opinions expressed are those of the author.\n\n | Membership (fee-based)\n\nDec 28, 2026, 08:30am EST\n\nAlex Osmichenko, CEO at IT Monks.\n\n \n\ngetty\n\nA company needs a new website and asks for quo"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-29",
+    "topic": "ai_small_business",
+    "title": "Brains AI Solutions: Custom AI and Software in Beirut | LeBusiness",
+    "url": "https://leb.business/en/article/brains-ai-solutions-johnny-sleiman",
+    "snippet": "# Excel Sheets and WhatsApp Groups Pushed Johnny Sleiman to Start Brains\n\nThe Beirut company builds AI agents, custom software and automation around the way each business already works.\n\n3 min read December 29, 2026\n\nCompanies with dozens, sometimes hundreds, of employees were still running on Excel sheets, WhatsApp groups and paperwork. Johnny Sleiman kept noticing it, and in 2026 started Brains "
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-29",
+    "topic": "ai_small_business",
+    "title": "Don't start your AI agency on the $497 plan",
+    "url": "https://netpartners.beehiiv.com/p/ai-agency-starter-plan",
+    "snippet": "# Don't start your AI agency on the $497 plan\n\nWhich HighLevel plan to start on and what to charge your first client\n\nZoltan Juhasz\n\nDec 29, 2026\n\nEvery January I see the same mistake. Someone decides to start an AI automation agency, buys the biggest plan on day one and then spends three months paying for features they have no clients for.\n\nStart small. Upgrade when a client forces you to.\n\nDiscl"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-29",
+    "topic": "ai_small_business",
+    "title": "Telvanti to Launch AI Phone Answering and 30-Minute Consulting Calls for Small Service Businesses in Early January | Small Business Online Network",
+    "url": "https://smallbusinessonlinenetwork.com/article/965228864-telvanti-to-launch-ai-phone-answering-and-30-minute-consulting-calls-for-small-service-businesses-in-early-january",
+    "snippet": "# Telvanti to Launch AI Phone Answering and 30-Minute Consulting Calls for Small Service Businesses in Early January\n\nNews originally published by\n\nEIN Presswire\n\nDecember 28, 2026, 20:22 GMT\n\nTelvanti\n\nTelvanti launches AI phone answering for small service businesses, plus 30-minute Zoom calls to build an AI game plan.\n\n LOS ANGELES, CA, UNITED STATES, December 28, 2026 / EINPresswire.com/ -- Tel"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-29",
+    "topic": "ai_labs",
+    "title": "Stick to your resolutions with Google Search",
+    "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+    "snippet": "Stick to your resolutions with Google Search\n\n# 6 ways to stick to your 2027 resolutions with Search\n\nDec 28, 2026\n\nResolutions are easy to make, but hard to keep. Here are six ways Search can help you save money, exercise more, and stick to your 2027 goals.\n\nBlog Team\n\nWe're sharing six ways Google Search and AI Mode can help you stick to your 2027 resolutions. By connecting your favorite Google "
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-29",
+    "topic": "ai_labs",
+    "title": "Using the new experience in the ChatGPT mobile app | OpenAI Help Center",
+    "url": "https://help.openai.com/en/articles/20001723-using-the-new-experience-in-the-chatgpt-mobile-app?silentLogin=done",
+    "snippet": "Using the new experience in the ChatGPT mobile app | OpenAI Help Center\n\n# Using the new experience in the ChatGPT mobile app\n\nLearn how to use Home and More in the new ChatGPT mobile experience on iPhone and Android to find chats, open projects, and pin shortcuts.\n\nUpdated: 18 hours ago\n\nThe new experience is rolling out gradually to ChatGPT Plus, Pro, and Business users. If you see Home (a house"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-29",
+    "topic": "ai_labs",
+    "title": "Codex lets developers switch models mid-prompt via set_model | TLDR",
+    "url": "https://tldr.tech/story/c595f54c-c518-478e-98c2-1552fbb7b255",
+    "snippet": "Codex lets developers switch models mid-prompt via set_model | TLDR\n\n# Codex lets developers switch models mid-prompt via set_model\n\nnews.sulat.com 8 min read\n\nOpenAI has added an experimental \\`set_model\\` feature to the Codex Python SDK, letting developers switch models during a running prompt while preserving the conversation. In the author\u2019s limited tests, using GPT-6.2 Sol for app logic and G"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-29",
+    "topic": "ai_labs",
+    "title": "Gemini-api lets coding agents create and check images\u2026 | TLDR",
+    "url": "https://tldr.tech/story/74ae2293-4d96-471a-b84e-4281b51bd819",
+    "snippet": "Gemini-api lets coding agents create and check images\u2026 | TLDR\n\n# Gemini-api lets coding agents create and check images, speech and music\n\nnews.sulat.com 7 min read\n\nThe author tested Google\u2019s open-source beta gemini-api CLI, which lets coding agents create and analyze images, speech, music, video and other files through Google\u2019s Gemini models. In one test, Codex used it to make and check a six-pag"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-29",
+    "topic": "ai_labs",
+    "title": "OpenAI releases plugin letting Codex run inside Claude Code | TLDR",
+    "url": "https://tldr.tech/story/f2376dbe-7745-4c26-8207-ad32c64418f6",
+    "snippet": "OpenAI made an official plugin for Claude Code, it's very\u2026 | TLDR\n\n# OpenAI made an official plugin for Claude Code, it's very weirdly useful\n\nmakeuseof.com 6 min read\n\nOpenAI released an open-source plugin that lets developers run its Codex coding agent from within Anthropic\u2019s Claude Code using slash commands. The author found it useful for having the agents review and fix each other\u2019s work, incl"
   }
 ]
