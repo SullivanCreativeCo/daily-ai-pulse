@@ -38828,5 +38828,15 @@
     "title": "OpenAI releases plugin letting Codex run inside Claude Code | TLDR",
     "url": "https://tldr.tech/story/f2376dbe-7745-4c26-8207-ad32c64418f6",
     "snippet": "OpenAI made an official plugin for Claude Code, it's very\u2026 | TLDR\n\n# OpenAI made an official plugin for Claude Code, it's very weirdly useful\n\nmakeuseof.com 6 min read\n\nOpenAI released an open-source plugin that lets developers run its Codex coding agent from within Anthropic\u2019s Claude Code using slash commands. The author found it useful for having the agents review and fix each other\u2019s work, incl"
+  },
+  {
+    "kind": "digest",
+    "date": "2026-12-30",
+    "headline": "Quiet day in the harvest. No new podcast episodes or fresh news cleared the dedupe filter.",
+    "url": "archive/2026-12-30.html",
+    "posts": {
+      "linkedin": [],
+      "threads": []
+    }
   }
 ]
