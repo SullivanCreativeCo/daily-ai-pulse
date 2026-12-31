@@ -38838,5 +38838,247 @@
       "linkedin": [],
       "threads": []
     }
+  },
+  {
+    "kind": "digest",
+    "date": "2026-12-31",
+    "headline": "Anthropic just made 30-day retention the default on Opus 5.6 for business customers. Zero data retention is now something you have to get approved for.",
+    "url": "archive/2026-12-31.html",
+    "posts": {
+      "linkedin": [
+        "Anthropic just changed one default and it matters more than the headline sounds.\n\nOpus 5.6 now keeps business prompts and responses for 30 days. Zero data retention is something you have to get approved for.\n\nTheir reason is fair. Attacks can be spread across sessions, and retention helps catch them.\n\nBut some customers say it breaks promises they already made to their own clients.\n\nThat's the part I'd sit with.\n\nIf you build AI for small businesses, somebody eventually asks \"where does my data go?\" Right now a lot of us answer from memory.\n\nI think the move is to write the answer down. One page. Which model, what's retained, for how long, who can see it.\n\nWould a client trust you more for having that page? I think they would.\n\nWhat's your answer today?",
+        "Corey Ganim got paid $5,000 just to look at how a client works.\n\nThen $20,055 to build the skills.\n\nThe building was the smaller part of the job.\n\nHis point is that 80% of the work is auditing the process before you automate anything. In his example, a roofing company had 12 steps to handle one lead. Five of them didn't need to exist.\n\nSo he cut it to 7. Then he built the skill.\n\nMost people skip straight to the last 20%. That's why most people selling AI don't make money.\n\nIf you automate a bad process, you just get a faster bad process.\n\nWhat's the step in your business that nobody remembers why you do?",
+        "The UK just published its AI survey. Adoption doubled to 32%.\n\nBut only 24% of those businesses said their running costs fell.\n\nHalf said productivity went up, and described it as modest.\n\nSo AI helps. It's just not magic.\n\nThe firms getting real value picked one job and checked the results. The rest bought a subscription and hoped.\n\nThe test is pretty plain. Does the task happen weekly? Does it take real time? Is a mistake easy to spot? Easy to fix?\n\nIf yes to all four, try it for a month and time it before and after.\n\nIf nothing passes, that's an answer too.\n\nWhat's the one task you'd happily never do again?"
+      ],
+      "threads": [
+        "Tina went from cleaning houses for $100 a pop, crying most days, to a $1.1M business on about 4 hours a week.\n\nShe finds the clients. Someone else cleans. They split it 50/50.\n\nNo model. No fine-tuning. A phone and a good city.\n\nMeanwhile I'm over here reading about proprietary data sets.\n\nWould someone pay for the simple version? I think someone would.",
+        "Hot take from today's news. Zero data retention is now something you have to ask permission for.\n\nI'm not mad at it. I just think a lot of folks building for small businesses never wrote down where the data goes.\n\nWrite the page. One page.\n\nSomebody's gonna ask, and \"I think it's fine\" isn't gonna cut it.",
+        "AI in January felt like magic.\n\nAI in December feels like Tuesday.\n\nI'm talking to my computer more than typing now. Handing work to agents and checking it later.\n\nNobody announced that shift. It just kinda happened while we were busy.\n\nWhat do you do now that you didn't a year ago?"
+      ]
+    }
+  },
+  {
+    "kind": "youtube",
+    "date": "2026-12-31",
+    "source": "The Koerner Office",
+    "title": "The Laziest Business You Can Start for Under $500",
+    "url": "https://www.youtube.com/watch?v=V3b2CPpcBbw",
+    "video_id": "V3b2CPpcBbw"
+  },
+  {
+    "kind": "youtube",
+    "date": "2026-12-31",
+    "source": "Startup Ideas Podcast",
+    "title": "The 4 Best AI Startup Ideas to Make $2,740/day in 2027",
+    "url": "https://www.youtube.com/watch?v=HXrD7kddf9A",
+    "video_id": "HXrD7kddf9A"
+  },
+  {
+    "kind": "youtube",
+    "date": "2026-12-31",
+    "source": "Corey Ganim",
+    "title": "Build & Sell Claude Skills (FULL COURSE 2027)",
+    "url": "https://www.youtube.com/watch?v=cWEyakzK3R0",
+    "video_id": "cWEyakzK3R0"
+  },
+  {
+    "kind": "youtube",
+    "date": "2026-12-31",
+    "source": "AI Daily Brief",
+    "title": "How What Using AI Means Changed This Year",
+    "url": "https://www.youtube.com/watch?v=qP3nuKW7Hwo",
+    "video_id": "qP3nuKW7Hwo"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-31",
+    "topic": "model_releases",
+    "title": "\u0938\u0930\u0915\u093e\u0930 \u0928\u0947 \u0938\u094d\u0935\u0926\u0947\u0936\u0940 \u090f\u0906\u0908 \u092b\u093e\u0909\u0902\u0921\u0947\u0936\u0928\u0932 \u092e\u0949\u0921\u0932 \u2018\u090f\u0915\u093e | \u0906\u0915\u093e\u0936\u0935\u093e\u0923\u0940 \u0928\u094d\u092f\u0942\u091c\u093c",
+    "url": "https://newsonair.gov.in/hi/the-government-today-released-indigenous-ai-foundational-models-eka-1-and-dheer-2b-and-dheer-5b/",
+    "snippet": "## Transcript summary\n\n\u092a\u094d\u0932\u0947 \u0911\u0921\u093f\u092f\u094b\n\n News On AIR | \u0928\u0935\u092e\u094d\u092c\u0930 3, 2026 9:37 \u0905\u092a\u0930\u093e\u0939\u094d\u0928 \n\n## \u0938\u0930\u0915\u093e\u0930 \u0928\u0947 \u0938\u094d\u0935\u0926\u0947\u0936\u0940 \u090f\u0906\u0908 \u092b\u093e\u0909\u0902\u0921\u0947\u0936\u0928\u0932 \u092e\u0949\u0921\u0932 \u2018\u090f\u0915\u093e-1\u2019 \u0914\u0930 \u2018\u0927\u0940\u0930 2\u092c\u0940\u2019 \u0924\u0925\u093e \u2018\u0927\u0940\u0930 5\u092c\u0940\u2019 \u091c\u093e\u0930\u0940 \u0915\u093f\u090f\n\n \n\n\u0938\u0930\u0915\u093e\u0930 \u0928\u0947 \u0906\u091c \u0938\u094d\u0935\u0926\u0947\u0936\u0940 \u090f\u0906\u0908 \u092b\u093e\u0909\u0902\u0921\u0947\u0936\u0928\u0932 \u092e\u0949\u0921\u0932 \u2018\u090f\u0915\u093e-1\u2019 \u0914\u0930 \u2018\u0927\u0940\u0930 2\u092c\u0940\u2019 \u0924\u0925\u093e \u2018\u0927\u0940\u0930 5\u092c\u0940\u2019 \u091c\u093e\u0930\u0940 \u0915\u093f\u090f\u0964 \u090f\u0915\u093e-1 \u0915\u094b \u0938\u094b\u0915\u0947\u091f \u0932\u0948\u092c\u094d\u0938 \u0914\u0930 \u0927\u0940\u0930 \u092e\u0949\u0921\u0932 \u0915\u094b \u091c\u0947\u0928\u091f\u0947\u0915 \u0926\u094d\u0935\u093e\u0930\u093e \u0935\u093f\u0915\u0938\u093f\u0924 \u0915\u093f\u092f\u093e \u0917\u092f\u093e \u0939\u0948\u0964 \u0907\u0932\u0947\u0915\u094d\u091f\u094d\u0930\u0949\u0928\u093f\u0915\u094d\u0938 \u0914\u0930 \u0938\u0942\u091a\u0928\u093e \u092a\u094d\u0930\u094c\u0926\u094d\u092f\u094b\u0917\u093f\u0915\u0940 \u092e\u0902\u0924\u094d\u0930\u093e\u0932\u092f \u0915\u0947 \u0938\u091a\u093f\u0935 \u090f\u0938. \u0915\u0943\u0937\u094d\u0923\u0928 \u0928\u0947 \u0915\u0939\u093e \u0915\u093f \u0907\u0928 \u090f"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-31",
+    "topic": "model_releases",
+    "title": "Lablup Releases Diffusion Language Model \u2018Mir\u2019 With About 11.9 Billion Parameters \u2013 NEWSNINE",
+    "url": "https://en.newsnine.co.kr/lablup-releases-diffusion-language-model-mir-with-about-11-9-billion-parameters/",
+    "snippet": "# Lablup Releases Diffusion Language Model \u2018Mir\u2019 With About 11.9 Billion Parameters\n\nLablup has released \u2018mir,\u2019 a diffusion language model with about 11.9 billion parameters that it trained from scratch, on Hugging Face together with inference code.\n\nPD\n\nPark Bun Do\u00b7 Dec 30, 2026, 1:20 p.m. KST\n\nPhoto: Lablup\n\nLablup (0147B0, CEO Shin Jeong-gyu) has released \u2018mir,\u2019 a diffusion language model (dLLM"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-31",
+    "topic": "model_releases",
+    "title": "Meta and Apple Bring Muse Spark Open AI Model to Mac Studio | PulseTech.news",
+    "url": "https://pulsetech.news/article.php?id=28133",
+    "snippet": "Mac Rumors December 30, 2026 \n\n# Meta and Apple Bring Muse Spark Open AI Model to Mac Studio \n\n Meta today announced the release of Muse Spark Open, which it says is the \"most capable U.S. open-weight model to date\". Meta worked with Apple to bring Muse Spark Open to the Mac, and the model can run on a desktop setup with two 512GB Apple M5 Ultra Mac Studios running the latest MLX framework. Meta C"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-31",
+    "topic": "model_releases",
+    "title": "China Telecom trains a model on 8,192 Huawei chips, and it edges past DeepSeek \u2013 SinoPrism",
+    "url": "https://sinoprism.com/tech/china-telecom-ascend-trained-xing-model/",
+    "snippet": "# China Telecom trains a model on 8,192 Huawei chips, and it edges past DeepSeek\n\nBy Lena Zhou \u00b7 December 31, 2026, 4:49 AM Share Copy link \n\nChina Telecom\u2019s artificial intelligence lab has open-sourced a large language model trained entirely on Huawei chips and software, and it scores slightly higher than a comparable DeepSeek model on a widely watched index, according to IT Home (IT\u4e4b\u5bb6), a Chines"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-31",
+    "topic": "product_releases",
+    "title": "Videoo - An Agentic AI Video Editor Begins Public Rollout December 31 | Newswire",
+    "url": "https://www.newswire.com/newsroom/en/computers-technology-and-internet/videoo-an-agentic-ai-video-editor-begins-public-rollout-december-31-1567121",
+    "snippet": "# Videoo - An Agentic AI Video Editor Begins Public Rollout December 31\n\n Press Release \u2022 Dec 30, 2026 22:10 EST \n\n \n\nSAN FRANCISCO, CA, December 31, 2026 (Newswire.com) - Videoo, an agentic AI video editor for Mac and Windows, will move from private beta to public access in stages starting December 31, 2026.\n\nA surfer traces Videoo's infinity mark in sea foam. AI-generated illustration.\n\nVideo is"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-31",
+    "topic": "product_releases",
+    "title": "ena Personal AI Agent From STELLA Launches Inside Slack",
+    "url": "https://itbusinesstoday.com/tech/computing/ena-personal-ai-agent-brings-claude-code-and-codex-to-slack/",
+    "snippet": "# ena Personal AI Agent Brings Claude Code and Codex to Slack\n\n \n\n Last updated: December 31, 2026 9:19 am \n\n NewsDesk \n\n \n\nSTELLA launched the ena personal AI agent on December 31, 2026. It replaces Narrative, which debuted on November 6, 2026. Users invoke Claude Code or Codex from Slack and export decks to PowerPoint and PDF. All features are free until February 28, 2027, with no credit card re"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-31",
+    "topic": "product_releases",
+    "title": "ena puts Claude Code and Codex behind an @mention in Slack | Agent Log",
+    "url": "https://theagentlog.com/updates/2026-12-31-ena/",
+    "snippet": "ena \u00b7 Published: Dec 31, 2026 \u00b7 ACT\n\n# ena puts Claude Code and Codex behind an @mention in Slack\n\nYour move: Ask in a thread, get the deck, the table and the 30-second video back in the same thread.\n\nSTELLA, a Tokyo company, launched ena on December 31: a personal agent that lives in Slack and takes work requests in a thread. Mention @ena and it reads the conversation so far, then calls Claude Co"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-31",
+    "topic": "product_releases",
+    "title": "Tencent Cloud AI Gateway Launches New AI Governance Features",
+    "url": "https://ciofirst.com/tencent-cloud-ai-gateway-unveils-new-version-for-unified-ai-call-governance/",
+    "snippet": "Tencent Cloud AI Gateway Launches New AI Governance Features\n\n# Tencent Cloud AI Gateway Unveils New Version for Unified AI Call Governance\n\n Posted by By CIOFirst Bureau 3 Min Read \n\nTencent Cloud AI Gateway announced a new version today, positioning itself as the unified access and governance hub for large language models and AI agents.\n\nTencent Cloud AI Gateway addresses a problem that surfaces"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-31",
+    "topic": "product_releases",
+    "title": "Anthropic launches 3D Builds beta, letting Claude design 3D-printable objects \u2014 Volatales",
+    "url": "https://volatales.com/news/95659/anthropic-launches-3d-builds-beta-letting-claude-design-3d-printable-objects/",
+    "snippet": "31 Dec 2026, 08:25 UTC Incrypted\n\n# Anthropic launches 3D Builds beta, letting Claude design 3D-printable objects\n\nAnthropic has launched the beta of 3D Builds, a mode in which the Claude AI assistant designs physical objects from a description in chat. Users get a 3D model, a simulation and files for a 3D printer. The beta is available on the Pro, Max and Ultra plans.\n\nPeople: MK Mike Krieger"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-31",
+    "topic": "ai_agents",
+    "title": "Hindsight AI Launches Flywheel to Give AI Agent Teams Real Business Goals | Computing.net",
+    "url": "https://computing.net/hindsight-ai-launches-flywheel-to-give-ai-agent-teams-real-business-goals/",
+    "snippet": "# Hindsight AI Launches Flywheel to Give AI Agent Teams Real Business Goals\n\nHindsight AI has launched Flywheel, an open-source platform where AI agent teams use memory to pursue business goals set by users.\n\nBy Ken Carey\n\n30 December 2026 \u00b7 3 min read\n\n### TLDR\n\n- Hindsight AI has launched Flywheel, an open-source platform for running teams of AI agents.\n- Users set business goals and KPIs, and a"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-31",
+    "topic": "ai_agents",
+    "title": "Microsoft expands Agensh 1.6 beyond coding to general-purpose AI agent teams | Cubence Docs",
+    "url": "https://docs.cubence.com/en/news/2026-12-31/20261231-microsoft-agensh-general-purpose-agent-teams",
+    "snippet": "# Microsoft expands Agensh 1.6 beyond coding to general-purpose AI agent teams\n\nPublished 2026-12-31 18:06\n\nAgensh 1.6\n\nMicrosoft has expanded Agensh from a framework for coding experiments into a tool for assigning a range of tasks to teams of AI agents. According to the release notes on GitHub, agents divide up an assignment, work on their parts in parallel and combine their work into a single r"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-31",
+    "topic": "ai_agents",
+    "title": "Putting Local AI to Work: MINISFORUM Launches Its AI Agent MinisHarnes",
+    "url": "https://www.minisforum.com/blogs/news/putting-local-ai-to-work-minisforum-launches-its-ai-agent-minisharness",
+    "snippet": "# Putting Local AI to Work: MINISFORUM Launches Its AI Agent MinisHarness\n\n Dec 30, 2026 \u00b7 MINISFORUM \n\nMINISFORUM today introduced MinisHarness, a local AI agent available first on the N5 MAX AI NAS and the MS-S1 MAX series of AI workstations. MinisHarness runs on the same device as your language model. Describe what you need in plain language, and the agent plans the steps and calls the tools it"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-31",
+    "topic": "ai_agents",
+    "title": "J Claw AI Agent Runtime and Studio From A Lab",
+    "url": "https://itbusinesstoday.com/tech/cybersecurity/a-lab-launches-j-claw-runtime-and-j-claw-studio/",
+    "snippet": "# A Lab Launches J Claw Runtime and J Claw Studio\n\n \n\n Last updated: December 31, 2026 9:19 am \n\n NewsDesk \n\n \n\nA Lab, part of ASSET LLC in Shibuya-ku, Tokyo, launched J Claw on December 29, 2026. The company also launched J Claw Studio, an AI agent operations platform. Representative partner Toshiyuki Kondo leads ASSET LLC ahead of a planned reorganization of A Lab in January 2027. On-premises ru"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-31",
+    "topic": "ai_agents",
+    "title": "Google expands Agents CLI with framework extensions",
+    "url": "https://itbrief.news/story/google-expands-agents-cli-with-framework-extensions",
+    "snippet": "# Google expands Agents CLI with framework extensions \n\n Wed, 30th Dec 2026 (Yesterday) \n\n JOSEPH GABRIEL LAGONSIN News Editor \n\nGoogle has expanded its Agents CLI with a standalone extensions catalogue for AI agent frameworks, aiming to give engineering teams one command-line workflow across different agent stacks.\n\nThe update adds first-party templates for LangChain, LangGraph and the Claude Age"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-31",
+    "topic": "ai_small_business",
+    "title": "AI for small business: how to start and what it costs",
+    "url": "https://bmmagazine.co.uk/ai/ai-for-small-business-getting-started-guide/",
+    "snippet": "By Jamie Young, Senior Reporter Published 31 December 2026, 09:47 GMT\n\n...\n\nThe government\u2019s latest survey of AI use, based on 3,503 interviews, put adoption at 32 per cent, up from 16 per cent in 2025. Half of the businesses using it reported a rise in productivity, but described it as modest. Only 24 per cent said their running costs had fallen.\n\nSo AI is useful, but not magic. The firms that ga"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-31",
+    "topic": "ai_small_business",
+    "title": "Claude Team Migration Service Launched by Strategized.ai for Owners Outgrowing Personal Claude Plans",
+    "url": "https://aithority.com/machine-learning/claude-team-migration-service-launched-by-strategized-ai-for-owners-outgrowing-personal-claude-plans/",
+    "snippet": "#### The Chicago Claude consultancy moves owners and staff from personal Claude accounts to a company Claude Team account and sets up skills and connections again.\n\nStrategized.ai, a Chicago-based Claude consultancy for small business teams, has launched Claude Team migration, a service that moves an owner and staff from personal Claude plans (Pro, Max or Ultra) to one Claude Team account the busi"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-31",
+    "topic": "ai_small_business",
+    "title": "Your Most Expensive Employee Is You, Doing Admin - DEV Community",
+    "url": "https://dev.to/navedaicreate/your-most-expensive-employee-is-you-doing-admin-4no3",
+    "snippet": "Posted on Dec 31 \u2022 Originally published at imamsacademy.cv \u2022 AI-assisted\n# Your Most Expensive Employee Is You, Doing Admin\nTwo hours a day. That is what admin quietly costs a small business owner: copying enquiry details into a spreadsheet, answering the same five questions, chasing invoices, posting the same update in three places. Ten hours a week. A full working week every month, spent on jobs"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-31",
+    "topic": "ai_small_business",
+    "title": "Solo founder Kenny Huitt launches Back Office AI on Google Play",
+    "url": "https://ulsa.ai/en/story/solo-founder-kenny-huitt-launches-back-office-ai-on-google-play-BOIXJKpNXp",
+    "snippet": "- Solo founder Kenny Huitt launched Back Office AI, a mobile AI business assistant, on Google Play.\n- The app runs AI agents from his TreasureRate marketplace, priced by hours saved rather than a flat fee.\n- The iOS version is in Apple review, and Huitt plans to bring it to the App Store soon.\n\nAI text based on reporting by HackerNoon. Updated 30 December, 21:17.\n\nKenny Huitt, a solo founder in Sa"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-31",
+    "topic": "ai_small_business",
+    "title": "Gen AI Beans starts AI employee service with human checks | AI.info",
+    "url": "https://ai.info/news/gen-ai-beans-ai-employee-human-checks",
+    "snippet": "Gen AI Beans has begun full provision of a service that builds AI systems for individual administrative tasks. Setup starts at 800,000 yen before tax, with human checks built into customer communications and accounting entries.\n\nObject: AI-generated image\n\nAI.info Team \u00b7 \u00b7 fact-checked \u00b7 against 1 source \u2193 \u00b7 Published 31 Dec 2026\n\nBusinesses can now commission an AI system for an individual admini"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-31",
+    "topic": "ai_labs",
+    "title": "Advanced Account Security | OpenAI Help Center",
+    "url": "https://help.openai.com/en/articles/20001221-advanced-account-security?silentLogin=done",
+    "snippet": "Advanced Account Security | OpenAI Help Center\n\n# Advanced Account Security\n\nLearn how to enroll in Advanced Account Security, what protections it adds, and who can use it.\n\nUpdated: 17 hours ago\n\n# Overview\n\nAdvanced Account Security is an optional security setting for consumer ChatGPT accounts. It adds stronger sign-in requirements and stricter account safeguards to help reduce the risk of accou"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-31",
+    "topic": "ai_labs",
+    "title": "Anthropic limits zero data retention on Opus 5.6, angering\u2026 | TLDR",
+    "url": "https://tldr.tech/story/7e3bb285-c9cc-4a9b-8163-bcd2b85541d2",
+    "snippet": "Anthropic limits zero data retention on Opus 5.6, angering\u2026 | TLDR\n\n# Anthropic limits zero data retention on Opus 5.6, angering some customers\n\nthenextweb.com 1 min read\n\nAnthropic now requires business customers using Claude Opus 5.6 to allow prompts and responses to be retained for 30 days by default, unless the company approves them for zero data retention. Some customers say the change preven"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-31",
+    "topic": "ai_labs",
+    "title": "Google adds Gemini Deferred tier at half price | TLDR",
+    "url": "https://tldr.tech/story/23455f86-9844-4d3a-89f4-ce5fe23e859a",
+    "snippet": "Google adds Gemini Deferred tier at half price | TLDR\n\n# Google adds Gemini Deferred tier at half price\n\nBasia Kubicka of Google Cloud describes Gemini\u2019s Deferred tier, which lets jobs wait up to 24 hours for spare capacity in exchange for half-price token rates. The author argues that teams should specify when an AI job\u2019s output will be used, so they can choose slower, cheaper processing when imm"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-31",
+    "topic": "ai_labs",
+    "title": "Gemini 4 Neon 2 finds four bugs in Linux kernel pilot | TLDR",
+    "url": "https://tldr.tech/story/981d1cbe-56d5-4231-99aa-6cfba345a82c",
+    "snippet": "Gemini 4 Neon 2 finds four bugs in Linux kernel pilot | TLDR\n\n# Gemini 4 Neon 2 finds four bugs in Linux kernel pilot\n\nnews.sulat.com 7 min read\n\nA public Sashiko design document says Google\u2019s unreleased Gemini 4 Neon 2 found four of 10 Linux kernel bug cases in a 14-commit pilot, while also reporting possible bugs in five other cases; one of those reports matched a separately confirmed bug. The d"
+  },
+  {
+    "kind": "news",
+    "date": "2026-12-31",
+    "topic": "ai_labs",
+    "title": "Export chat content from Vibe | Mistral Help Center",
+    "url": "https://help.mistral.ai/en/articles/966145-export-chat-content-from-vibe",
+    "snippet": "# Export chat content from Vibe\n\nThis article explains how to share your Vibe chats. It's for any Vibe user who wants to send a conversation to someone or keep a copy of their chat content.\n\n Updated today\n\nVibe doesn't have a per-chat download button. To send a chat to someone, use a share link.\n\n## Share a single chat\n\nA share link opens a read-only snapshot of the chat. Anyone with the link can"
   }
 ]
